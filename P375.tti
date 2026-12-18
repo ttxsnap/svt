@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,37501
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY VM herrar grupp A    C 1/6
 OL,2,G
@@ -28,7 +28,7 @@ OL,22,G
 OL,23,T]G         Grupp B f|ljer >>>
 PN,37502
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY VM herrar grupp B    C 2/6
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,T]G         Grupp C f|ljer >>>
 PN,37503
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY VM herrar grupp C    C 3/6
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,G
 OL,23,T]G         Grupp D f|ljer >>>
 PN,37504
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY VM herrar grupp D    C 4/6
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,G
 OL,23,T]G         Slutspel f|ljer >>>
 PN,37505
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY VM herrar Slutspel   C 5/6
 OL,2,G
@@ -136,7 +136,7 @@ OL,22,G
 OL,23,T]G      Placeringsmatcher >>>
 PN,37506
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GM]LSERVICE:                   14 dec
 OL,2,

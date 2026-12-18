@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,42501
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFBjurs}s     CFj{terv}len
@@ -28,7 +28,7 @@ OL,22, Information  F-           C-
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
 PN,42502
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFOrsa        CRomme Alpin
@@ -55,7 +55,7 @@ OL,22, Information  F-           C-
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
 PN,42503
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFSt|ten      C

@@ -1,16 +1,44 @@
 DE,SVT1 HD
-PN,39300
-SC,0000
+PN,39301
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BFotboll Serie A
-OL,4,GFrosinone    - Lazio        X - XB18:30
-OL,5,G
-OL,6,GLecce        - Inter        X - XB20:45
+OL,4,FFrosinone        - Lazio            2-6
+OL,5,CRaimondo 82 str    Dele-Bashiru 29
+OL,6,CSchmid 86          Isaksen 44
+OL,7,C                   Rovella 46
+OL,8,C                   Rovella 55
+OL,9,C                   Zaccagni 63
+OL,10,C                   Frattesi 64
+OL,11,G
+OL,12,FLecce            - Inter            1-5
+OL,13,CGeubbels 56        Pio Esposito 15
+OL,14,C                   Barella 17
+OL,15,C                   Barella 43
+OL,16,C                   Thuram 64
+OL,17,C                   Bonny 83
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39302
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BFotboll Bundesliga
+OL,4,FB M~nchen        - W Bremen         2-0
+OL,5,CDiaz 13
+OL,6,CUpamecano 66
 OL,7,G
-OL,8,BFotboll Bundesliga                20:30
-OL,9,GB M~nchen       - W Bremen        X - X
+OL,8,G
+OL,9,G
 OL,10,G
 OL,11,G
 OL,12,G

@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,74401
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Formel 1
 OL,2,BAbu Dhabis Grand PrixB-BLoppB-BEfter 58
@@ -28,7 +28,7 @@ OL,22,FSnabbaste varv: M. Verstappen 1:27.335
 OL,23,T]G       St{llning F1 f|ljer >>>
 PN,74402
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Formel 1
 OL,2,BSt{llning f|rare - 2026-12-06
@@ -55,7 +55,7 @@ OL,22,F20.GYuki Tsunoda          GJPN/RB F   1
 OL,23,T]G         IndyCar f|ljer >>>
 PN,74403
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR IndyCar
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,G
 OL,23,T]G    St{llning IndyCar f|ljer >>>
 PN,74404
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR IndyCar
 OL,2,BSt{llning f|rare - 2026-09-06

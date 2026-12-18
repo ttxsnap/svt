@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan Norra     C 1/6
 OL,2,G
-OL,3,C11/12FWings      - Sollentuna  3-4
-OL,4,C12/12FWings      - Hudiksvall  4-8
-OL,5,G     FAspl|ven   - Kalix       4-0
-OL,6,G     FPite}      - Enk|ping    5-2
-OL,7,G     FBorl{nge   - Sundsvall   3-2
-OL,8,G     F\rnsk|ldsv - J{rf{lla    1-3
-OL,9,C13/12FPite}      - J{rf{lla    6-5
-OL,10,G     F\rnsk|ldsv - Enk|ping    6-0
-OL,11,G     FVallentuna - Lindl|ven   4-6
-OL,12,G     FSurahammar - V{sby       2-5
-OL,13,C18/12GKalix      - Pite}
-OL,14,GG     Vallentuna - Borl{nge
-OL,15,GG     Norrt{lje  - V{sby
-OL,16,GG     Kiruna     - Aspl|ven
-OL,17,GG     Lindl|ven  - Sundsvall
-OL,18,GG     Sollentuna - Enk|ping
-OL,19,GG     J{rf{lla   - Surahammar
-OL,20,GG     Str|msbro  - Wings
-OL,21,C19/12G\rnsk|ldsv - Boden
-OL,22,GG     Hudiksvall - Str|msbro
+OL,3,C13/12FVallentuna - Lindl|ven   4-6
+OL,4,G     FSurahammar - V{sby       2-5
+OL,5,C18/12FKalix      - Pite}       1-5
+OL,6,G     FVallentuna - Borl{nge    3-4
+OL,7,G     FNorrt{lje  - V{sby       2-4
+OL,8,G     FKiruna     - Aspl|ven    4-1
+OL,9,G     FLindl|ven  - Sundsvall   5-6C STR
+OL,10,G     FSollentuna - Enk|ping    1-11
+OL,11,G     FJ{rf{lla   - Surahammar  4-2
+OL,12,G     FStr|msbro  - Wings      10-0
+OL,13,C19/12G\rnsk|ldsv - Boden
+OL,14,GG     Hudiksvall - Str|msbro
+OL,15,C27/12GBoden      - Pite}
+OL,16,C28/12GNorrt{lje  - Str|msbro
+OL,17,GG     Sollentuna - Vallentuna
+OL,18,GG     Sundsvall  - Hudiksvall
+OL,19,GG     Wings      - V{sby
+OL,20,C29/12GPite}      - Boden
+OL,21,GG     Aspl|ven   - \rnsk|ldsv
+OL,22,C30/12GV{sby      - Wings
 OL,23,T]G          Tabell f|ljer >>>
 PN,36402
 SC,0002
@@ -33,24 +33,24 @@ CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan Norra, 38 C 2/6
 OL,2,F              S  V  F V\ F\  GM-IM    P
 OL,3,B 1 Hudiksval 18 14  1  3  0  99-29   48
-OL,4,B 2 Pite}     18 12  2  3  1  67-43   43
-OL,5,B 3 Lindl|ven 19 13  4  1  1  82-42   42
+OL,4,B 2 Pite}     19 13  2  3  1  72-44   46
+OL,5,B 3 Lindl|ven 20 13  4  1  2  87-48   43
 OL,6,B 4 Boden     19 13  4  1  1  80-48   42
-OL,7,B 5 Sundsvall 19 12  5  0  2  71-46   38
-OL,8,B 6 Str|msbro 16  9  5  1  1  45-38   30
-OL,9,C 7 Vallentun 19  7  8  4  0  67-63   29
-OL,10,C 8 V{sby     18  8  7  1  2  53-54   28
-OL,11,C 9 J{rf{lla  19  8  9  2  0  63-65   28
+OL,7,B 5 Sundsvall 20 12  5  1  2  77-51   40
+OL,8,B 6 Str|msbro 17 10  5  1  1  55-38   33
+OL,9,C 7 V{sby     19  9  7  1  2  57-56   31
+OL,10,C 8 J{rf{lla  20  9  9  2  0  67-67   31
+OL,11,C 9 Vallentun 20  7  9  4  0  70-67   29
 OL,12,C10 \rnsk|lds 19  8  9  1  1  60-61   27
-OL,13,G11 Surahamma 19  7  7  1  4  40-50   27
-OL,14,G12 Sollentun 17  8  8  0  1  46-60   25
-OL,15,G13 Kalix     20  7 11  0  2  49-58   23
-OL,16,G14 Borl{nge  20  6 11  1  2  49-62   22
-OL,17,G15 Kiruna    20  6 12  2  0  51-73   22
-OL,18,G16 Aspl|ven  16  7  9  0  0  36-52   21
-OL,19,G17 Norrt{lje 19  5 12  1  1  52-68   18
-OL,20,C18 Enk|ping  19  2 13  1  3  44-78   11
-OL,21,C19 Wings     18  1 16  0  1  32-96    4
+OL,13,G11 Surahamma 20  7  8  1  4  42-54   27
+OL,14,G12 Borl{nge  21  7 11  1  2  53-65   25
+OL,15,G13 Kiruna    21  7 12  2  0  55-74   25
+OL,16,G14 Sollentun 18  8  9  0  1  47-71   25
+OL,17,G15 Kalix     21  7 12  0  2  50-63   23
+OL,18,G16 Aspl|ven  17  7 10  0  0  37-56   21
+OL,19,G17 Norrt{lje 20  5 13  1  1  54-72   18
+OL,20,C18 Enk|ping  20  3 13  1  3  55-79   14
+OL,21,C19 Wings     19  1 17  0  1  32-106   4
 OL,22,G
 OL,23,T]G          S|dra f|ljer >>>
 PN,36403
@@ -59,26 +59,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan S|dra     C 3/6
 OL,2,G
-OL,3,C13/12FHuddinge   - M|rrum      3-4
-OL,4,G     FBoro/Vetla - Mariestad   3-2C  SD
-OL,5,G     FV{stervik  - Dalen       2-3
-OL,6,C16/12FMj|lby     - Kung{lv     3-2C  SD
-OL,7,G     FNyk|ping   - Mariestad   2-6
-OL,8,G     FTingsryd   - Boro/Vetla  6-1
-OL,9,G     FVita H{ste - Gr{storp    7-0
-OL,10,G     FDalen      - Huddinge    3-2
-OL,11,G     FTroja-Ljun - Tran}s      4-5C  SD
-OL,12,C17/12FTyringe    - Karlskrona  1-8
-OL,13,C18/12GGrums      - Hanviken
-OL,14,GG     Tran}s     - Halmstad
-OL,15,GG     Gr{storp   - Tingsryd
-OL,16,GG     M|rrum     - Troja-Ljun
-OL,17,GG     V{stervik  - Vita H{ste
-OL,18,GG     Mariestad  - Dalen
-OL,19,C19/12GHuddinge   - Nyk|ping
-OL,20,GG     Bor}s      - Mj|lby
-OL,21,C28/12GHanviken   - Huddinge
-OL,22,GG     Nyk|ping   - Vita H{ste
+OL,3,C16/12FNyk|ping   - Mariestad   2-6
+OL,4,G     FMj|lby     - Kung{lv     3-2C  SD
+OL,5,G     FTingsryd   - Boro/Vetla  6-1
+OL,6,C17/12FTyringe    - Karlskrona  1-8
+OL,7,C18/12FGrums      - Hanviken    4-0
+OL,8,G     FTran}s     - Halmstad    3-6
+OL,9,G     FGr{storp   - Tingsryd    1-4
+OL,10,G     FM|rrum     - Troja-Ljun  2-5
+OL,11,G     FV{stervik  - Vita H{ste  3-6
+OL,12,G     FMariestad  - Dalen       1-5
+OL,13,C19/12GHuddinge   - Nyk|ping
+OL,14,GG     Bor}s      - Mj|lby
+OL,15,C28/12GHanviken   - Huddinge
+OL,16,GG     Nyk|ping   - Vita H{ste
+OL,17,GG     Halmstad   - Troja-Ljun
+OL,18,GG     Mj|lby     - Tran}s
+OL,19,GG     Bor}s      - Dalen
+OL,20,GG     Kung{lv    - Grums
+OL,21,GG     Tyringe    - Tingsryd
+OL,22,GG     Boro/Vetla - V{stervik
 OL,23,T]G          Tabell f|ljer >>>
 PN,36404
 SC,0004
@@ -87,24 +87,24 @@ CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan S|dra, 38 C 4/6
 OL,2,F              S  V  F V\ F\  GM-IM    P
 OL,3,B 1 Karlskron 21 12  1  5  3  83-37   49
-OL,4,B 2 Tingsryd  20 11  3  3  3  82-48   42
-OL,5,B 3 Bor}s     21 13  6  1  1  80-49   42
-OL,6,B 4 Tran}s    21 11  5  4  1  77-51   42
-OL,7,B 5 Vita H{st 20  9  2  5  4  59-37   41
-OL,8,B 6 Dalen     20 12  5  2  1  62-45   41
-OL,9,C 7 Mariestad 20 12  5  1  2  83-51   40
-OL,10,C 8 Halmstad  20  9  5  3  3  62-46   36
-OL,11,C 9 Troja-Lju 20  7  7  2  4  56-64   29
+OL,4,B 2 Tingsryd  21 12  3  3  3  86-49   45
+OL,5,B 3 Vita H{st 21 10  2  5  4  65-40   44
+OL,6,B 4 Dalen     21 13  5  2  1  67-46   44
+OL,7,B 5 Bor}s     21 13  6  1  1  80-49   42
+OL,8,B 6 Tran}s    22 11  6  4  1  80-57   42
+OL,9,C 7 Mariestad 21 12  6  1  2  84-56   40
+OL,10,C 8 Halmstad  21 10  5  3  3  68-49   39
+OL,11,C 9 Troja-Lju 21  8  7  2  4  61-66   32
 OL,12,C10 Huddinge  20  8  8  0  4  52-57   28
 OL,13,G11 Boro/Vetl 21  6  9  4  2  59-70   28
-OL,14,G12 Hanviken  20  7  9  2  2  58-60   27
-OL,15,G13 V{stervik 20  6 10  2  2  63-75   24
-OL,16,G14 Gr{storp  20  7 11  1  1  48-75   24
-OL,17,G15 Mj|lby    20  6 11  1  2  64-70   22
-OL,18,G16 Grums     20  6 12  2  0  54-64   22
+OL,14,G12 Hanviken  21  7 10  2  2  58-64   27
+OL,15,G13 Grums     21  7 12  2  0  58-64   25
+OL,16,G14 V{stervik 21  6 11  2  2  66-81   24
+OL,17,G15 Gr{storp  21  7 12  1  1  49-79   24
+OL,18,G16 Mj|lby    20  6 11  1  2  64-70   22
 OL,19,C17 Kung{lv   20  5 11  2  2  45-83   21
 OL,20,C18 Tyringe   21  5 13  2  1  50-73   20
-OL,21,C19 M|rrum    20  6 13  0  1  44-73   19
+OL,21,C19 M|rrum    21  6 14  0  1  46-78   19
 OL,22,C20 Nyk|ping  19  2 14  0  3  23-76    9
 OL,23,T]G     Finl{ndska ligan f|ljer >>>
 PN,36405
@@ -113,25 +113,25 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Finl{ndska ligan      C 5/6
 OL,2,G
-OL,3,C14/12FK-Espoo    - Jukurit     3-0
-OL,4,C15/12FIlves      - HPK         2-4
-OL,5,G     FKooKoo     - KalPa       3-1
-OL,6,C16/12FSport      - JYP Jyv{sk  2-1
-OL,7,G     FJokerit    - Lukko       1-3
-OL,8,G     FIFK Helsin - Pelicans    3-4
-OL,9,C17/12FK{rp{t     - K-Espoo     2-3C  SD
-OL,10,G     FIlves      - KooKoo      0-3
-OL,11,C18/12GSaiPa      - HPK
-OL,12,GG     Pelicans   - TPS ]bo
-OL,13,GG     JYP Jyv{sk - [ss{t
-OL,14,GG     Jukurit    - Jokerit
-OL,15,GG     IFK Helsin - Lukko
-OL,16,GG     Tappara    - KalPa
-OL,17,C19/12GHPK        - IFK Helsin
-OL,18,GG     KooKoo     - Pelicans
-OL,19,GG     Lukko      - Ilves
-OL,20,GG     Sport      - K{rp{t
-OL,21,GG     [ss{t      - K-Espoo
+OL,3,C17/12FK{rp{t     - K-Espoo     2-3C  SD
+OL,4,G     FIlves      - KooKoo      0-3
+OL,5,C18/12FSaiPa      - HPK         4-0
+OL,6,G     FPelicans   - TPS ]bo     2-1
+OL,7,G     FJYP Jyv{sk - [ss{t       3-0
+OL,8,G     FJukurit    - Jokerit     4-5
+OL,9,G     FIFK Helsin - Lukko       5-4
+OL,10,G     FTappara    - KalPa       1-2C  SD
+OL,11,C19/12GHPK        - IFK Helsin
+OL,12,GG     KooKoo     - Pelicans
+OL,13,GG     Lukko      - Ilves
+OL,14,GG     Sport      - K{rp{t
+OL,15,GG     [ss{t      - K-Espoo
+OL,16,GG     KalPa      - Tappara
+OL,17,C20/12GJokerit    - SaiPa
+OL,18,C21/12GTPS ]bo    - K{rp{t
+OL,19,GG     Sport      - Tappara
+OL,20,C26/12GKalPa      - IFK Helsin
+OL,21,GG     Jokerit    - HPK
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
 PN,36406
@@ -141,22 +141,22 @@ CT,8,T
 OL,1,T]GISHOCKEY Finl{ndska ligan      C 6/6
 OL,2,G
 OL,3,F              S  V  F V\ F\  GM-IM    P
-OL,4,B 1 Lukko     32 20  7  4  1 102-67   69
+OL,4,B 1 Lukko     33 20  8  4  1 106-72   69
 OL,5,B 2 Ilves     34 18  9  5  2  97-69   66
-OL,6,B 3 JYP Jyv{s 31 15  8  4  4  94-78   57
-OL,7,B 4 Jukurit   34 14 12  6  2  84-77   56
-OL,8,C 5 SaiPa     29 15  8  4  2  94-65   55
-OL,9,C 6 TPS ]bo   32 14 12  4  2  90-91   52
+OL,6,B 3 JYP Jyv{s 32 16  8  4  4  97-78   60
+OL,7,B 4 SaiPa     30 16  8  4  2  98-65   58
+OL,8,C 5 Jukurit   35 14 13  6  2  88-82   56
+OL,9,C 6 TPS ]bo   33 14 13  4  2  91-93   52
 OL,10,C 7 K-Espoo   34 13 12  3  6 100-87   51
-OL,11,C 8 [ss{t     33 15 15  1  2  77-86   49
-OL,12,C 9 K{rp{t    33 11 11  4  7  89-102  48
-OL,13,C10 HPK       32 13 15  4  0  78-80   47
-OL,14,C11 IFK Helsi 31 12 12  3  4  87-85   46
-OL,15,C12 Tappara   30 12 11  2  5  77-75   45
-OL,16,G13 KalPa     32 12 15  1  4  80-87   42
-OL,17,G14 Pelicans  31 12 15  1  3  79-78   41
+OL,11,C 8 [ss{t     34 15 16  1  2  77-89   49
+OL,12,C 9 IFK Helsi 32 13 12  3  4  92-89   49
+OL,13,C10 K{rp{t    33 11 11  4  7  89-102  48
+OL,14,C11 HPK       33 13 16  4  0  78-84   47
+OL,15,C12 Tappara   31 12 11  2  6  78-77   46
+OL,16,G13 Pelicans  32 13 15  1  3  81-79   44
+OL,17,G14 KalPa     33 12 15  2  4  82-88   44
 OL,18,F15 Sport     31  8 14  5  4  62-86   38
-OL,19,F16 Jokerit   32  6 16  4  6  78-101  32
+OL,19,F16 Jokerit   33  7 16  4  6  83-105  35
 OL,20,F17 KooKoo    33  5 23  2  3  74-128  22
 OL,21,G
 OL,22,G

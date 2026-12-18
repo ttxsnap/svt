@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET SBL, damer              C 1/2
 OL,2,G
-OL,3,C5/12 FOnsala    - Lule}      69-100
-OL,4,G     FVisby     - AIK        91-63
-OL,5,C6/12 FNorrk|pin - Alvik      80-69
-OL,6,C12/12FAlvik     - Visby      70-59
-OL,7,C13/12F\stersund - H|gsbo     67-74
-OL,8,G     FEos Lund  - S|dert{lj  61-75
-OL,9,G     FNorrk|pin - Onsala     97-65
-OL,10,G     FUppsala   - Lule}      46-99
-OL,11,G     FAIK       - Brahe      78-82
-OL,12,C16/12FS|dert{lj - Norrk|pin  90-56
-OL,13,C18/12GVisby     - Uppsala
-OL,14,G     GLule}     - \stersund
-OL,15,C19/12GBrahe     - Eos Lund
-OL,16,G     GOnsala    - Alvik
-OL,17,G     GH|gsbo    - AIK
-OL,18,C6/1  GH|gsbo    - Onsala
-OL,19,G     GAIK       - Alvik
-OL,20,G     GS|dert{lj - Uppsala
-OL,21,G     GBrahe     - Norrk|pin
-OL,22,C7/1  GEos Lund  - \stersund
+OL,3,C6/12 FNorrk|pin - Alvik      80-69
+OL,4,C12/12FAlvik     - Visby      70-59
+OL,5,C13/12F\stersund - H|gsbo     67-74
+OL,6,G     FEos Lund  - S|dert{lj  61-75
+OL,7,G     FNorrk|pin - Onsala     97-65
+OL,8,G     FUppsala   - Lule}      46-99
+OL,9,G     FAIK       - Brahe      78-82
+OL,10,C16/12FS|dert{lj - Norrk|pin  90-56
+OL,11,C18/12FVisby     - Uppsala    76-69
+OL,12,G     FLule}     - \stersund 110-68
+OL,13,C19/12GBrahe     - Eos Lund
+OL,14,G     GOnsala    - Alvik
+OL,15,G     GH|gsbo    - AIK
+OL,16,C6/1  GH|gsbo    - Onsala
+OL,17,G     GAIK       - Alvik
+OL,18,G     GS|dert{lj - Uppsala
+OL,19,G     GBrahe     - Norrk|pin
+OL,20,C7/1  GEos Lund  - \stersund
+OL,21,C9/1  GUppsala   - Eos Lund
+OL,22,G     GNorrk|pin - Visby
 OL,23,T]G          Tabell f|ljer >>>
 PN,37202
 SC,0002
@@ -32,15 +32,15 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET SBL, damer              C 2/2
 OL,2,G
-OL,3,B 1 S|dert{lje  11  9  2   848-688   18
-OL,4,B 2 Lule}       10  9  1   951-587   18
-OL,5,B 3 Norrk|ping  11  8  3   844-747   16
+OL,3,B 2 Lule}       11 10  1  1061-655   20
+OL,4,B 3 Norrk|ping  11  8  3   844-747   16
+OL,5,B 4 S|dert{lje  11  9  2   848-688   18
 OL,6,B 4 Alvik       10  7  3   764-692   14
-OL,7,B 4 \stersund   10  6  4   798-789   12
-OL,8,B 4 Uppsala     10  6  4   722-692   12
-OL,9,B 5 Onsala      10  6  4   827-710   12
-OL,10,B 8 Visby       10  5  5   743-740   10
-OL,11,B 8 H|gsbo      10  2  8   616-829    4
+OL,7,B 4 \stersund   11  6  5   866-899   12
+OL,8,B 4 Uppsala     11  6  5   791-768   12
+OL,9,B 5 Visby       11  6  5   819-809   12
+OL,10,B 5 Onsala      10  6  4   827-710   12
+OL,11,G 9 H|gsbo      10  2  8   616-829    4
 OL,12,G 9 AIK         11  2  9   714-906    4
 OL,13,F11 Brahe       11  1 10   652-946    2
 OL,14,F12 Eos Lund    10  1  9   617-770    2

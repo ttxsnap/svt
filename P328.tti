@@ -1,10 +1,37 @@
 DE,SVT1 HD
 PN,32801
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 1/8
+OL,2,G                                 G 1/9
+OL,3,BIshockey NHL
+OL,4,FOttawa          - Chicago           1-5
+OL,5,C(0-1,0-0,1-4)
+OL,6,CF|rsta:G0-1 (15.56) Tyler Bertuzzi (
+OL,7,GRinzel/Frondell)
+OL,8,CAndra:G
+OL,9,CTredje:G0-2 (41.30) Oliver Moore (Kaise
+OL,10,G/Nazar), 0-3 (51.33) Artyom Levshunov (
+OL,11,GTer{v{inen/Smith), 1-3 (52.43) Andre
+OL,12,GBurakovsky (Zub/Amadio), 1-4 (57.16)
+OL,13,GOliver Moore (Nazar/Levshunov), 1-5
+OL,14,G5/4 (59.59) Teuvo Ter{v{inen (Greene/
+OL,15,GCole)
+OL,16,G
+OL,17,CSkott:G23-30 (11-7,6-14,6-9)
+OL,18,CUtv,GOTT: 5x2 1x5 CHI: 4x2 1x5 1x10
+OL,19,CDomare:GKelly Sutherland,Chris Schlenke
+OL,20,CPublik:G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32802
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,G                                 G 2/9
 OL,3,BIshockey NHL
 OL,4,FUtah            - Carolina          1-0
 OL,5,C(0-0,1-0,0-0)
@@ -26,12 +53,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32802
-SC,0002
-PS,C108
+PN,32803
+SC,0003
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 2/8
+OL,2,G                                 G 3/9
 OL,3,BIshockey NHL
 OL,4,FEdmonton        - Dallas            5-1
 OL,5,C(2-0,1-0,2-1)
@@ -53,12 +80,12 @@ OL,20,CPublik:G18188
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32803
-SC,0003
-PS,C108
+PN,32804
+SC,0004
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 3/8
+OL,2,G                                 G 4/9
 OL,3,BIshockey NHL
 OL,4,FNew Jersey      - Toronto           2-1
 OL,5,C(1-0,1-0,0-1)
@@ -80,12 +107,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32804
-SC,0004
-PS,C108
+PN,32805
+SC,0005
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 4/8
+OL,2,BIshockey NHL                     G 5/9
 OL,3,FColumbus        - Seattle           4-3
 OL,4,C(1-1,2-1,0-1,1-0)
 OL,5,CF|rsta:G1-0 (5.29) Luca Del Bel Belluz
@@ -107,12 +134,12 @@ OL,20,CPublik:G14033
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32805
-SC,0005
-PS,C108
+PN,32806
+SC,0006
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 5/8
+OL,2,BIshockey NHL                     G 6/9
 OL,3,FBoston          - St Louis          3-5
 OL,4,C(0-3,2-2,1-0)
 OL,5,CF|rsta:G0-1 (2.56) Jake Neighbours (
@@ -134,12 +161,12 @@ OL,20,CPublik:G17850
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32806
-SC,0006
-PS,C108
+PN,32807
+SC,0007
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 6/8
+OL,2,BIshockey NHL                     G 7/9
 OL,3,FPittsburgh      - Los Angeles       2-3
 OL,4,C(2-1,0-0,0-1,0-1)
 OL,5,G
@@ -161,12 +188,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32807
-SC,0007
-PS,C108
+PN,32808
+SC,0008
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 7/8
+OL,2,BIshockey NHL                     G 8/9
 OL,3,FWashington      - Detroit           1-4
 OL,4,C(0-2,1-0,0-2)
 OL,5,G
@@ -188,12 +215,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32808
-SC,0008
-PS,C108
+PN,32809
+SC,0009
+PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 8/8
+OL,2,BIshockey NHL                     G 9/9
 OL,3,FTampa Bay       - Calgary           4-3
 OL,4,C(1-0,0-3,2-0,1-0)
 OL,5,CF|rsta:G1-0 (17.52) Jake Guentzel (

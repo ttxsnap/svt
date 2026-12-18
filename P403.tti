@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,40301
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
 OL,2,D]Gfredag 18 december 13.50 svenskC 1/2
@@ -28,7 +28,7 @@ OL,22,D]GTemperatur dagen f|re inom parentes
 OL,23,D]GTemperaturer i Sverige 402
 PN,40302
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
 OL,2,D]Gfredag 18 december 13.50 svenskC 2/2

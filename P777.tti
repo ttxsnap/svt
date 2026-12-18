@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,77701
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,                              HAIB C D
 OL,2, S]   12:46:01 23/03/2021           \
@@ -28,7 +28,7 @@ OL,22,MQ^R^S  T U V
 OL,23,
 PN,77702
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,                               AHBIC D
 OL,2,MA]Ar|dEmagentaDbl}FcyanBgr|nCgulGvit
@@ -55,7 +55,7 @@ OL,22,
 OL,23,
 PN,77703
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,TEKNISK TESTSIDA  CA BHCID    rad nr  01
 OL,2,~~~~~~~~~~~~~~~~~~~02
@@ -82,7 +82,7 @@ OL,22,V`abc defg hijk lmno pqrs tuvw xyz{ |}~
 OL,23,
 PN,77704
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,A B CHDI
 OL,2,

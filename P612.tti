@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,61201
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG1(6)
 OL,2,
@@ -28,7 +28,7 @@ OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61202
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG2(6)
 OL,2,
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61203
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG3(6)
 OL,2,
@@ -82,7 +82,7 @@ OL,22,CCCCCCCURCHD
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61204
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG4(6)
 OL,2,
@@ -109,7 +109,7 @@ OL,22,G18.05B[ventyrslekCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61205
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG5(6)
 OL,2,
@@ -136,7 +136,7 @@ OL,22,G05.25BMolnbebbarnaCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61206
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG6(6)
 OL,2,

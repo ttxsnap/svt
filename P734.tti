@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,73401
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF V{rldsranking damer
 OL,2,G
@@ -28,7 +28,7 @@ OL,22,G
 OL,23,T]G   LPGA-touren resultat f|ljer >>>
 PN,73402
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF LPGA-touren resultat
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,T]G   LPGA-touren ranking f|ljer >>>
 PN,73403
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF LPGA-touren ranking
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,F129.CMadelene Sagstr|m    CSWEF   95,53
 OL,23,T]G  Europatouren resultat f|ljer >>>
 PN,73404
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF Europatouren damer resultat
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,G
 OL,23,T]G   Europatouren ranking f|ljer >>>
 PN,73405
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF Europatouren damer ranking
 OL,2,G

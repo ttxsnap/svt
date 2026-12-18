@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,74101
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (h) Bryssel
 OL,2,BL{ngdhopp
@@ -28,7 +28,7 @@ OL,22,F 2.GMykolas Alekna        GLTUF   70,14
 OL,23,T]G
 PN,74102
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (h) Bryssel
 OL,2,F 3.GRoje Stona            GJAMF   68,86
@@ -55,7 +55,7 @@ OL,22,F 2.GJordan Geist          GUSAF   22,23
 OL,23,T]G
 PN,74103
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (h) Bryssel
 OL,2,F 3.GJoe Kovacs            GUSAF   22,09
@@ -82,7 +82,7 @@ OL,22,F 3.GSimon Kiprop Koech    GKENF 8:11,15
 OL,23,T]G
 PN,74104
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (h) Bryssel
 OL,2,B400 meter h{ck

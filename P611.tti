@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,61101
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn Fredag 18/12GGGGGGGGG1(5)
 OL,2,
@@ -28,7 +28,7 @@ OL,22,G08.35BCowboyhamstern BillyCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61102
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn Fredag 18/12GGGGGGGGG2(5)
 OL,2,
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61103
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn Fredag 18/12GGGGGGGGG3(5)
 OL,2,
@@ -82,7 +82,7 @@ OL,22,G14.40BTheodosiaCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61104
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn Fredag 18/12GGGGGGGGG4(5)
 OL,2,
@@ -109,7 +109,7 @@ OL,22,G18.15BDaniel Tigers kvarterCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61105
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,D]GMSVT Barn Fredag 18/12GGGGGGGGG5(5)
 OL,2,

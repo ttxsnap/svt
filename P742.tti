@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,74201
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (d) Bryssel
 OL,2,BKula
@@ -28,7 +28,7 @@ OL,22,F 2.GLeyanis Perez         GCUBF   14,82
 OL,23,T]G
 PN,74202
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (d) Bryssel
 OL,2,F 3.GDavisleydi Velazco    GCUBF   14,73
@@ -55,7 +55,7 @@ OL,22,F 3.GNickisha Pryce        GJAMF   49,36
 OL,23,T]G
 PN,74203
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (d) Bryssel
 OL,2,BH|jdhopp
@@ -82,7 +82,7 @@ OL,22,B800 meter
 OL,23,F 1.GAudrey Werro          GSUIF 1:54,75
 PN,74204
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFRIIDROT Diamond League (d) Bryssel
 OL,2,F 2.GFemke Bol             GNEDF 1:54,81

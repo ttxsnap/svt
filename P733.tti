@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,73301
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF V{rldsranking herrar
 OL,2,BSenast {ndrad 2026-12-18
@@ -28,7 +28,7 @@ OL,22,F371.CCharlie Lindh        CSWEF    0,40
 OL,23,T]G   PGA-touren resultat f|ljer >>>
 PN,73302
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF PGA-touren resultat
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,F  8.GJoo-Hyung Kim GKORF-21F59-71-65
 OL,23,T]G    PGA-touren ranking f|ljer >>>
 PN,73303
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF PGA-touren ranking
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,G
 OL,23,T]G  Europatouren resultat f|ljer >>>
 PN,73304
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF Europatouren resultat
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,F 69.CJens Dantorp  CSWEF -3F69-72 CUT
 OL,23,T]G   Europatouren ranking f|ljer >>>
 PN,73305
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GGOLF Europatouren ranking
 OL,2,G

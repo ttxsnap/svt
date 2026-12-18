@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,74601
-SC,0000
-PS,C118
+SC,0001
+PS,8100
 CT,8,T
 OL,1,T]GSPEEDWAY Svenska Ligan
 OL,2,G
@@ -27,35 +27,8 @@ OL,21,G
 OL,22,G
 OL,23,T]G        Grand Prix f|ljer >>>
 PN,74602
-SC,0001
-PS,C108
-CT,8,T
-OL,1,T]GSPEEDWAY Svenska Ligan
-OL,2,G
-OL,3,B
-OL,4,G
-OL,5,C 1.CSmederna    C14C11C 0C 3C698-565C28
-OL,6,C 2.CV{stervik   C14C11C 0C 3C657-561C28
-OL,7,C 3.CIndianerna  C14C 9C 1C 4C683-577C24
-OL,8,C 4.CLejonen     C14C 9C 1C 4C679-581C24
-OL,9,C 5.CDackarna    C14C 7C 0C 7C624-635C17
-OL,10,C 6.CVargarna    C14C 4C 0C10C599-624C10
-OL,11,G 7.GRospiggarna G14G 3G 0G11G530-730G 7
-OL,12,G 8.GPiraterna   G14G 1G 0G13G537-724G 2
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G        Grand Prix f|ljer >>>
-PN,74603
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSPEEDWAY Grand Prix
 OL,2,G
@@ -80,9 +53,9 @@ OL,20,F16.GMaksymilian Pawelczak     GPOL G  1
 OL,21,F17.GAntoni Kawczynski         GPOL G
 OL,22,F18.GMikolaj Duchinski         GPOL G
 OL,23,T]G          Tabell f|ljer >>>
-PN,74604
+PN,74603
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSPEEDWAY Grand Prix
 OL,2,BSt{llning f|rare - 2026-09-26

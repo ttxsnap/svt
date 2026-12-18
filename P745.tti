@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,74501
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -28,7 +28,7 @@ OL,22,G
 OL,23,T]G
 PN,74502
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,T]G
 PN,74503
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,G
 OL,23,T]G
 PN,74504
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,G
 OL,23,T]G
 PN,74505
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -136,7 +136,7 @@ OL,22,G
 OL,23,T]G
 PN,74506
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -163,7 +163,7 @@ OL,22,G
 OL,23,T]G
 PN,74507
 SC,0007
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -190,7 +190,7 @@ OL,22,G
 OL,23,T]G
 PN,74508
 SC,0008
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,G
@@ -217,7 +217,7 @@ OL,22,G
 OL,23,T]G
 PN,74509
 SC,0009
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GMOTOR Rally-VM
 OL,2,BSt{llning f|rare - 2026-10-05
@@ -242,30 +242,3 @@ OL,20,F18.GDaniel Sordo       GESP/HyundaiF 10
 OL,21,F19.GRoope Korhonen     GFIN/Toyota F  9
 OL,22,F20.GDiego Dominguez    GPAR/Toyota F  8
 OL,23,T]G                 >>>
-PN,74510
-SC,0012
-PS,C108
-CT,8,T
-OL,1,T]GMOTOR Rally-VM
-OL,2,G
-OL,3,BRally Italien
-OL,4,B14. Etapp          B           Avslutad
-OL,5,G
-OL,6,F 1.CO. Solberg   CToyota   F    16:01,7
-OL,7,F 2.GS. Pajari    GToyota   F       +7,8
-OL,8,F 3.GA. Fourmaux  GHyundai  F       +9,2
-OL,9,F 4.GE. Evans     GToyota   F      +14,0
-OL,10,F 5.GS. Ogier     GToyota   F      +18,8
-OL,11,F 6.GT. Katsuta   GToyota   F      +20,5
-OL,12,F 7.GR. Virves    GToksport F      +45,8
-OL,13,F 8.GE. Lindholm  GSkoda    F      +47,2
-OL,14,F 9.GJ. Armstrong GFord     F      +51,9
-OL,15,F10.GT. Neuville  GHyundai  F      +52,4
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G

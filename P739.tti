@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,73901
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
@@ -28,7 +28,7 @@ OL,22,G
 OL,23,T]G
 PN,73902
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,T]G
 PN,73903
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,G
 OL,23,T]G
 PN,73904
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,F 68.CAlvar Myhlback         CSWE    C72
 OL,23,T]G
 PN,73905
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
@@ -136,7 +136,7 @@ OL,22,F 83.CCalle Halfvarsson      CSWE     C9
 OL,23,T]G
 PN,73906
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G

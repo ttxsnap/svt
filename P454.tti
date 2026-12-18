@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,45401
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 1/10
 OL,2,G
@@ -28,7 +28,7 @@ OL,22,F11GFolarin Balogun   GUSA            F3
 OL,23,T]G               >>>
 PN,45402
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 2/10
 OL,2,G
@@ -55,7 +55,7 @@ OL,22,F29GDaniel Munoz      GColombia       F2
 OL,23,T]G               >>>
 PN,45403
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 3/10
 OL,2,G
@@ -82,7 +82,7 @@ OL,22,F29GYouri Tielemans   GBelgien        F2
 OL,23,T]G               >>>
 PN,45404
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 4/10
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,F58GBaris Alper YilmazGTurkiet        F1
 OL,23,T]G               >>>
 PN,45405
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 5/10
 OL,2,G
@@ -136,7 +136,7 @@ OL,22,F58GGabriel MartinelliGBrasilien      F1
 OL,23,T]G               >>>
 PN,45406
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 6/10
 OL,2,G
@@ -163,7 +163,7 @@ OL,22,F58GJan Paul van HeckeGNederl{nderna  F1
 OL,23,T]G               >>>
 PN,45407
 SC,0007
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 7/10
 OL,2,G
@@ -190,7 +190,7 @@ OL,22,F58GLivano Comenencia GCuracao        F1
 OL,23,T]G               >>>
 PN,45408
 SC,0008
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 8/10
 OL,2,G
@@ -217,7 +217,7 @@ OL,22,F58GNestory Irankunda GAustralien     F1
 OL,23,T]G               >>>
 PN,45409
 SC,0009
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C 9/10
 OL,2,G
@@ -244,7 +244,7 @@ OL,22,F58GThapelo Maseko    GSydafrika      F1
 OL,23,T]G               >>>
 PN,45410
 SC,0010
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL VM                     C10/10
 OL,2,G

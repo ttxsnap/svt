@@ -1,47 +1,47 @@
 DE,SVT1 HD
 PN,34101
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Turkiska ligan         C 1/8
 OL,2,G
-OL,3,C11/12FCorum FK    - Amedspor      0-4
-OL,4,C12/12FErzurumspor - Kasimpasa     0-1
-OL,5,G     FAlanyaspor  - Samsunspor    1-2
-OL,6,G     FEy~pspor    - Galatasaray   0-4
-OL,7,C13/12FKocaelispor - Genclerbirl   2-1
-OL,8,G     FRizespor    - Basaksehir    2-0
-OL,9,G     FG|ztepe     - Konyaspor     3-1
-OL,10,G     FFenerbahce  - Trabzonspor   3-1
-OL,11,C14/12FGaziantep   - Besiktas      1-3
-OL,12,C18/12GKasimpasa   - Fenerbahce
-OL,13,G     GAmedspor    - G|ztepe
-OL,14,C19/12GKonyaspor   - Ey~pspor
-OL,15,G     GBasaksehir  - Erzurumspor
-OL,16,G     GGalatasaray - Alanyaspor
-OL,17,C20/12GGenclerbirl - Corum FK
-OL,18,G     GSamsunspor  - Gaziantep
-OL,19,G     GBesiktas    - Rizespor
-OL,20,C21/12GTrabzonspor - Kocaelispor
+OL,3,C12/12FAlanyaspor  - Samsunspor    1-2
+OL,4,G     FEy~pspor    - Galatasaray   0-4
+OL,5,C13/12FKocaelispor - Genclerbirl   2-1
+OL,6,G     FRizespor    - Basaksehir    2-0
+OL,7,G     FG|ztepe     - Konyaspor     3-1
+OL,8,G     FFenerbahce  - Trabzonspor   3-1
+OL,9,C14/12FGaziantep   - Besiktas      1-3
+OL,10,C18/12FKasimpasa   - Fenerbahce    0-0
+OL,11,G     FAmedspor    - G|ztepe       3-0
+OL,12,C19/12GKonyaspor   - Ey~pspor
+OL,13,G     GBasaksehir  - Erzurumspor
+OL,14,G     GGalatasaray - Alanyaspor
+OL,15,C20/12GGenclerbirl - Corum FK
+OL,16,G     GSamsunspor  - Gaziantep
+OL,17,G     GBesiktas    - Rizespor
+OL,18,C21/12GTrabzonspor - Kocaelispor
+OL,19,C15/1 GGaziantep   - Galatasaray
+OL,20,C16/1 GRizespor    - Genclerbirl
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
 PN,34102
 SC,0002
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Turkiska ligan         C 2/8
 OL,2,G
 OL,3,B 1 Galatasaray   15 12  2  1  37-19  38
 OL,4,G 2 Trabzonspor   15 11  1  3  32-11  34
-OL,5,G 3 Besiktas      15 10  2  3  37-18  32
-OL,6,G 4 Amedspor      15  9  3  3  35-19  30
-OL,7,G 5 Fenerbahce    15  8  3  4  39-15  27
-OL,8,G 6 Kasimpasa     15  7  6  2  23-16  27
+OL,5,G 3 Amedspor      16 10  3  3  38-19  33
+OL,6,G 4 Besiktas      15 10  2  3  37-18  32
+OL,7,G 5 Fenerbahce    16  8  4  4  39-15  28
+OL,8,G 6 Kasimpasa     16  7  7  2  23-16  28
 OL,9,G 7 Kocaelispor   15  8  3  4  20-14  27
 OL,10,G 8 Basaksehir    15  7  3  5  30-24  24
 OL,11,G 9 Rizespor      15  7  2  6  22-21  23
-OL,12,G10 G|ztepe       15  6  4  5  27-22  22
+OL,12,G10 G|ztepe       16  6  4  6  27-25  22
 OL,13,G11 Corum FK      15  5  1  9  23-33  16
 OL,14,G12 Genclerbirlig 15  4  3  8  15-26  15
 OL,15,G13 Erzurumspor F 15  4  3  8  12-24  15
@@ -55,7 +55,7 @@ OL,22,G
 OL,23,T]G      Grekiska ligan f|ljer >>>
 PN,34103
 SC,0003
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Grekiska ligan         C 3/8
 OL,2,C12/12FIraklis     - Aris          1-2
@@ -82,7 +82,7 @@ OL,22,G     GAris        - PAOK
 OL,23,T]G          Tabell f|ljer >>>
 PN,34104
 SC,0004
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Grekiska ligan         C 4/8
 OL,2,G
@@ -109,7 +109,7 @@ OL,22,G
 OL,23,T]G    Schweiziska ligan f|ljer >>>
 PN,34105
 SC,0005
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Schweiziska ligan      C 5/8
 OL,2,G
@@ -136,7 +136,7 @@ OL,22,C17/1 GZ~rich      - Lausanne
 OL,23,T]G          Tabell f|ljer >>>
 PN,34106
 SC,0006
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Schweiziska ligan      C 6/8
 OL,2,G
@@ -163,7 +163,7 @@ OL,22,G
 OL,23,T]G    M{sterskapsserien f|ljer >>>
 PN,34107
 SC,0007
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 7/8
 OL,2,C5/12 FAberdeen    - Dundee U      1-2
@@ -190,7 +190,7 @@ OL,22,G     GDundee U    - Celtic
 OL,23,T]G          Tabell f|ljer >>>
 PN,34108
 SC,0008
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 8/8
 OL,2,G
