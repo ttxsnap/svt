@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,35301
 SC,0001
-PS,C108
+PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY SSL, damer
 OL,2,C5/12 FPixbo      - Thorengrup   1-5
@@ -28,7 +28,7 @@ OL,22,C6/1  GLund       - Endre
 OL,23,T]G          Tabell f|ljer >>>
 PN,35302
 SC,0002
-PS,8100
+PS,C108
 CT,8,T
 OL,1,T]GINNEBANDY SSL, damer
 OL,2,G

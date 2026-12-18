@@ -3,7 +3,7 @@ PN,42501
 SC,0001
 PS,C108
 CT,8,T
-OL,1,D]GDalarna                  18/12 12:15
+OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFBjurs}s     CFj{terv}len
 OL,3,HB           IFBerg & Sj|  C
 OL,4, Temperatur   F-1          CSt{ngt f s{s
@@ -30,15 +30,15 @@ PN,42502
 SC,0002
 PS,C108
 CT,8,T
-OL,1,D]GDalarna                  18/12 12:15
+OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFOrsa        CRomme Alpin
 OL,3,HB           IFGr|nklitt   C
 OL,4, Temperatur   F-5          CEnd helg|pp
 OL,5, V{der/Vind   FMulet/Svag  CMulet/Lugnt
-OL,6, Sn| i terr{ngF16/-        C7/-
+OL,6, Sn| i terr{ngF16/-        C5/-
 OL,7, Sn| nedfarterF82          C120
-OL,8, Nedfarter \/SF0/24        C0/34
-OL,9, Liftar \/S   F0/14        C0/14
+OL,8, Nedfarter \/SF0/24        C31/3
+OL,9, Liftar \/S   F0/14        C14/0
 OL,10, Snowb/L{ngdspFS/12 km     CS/0 km
 OL,11, Information  F0250-46212  C0243-795800
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -57,7 +57,7 @@ PN,42503
 SC,0003
 PS,C108
 CT,8,T
-OL,1,D]GDalarna                  18/12 12:15
+OL,1,D]GDalarna                  18/12 14:15
 OL,2,HB           IFSt|ten      C
 OL,3,HB           IFi S{len     C
 OL,4, Temperatur   F0           C

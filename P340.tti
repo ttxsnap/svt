@@ -1,7 +1,7 @@
 DE,SVT1 HD
 PN,34001
 SC,0001
-PS,8100
+PS,C108
 CT,8,T
 OL,1,T]GFOTBOLL Franska ligan          C 1/6
 OL,2,G
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,T]GFOTBOLL Franska ligan          C 2/6
 OL,2,G
 OL,3,B 1 Paris SG      14 11  2  1  31-12  35
-OL,4,G 2 Marseille     14  9  0  5  29-18  27
+OL,4,G 2 Marseille     14  9  0  5  29-18  26
 OL,5,G 3 Paris FC      14  7  3  4  21-13  24
 OL,6,G 4 Lyon          14  7  2  5  20-15  23
 OL,7,G 5 Monaco        14  6  5  3  21-18  23

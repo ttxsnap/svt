@@ -6,11 +6,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 1/12
 OL,2,G
 OL,3,BGrupp 1
-OL,4,C21/2 GSirius      - Helsingborg
-OL,5,G     GTrollh{ttan - Varberg
+OL,4,C20/2 GTrollh{ttan - Varberg
+OL,5,C21/2 GSirius      - Helsingborg
 OL,6,C28/2 GTrollh{ttan - Sirius
 OL,7,G     GVarberg     - Helsingborg
-OL,8,C7/3  GHelsingborg - Trollh{ttan
+OL,8,C6/3  GHelsingborg - Trollh{ttan
 OL,9,G     GSirius      - Varberg
 OL,10,G
 OL,11,G
@@ -33,10 +33,10 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 2/12
 OL,2,G
 OL,3,BGrupp 2
-OL,4,C21/2 GHammarby    - Norrby
-OL,5,G     GFalun       - Norrk|ping
-OL,6,C28/2 GFalun       - Hammarby
-OL,7,G     GNorrk|ping  - Norrby
+OL,4,C20/2 GHammarby    - Norrby
+OL,5,C21/2 GFalun       - Norrk|ping
+OL,6,C26/2 GNorrk|ping  - Norrby
+OL,7,C28/2 GFalun       - Hammarby
 OL,8,C7/3  GNorrby      - Falun
 OL,9,G     GHammarby    - Norrk|ping
 OL,10,G
@@ -60,11 +60,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 3/12
 OL,2,G
 OL,3,BGrupp 3
-OL,4,C21/2 GDjurg}rden  - Nordic U
-OL,5,G     GIFK Sk|vde  - Degerfors
-OL,6,C28/2 GIFK Sk|vde  - Djurg}rden
-OL,7,G     GDegerfors   - Nordic U
-OL,8,C7/3  GNordic U    - IFK Sk|vde
+OL,4,C19/2 GIFK Sk|vde  - Degerfors
+OL,5,C21/2 GDjurg}rden  - Nordic U
+OL,6,C27/2 GDegerfors   - Nordic U
+OL,7,G     GIFK Sk|vde  - Djurg}rden
+OL,8,C6/3  GNordic U    - IFK Sk|vde
 OL,9,G     GDjurg}rden  - Degerfors
 OL,10,G
 OL,11,G
@@ -87,11 +87,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 4/12
 OL,2,G
 OL,3,BGrupp 4
-OL,4,C21/2 GH{cken      - Oddevold
+OL,4,C20/2 GH{cken      - Oddevold
 OL,5,G     GHalmstad    - Sandviken
-OL,6,C28/2 GSandviken   - H{cken
-OL,7,G     GHalmstad    - Oddevold
-OL,8,C7/3  GOddevold    - Sandviken
+OL,6,C27/2 GHalmstad    - Oddevold
+OL,7,G     GSandviken   - H{cken
+OL,8,C6/3  GOddevold    - Sandviken
 OL,9,G     GH{cken      - Halmstad
 OL,10,G
 OL,11,G
@@ -114,10 +114,10 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 5/12
 OL,2,G
 OL,3,BGrupp 5
-OL,4,C21/2 GV{ster}s    - \ster
-OL,5,G     G\rgryte     - Ljungskile
-OL,6,C28/2 GLjungskile  - V{ster}s
-OL,7,G     G\rgryte     - \ster
+OL,4,C20/2 G\rgryte     - Ljungskile
+OL,5,C21/2 GV{ster}s    - \ster
+OL,6,C27/2 GLjungskile  - V{ster}s
+OL,7,C28/2 G\rgryte     - \ster
 OL,8,C7/3  G\ster       - Ljungskile
 OL,9,G     GV{ster}s    - \rgryte
 OL,10,G
@@ -143,9 +143,9 @@ OL,2,G
 OL,3,BGrupp 6
 OL,4,C21/2 GElfsborg    - \stersund
 OL,5,G     GKalmar      - Landskrona
-OL,6,C28/2 GLandskrona  - Elfsborg
-OL,7,G     GKalmar      - \stersund
-OL,8,C7/3  G\stersund   - Landskrona
+OL,6,C27/2 GLandskrona  - Elfsborg
+OL,7,C28/2 GKalmar      - \stersund
+OL,8,C5/3  G\stersund   - Landskrona
 OL,9,G     GElfsborg    - Kalmar
 OL,10,G
 OL,11,G
@@ -168,11 +168,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 7/12
 OL,2,G
 OL,3,BGrupp 7
-OL,4,C21/2 GGais        - \rebro
-OL,5,G     GFBK Karlsta - G|teborg
-OL,6,C28/2 GFBK Karlsta - Gais
-OL,7,G     GG|teborg    - \rebro
-OL,8,C7/3  G\rebro      - FBK Karlsta
+OL,4,C19/2 GGais        - \rebro
+OL,5,C20/2 GFBK Karlsta - G|teborg
+OL,6,C27/2 GFBK Karlsta - Gais
+OL,7,C1/3  GG|teborg    - \rebro
+OL,8,C8/3  G\rebro      - FBK Karlsta
 OL,9,G     GGais        - G|teborg
 OL,10,G
 OL,11,G
@@ -195,10 +195,10 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen herrar   C 8/12
 OL,2,G
 OL,3,BGrupp 8
-OL,4,C21/2 GMalm|       - V{rnamo
-OL,5,G     GKarlberg    - AIK
-OL,6,C28/2 GKarlberg    - Malm|
-OL,7,G     GAIK         - V{rnamo
+OL,4,C20/2 GMalm|       - V{rnamo
+OL,5,C21/2 GKarlberg    - AIK
+OL,6,C27/2 GAIK         - V{rnamo
+OL,7,C28/2 GKarlberg    - Malm|
 OL,8,C7/3  GV{rnamo     - Karlberg
 OL,9,G     GMalm|       - AIK
 OL,10,G
@@ -222,10 +222,10 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen damer    C 9/12
 OL,2,G
 OL,3,BGrupp 1
-OL,4,C7/2  GH{cken      - V{xj|
-OL,5,G     GUme}        - Djurg}rden
-OL,6,C14/2 GUme}        - H{cken
-OL,7,G     GDjurg}rden  - V{xj|
+OL,4,C7/2  GUme}        - Djurg}rden
+OL,5,G     GH{cken      - V{xj|
+OL,6,C13/2 GDjurg}rden  - V{xj|
+OL,7,C14/2 GUme}        - H{cken
 OL,8,C21/2 GV{xj|       - Ume}
 OL,9,G     GH{cken      - Djurg}rden
 OL,10,G
@@ -249,11 +249,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen damer    C10/12
 OL,2,G
 OL,3,BGrupp 2
-OL,4,C7/2  GHammarby    - Norrk|ping
-OL,5,G     GLink|ping   - BP
+OL,4,C6/2  GLink|ping   - BP
+OL,5,C12/2 GBP          - Norrk|ping
 OL,6,C14/2 GLink|ping   - Hammarby
-OL,7,G     GBP          - Norrk|ping
-OL,8,C21/2 GNorrk|ping  - Link|ping
+OL,7,C18/2 GHammarby    - Norrk|ping
+OL,8,C22/2 GNorrk|ping  - Link|ping
 OL,9,G     GHammarby    - BP
 OL,10,G
 OL,11,G
@@ -278,8 +278,8 @@ OL,2,G
 OL,3,BGrupp 3
 OL,4,C7/2  GMalm|       - Pite}
 OL,5,G     GElfsborg    - Vittsj|
-OL,6,C14/2 GElfsborg    - Malm|
-OL,7,G     GVittsj|     - Pite}
+OL,6,C14/2 GVittsj|     - Pite}
+OL,7,G     GElfsborg    - Malm|
 OL,8,C21/2 GPite}       - Elfsborg
 OL,9,G     GMalm|       - Vittsj|
 OL,10,G
@@ -303,11 +303,11 @@ CT,8,T
 OL,1,T]GFOTBOLL Svenska Cupen damer    C12/12
 OL,2,G
 OL,3,BGrupp 4
-OL,4,C7/2  GAIK         - Eskilstuna
+OL,4,C6/2  GAIK         - Eskilstuna
 OL,5,G     GKristiansta - Roseng}rd
-OL,6,C14/2 GRoseng}rd   - AIK
+OL,6,C13/2 GRoseng}rd   - AIK
 OL,7,G     GKristiansta - Eskilstuna
-OL,8,C21/2 GEskilstuna  - Roseng}rd
+OL,8,C20/2 GEskilstuna  - Roseng}rd
 OL,9,G     GAIK         - Kristiansta
 OL,10,G
 OL,11,G
