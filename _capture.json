@@ -1,0 +1,19 @@
+{
+ "service": "SVT1 HD",
+ "pid": 6203,
+ "pages": 270,
+ "subpages": 601,
+ "hex_pages": [],
+ "saved": "2026-12-18T12:31:30+0000",
+ "header": {
+  "page": "100",
+  "raw": "SVT Text\u0003100\u0007Fre 18 dec\u000313:31:10"
+ },
+ "x26_pages": 1,
+ "rolling_pages": [],
+ "data_pages": {},
+ "dvr_overflows": 0,
+ "cn_db": 32.12,
+ "mhz": 338,
+ "kept_missing": {}
+}

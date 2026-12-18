@@ -1,0 +1,190 @@
+DE,SVT1 HD
+PN,34801
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, Norra G|talC 1/7
+OL,2,C3/10 FStenungsund - IFK Sk|vde    0-3
+OL,3,G     FHusqvarna   - V{nersb IF    4-0
+OL,4,G     FSkara       - Kumla         3-1
+OL,5,G     FLidk|ping   - V{nersb FK    1-0
+OL,6,C4/10 FAhlafors    - Motala        6-2
+OL,7,G     FIF Karlstad - Tord          1-3
+OL,8,C5/10 FHerrestad   - Grebbestad    3-1
+OL,9,C8/10 FV{nersb FK  - Kumla         3-3
+OL,10,C9/10 FIFK Sk|vde  - Skara         0-1
+OL,11,C10/10FTord        - Grebbestad    1-1
+OL,12,G     FMotala      - Lidk|ping     1-3
+OL,13,G     FAhlafors    - Stenungsund   1-3
+OL,14,C11/10FHusqvarna   - Herrestad     1-0
+OL,15,G     FIF Karlstad - V{nersb IF    4-0
+OL,16,C17/10FKumla       - IF Karlstad   3-1
+OL,17,G     FHerrestad   - Ahlafors      2-6
+OL,18,G     FV{nersb IF  - IFK Sk|vde    0-1
+OL,19,G     FStenungsund - Husqvarna     2-0
+OL,20,G     FSkara       - Motala        6-2
+OL,21,G     FLidk|ping   - Tord          3-0
+OL,22,G     FGrebbestad  - V{nersb FK    2-3
+OL,23,T]G  Tabell Norra G|taland f|ljer >>>
+PN,34802
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, Norra G|talC 2/7
+OL,2,G
+OL,3,B 1 Husqvarna     26 21  3  2  59-20  66
+OL,4,C 2 Skara         26 18  5  3  58-28  59
+OL,5,G 3 IFK Sk|vde    26 15  5  6  43-26  50
+OL,6,G 4 Ahlafors      26 13  7  6  62-33  46
+OL,7,G 5 Grebbestad    26 12  4 10  46-40  40
+OL,8,G 6 Stenungsunds  26 11  6  9  48-34  39
+OL,9,G 7 Herrestad     26 10  7  9  46-50  37
+OL,10,G 8 Lidk|ping     26  9  6 11  35-43  33
+OL,11,G 9 V{nersb FK    26  9  5 12  36-45  32
+OL,12,G10 Kumla         26  7  8 11  29-46  29
+OL,13,G11 Motala        26  6  8 12  38-47  26
+OL,14,C12 Tord          26  4 10 12  30-47  22
+OL,15,F13 IF Karlstad   26  3  7 16  29-50  16
+OL,16,F14 V{nersb IF    26  2  3 21  24-74   9
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G Matcher V{stra G|taland f|ljer >>>
+PN,34803
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, V{stra G|taC 3/7
+OL,2,C2/10 FHestrafors  - Onsala        0-1
+OL,3,G     FTorslanda   - Kongah{lla    2-0
+OL,4,G     FLindome     - Galtab{ck     4-3
+OL,5,G     FQviding     - Landvetter    0-1
+OL,6,C3/10 F]storp      - Dalstorp      1-3
+OL,7,G     FB|ljan      - Jonsered      0-1
+OL,8,C4/10 FAstrio      - V Fr|lunda    1-1
+OL,9,C9/10 FLindome     - B|ljan        1-3
+OL,10,C10/10FDalstorp    - Jonsered      3-2
+OL,11,G     FLandvetter  - Astrio        1-0
+OL,12,G     FOnsala      - ]storp        2-1
+OL,13,G     FKongah{lla  - Qviding       1-2
+OL,14,C11/10FV Fr|lunda  - Torslanda     0-1
+OL,15,G     FGaltab{ck   - Hestrafors    4-2
+OL,16,C18/10FHestrafors  - Landvetter    2-3
+OL,17,G     FJonsered    - V Fr|lunda    2-3
+OL,18,G     F]storp      - Galtab{ck     4-0
+OL,19,G     FTorslanda   - Onsala        3-2
+OL,20,G     FQviding     - Lindome       3-1
+OL,21,G     FB|ljan      - Kongah{lla    1-3
+OL,22,G     FAstrio      - Dalstorp      1-5
+OL,23,T]G  Tabell V{stra G|taland f|ljer >>>
+PN,34804
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, V{stra G|taC 4/7
+OL,2,G
+OL,3,B 1 Landvetter    26 19  3  4  46-21  60
+OL,4,C 2 Dalstorp      26 15  7  4  55-29  52
+OL,5,G 3 Jonsered      26 12  6  8  44-43  42
+OL,6,G 4 Hestrafors    26 12  5  9  52-46  41
+OL,7,G 5 V Fr|lunda    26 11  7  8  48-42  40
+OL,8,G 6 Qviding       26 12  4 10  49-46  40
+OL,9,G 7 B|ljan        26 10  7  9  40-36  37
+OL,10,G 8 Lindome       26 11  4 11  48-46  37
+OL,11,G 9 Torslanda     26  9  7 10  43-44  34
+OL,12,G10 Onsala        26  9  6 11  37-41  33
+OL,13,G11 Kongah{lla    26  8  6 12  39-48  30
+OL,14,C12 ]storp        26  8  5 13  34-43  29
+OL,15,F13 Galtab{ck     26  6  5 15  42-52  23
+OL,16,F14 Astrio        26  2  4 20  23-63  10
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G  Matcher S|dra G|taland f|ljer >>>
+PN,34805
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, S|dra G|talC 5/7
+OL,2,C2/10 FLilla Torg  - Nosaby        2-3
+OL,3,G     FStaffanstor - S|lvesborg    4-0
+OL,4,C3/10 FV{xj| Norra - Karlshamn     0-2
+OL,5,G     FTorn        - Oskarshamn    0-2
+OL,6,C4/10 FBerga       - \sterlen      3-0
+OL,7,G     FKarlskrona  - Linero        2-1
+OL,8,G     FIFK Trelleb - R{ppe         2-0
+OL,9,C10/10FS|lvesborg  - Lilla Torg    1-1
+OL,10,G     FLinero      - V{xj| Norra   3-1
+OL,11,G     FR{ppe       - Nosaby        1-2
+OL,12,C11/10F\sterlen    - Torn          5-0
+OL,13,G     FKarlshamn   - Staffanstor   0-2
+OL,14,G     FIFK Trelleb - Karlskrona    2-1
+OL,15,C12/10FOskarshamn  - Berga         1-3
+OL,16,C18/10FBerga       - Linero        0-2
+OL,17,G     FV{xj| Norra - Oskarshamn    4-1
+OL,18,G     FTorn        - S|lvesborg    0-6
+OL,19,G     FStaffanstor - IFK Trelleb   3-1
+OL,20,G     FNosaby      - \sterlen      1-0
+OL,21,G     FLilla Torg  - Karlshamn     5-1
+OL,22,G     FKarlskrona  - R{ppe         4-0
+OL,23,T]G  Tabell S|dra G|taland f|ljer >>>
+PN,34806
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Division 2, S|dra G|talC 6/7
+OL,2,G
+OL,3,B 1 Karlskrona    26 20  3  3  68-23  63
+OL,4,C 2 IFK Trellebor 26 16  5  5  54-27  53
+OL,5,G 3 Oskarshamn    26 14  3  9  62-37  45
+OL,6,G 4 Nosaby        26 13  6  7  45-40  45
+OL,7,G 5 Linero        26 14  2 10  50-42  44
+OL,8,G 6 Berga         26 13  4  9  55-39  43
+OL,9,G 7 V{xj| Norra   26 10  8  8  36-37  38
+OL,10,G 8 \sterlen      26  9  6 11  42-42  33
+OL,11,G 9 Staffanstorp  26  8  8 10  42-42  32
+OL,12,G10 Lilla Torg    26  7 11  8  39-43  32
+OL,13,G11 S|lvesborg    26 10  2 14  42-47  32
+OL,14,C12 Torn          26  7  0 19  31-74  21
+OL,15,F13 R{ppe         26  4  6 16  26-59  18
+OL,16,F14 Karlshamn     26  4  2 20  27-67  14
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G  Matcher Division 2 kval f|ljer >>>
+PN,34807
+SC,0007
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL Division 2 kval        C 7/7
+OL,2,G
+OL,3,BFinal
+OL,4,C24/10FBergn{se - Fr{nsta    0-8
+OL,5,G     FWoody's  - Tord       0-1
+OL,6,G     FNK Croat - Torn       2-2
+OL,7,G     FVallentu - Liding|    0-3
+OL,8,G     FHanviken - Syriansk   2-3
+OL,9,G     FHalmia   - ]storp     2-0
+OL,10,C30/10BTorn    F- NK Croat  0-0,5-4Fstr
+OL,11,C31/10BFr{nsta F- Bergn{se   2-1
+OL,12,G     BTord    F- Woody's    6-1
+OL,13,G     F]storp   -BHalmia   F 1-0
+OL,14,G     BLiding| F- Vallentu   3-1
+OL,15,C1/11 BSyrianskF- Hanviken  7-5,4-5Ff|rl
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G  Tabell Norra G|taland f|ljer >>>

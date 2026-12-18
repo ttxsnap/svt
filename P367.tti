@@ -1,0 +1,55 @@
+DE,SVT1 HD
+PN,36701
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GVOLLEYBOLL Elitserien, herrar  C 1/2
+OL,2,C12/12F\rkelljunga F-FS|dertelge    F2-3
+OL,3,G     FH{sthagen   F-FLunds         F0-3
+OL,4,G     FSollentuna  F-FFloby         F3-0
+OL,5,C13/12FUppsala     F-FLunds         F3-1
+OL,6,G     FFalk|ping   F-FS|dertelge    F1-3
+OL,7,C18/12GHabo        G-GVing}ker
+OL,8,C19/12GFalk|ping   G-GLunds
+OL,9,G     GHylte/HalmstG-GSollentuna
+OL,10,C20/12GS|dertelge  G-GH{sthagen
+OL,11,G     GUppsala     G-G\rkelljunga
+OL,12,B 1 Floby            10  9  1  27-6   26
+OL,13,B 2 Habo              9  8  1  25-5   24
+OL,14,B 3 Hylte/Halmstad    9  7  2  22-10  21
+OL,15,B 4 Sollentuna        9  7  2  23-9   20
+OL,16,B 5 Ving}ker          9  4  5  19-18  14
+OL,17,B 6 Lunds             9  4  5  16-17  13
+OL,18,B 7 S|dertelge        9  4  5  13-20  10
+OL,19,B 8 \rkelljunga       9  3  6  12-19  10
+OL,20,C 9 Uppsala           9  3  6  12-19   9
+OL,21,G10 Falk|ping         9  1  8   4-25   3
+OL,22,C11 H{sthagen         9  0  9   2-27   0
+OL,23,T]G    Elitserien damer f|ljer >>>
+PN,36702
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GVOLLEYBOLL Elitserien, damer   C 2/2
+OL,2,C10/12FGislaved    F-FHylte/Halmst  F1-3
+OL,3,C12/12FG|teborg    F-FEngelholm     F0-3
+OL,4,G     FLink|ping   F-FLunds         F3-0
+OL,5,C13/12FSt|cke      F-F\rebro        F0-3
+OL,6,G     FSollentuna  F-FFalk|ping     F3-0
+OL,7,C19/12GHylte/HalmstG-GLink|ping
+OL,8,G     GFalk|ping   G-GG|teborg
+OL,9,G     G\rebro      G-GGislaved
+OL,10,C20/12GLunds       G-GSollentuna
+OL,11,C6/1  GSollentuna  G-GHylte/Halmst
+OL,12,G
+OL,13,B 1 Link|ping         8  8  0  24-5   24
+OL,14,B 2 Hylte/Halmstad    8  7  1  22-5   21
+OL,15,B 3 Engelholm         9  6  3  19-12  17
+OL,16,B 4 Sollentuna        8  6  2  20-8   17
+OL,17,B 5 Lunds             8  5  3  15-12  14
+OL,18,B 6 \rebro            8  4  4  17-13  14
+OL,19,B 7 Gislaved          8  3  5  12-15  10
+OL,20,B 8 G|teborg          8  1  7   4-21   3
+OL,21,G 9 Falk|ping         8  1  7   5-23   2
+OL,22,F10 St|cke            9  0  9   3-27   1
+OL,23,T]G   Elitserien herrar f|ljer >>>

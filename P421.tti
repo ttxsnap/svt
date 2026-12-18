@@ -1,0 +1,82 @@
+DE,SVT1 HD
+PN,42101
+SC,0001
+PS,C108
+CT,8,T
+OL,1,D]G     F|rklaringar Sn|rapporten
+OL,2, 1/3                                1(3)
+OL,3,C    Informationen uppdateras dagligen
+OL,4,C           f|re klockan 08.30
+OL,5,C       Lavinrisken uppdateras {ven
+OL,6,C       kl 10.00, 12.00 och 14.00
+OL,7,
+OL,8, FTemperatur
+OL,9,  Temperatur anges i grader celsius
+OL,10,
+OL,11, FV{der/Vind
+OL,12,  Halvklart v{der = hkl
+OL,13,  M}ttlig vind = m}tt
+OL,14,  Mycket h}rd vind = mhv
+OL,15,
+OL,16, FSn| i terr{ng
+OL,17,  Centimeter natursn| i terr{ngen
+OL,18,
+OL,19, FLavinrisk
+OL,20,  Lavinrisk g{ller endast utanf|r
+OL,21,  markerade nedfarter. Se mer p} sid 3/3
+OL,22,
+OL,23,D]GNedfarter, liftarH>>>I   Index 420
+PN,42102
+SC,0002
+PS,C108
+CT,8,T
+OL,1,D]G     F|rklaringar Sn|rapporten
+OL,2, 2/3                                2(3)
+OL,3,C    Informationen uppdateras dagligen
+OL,4,C           f|re klockan 08.30
+OL,5,C       Lavinrisken uppdateras {ven
+OL,6,C       kl 10.00, 12.00 och 14.00
+OL,7,
+OL,8,F Sn| nedfarter
+OL,9,  Ett snitt av sn|djupet i markerade
+OL,10,  nedfarter
+OL,11,
+OL,12,F Nedfarter |ppna/st{ngda
+OL,13,  Antal |ppna och st{ngda nedfarter
+OL,14,
+OL,15,F Liftar |ppna/st{ngda
+OL,16,  Antal |ppna och st{ngda liftar
+OL,17,
+OL,18,F Snowboard/L{ngdsp}r
+OL,19,  Antal snowboard-omr}den som {r |ppna.
+OL,20,  Antal l{ngdsp}r |ppna i kilometer.
+OL,21,
+OL,22,
+OL,23,D]GLavinriskskalaH>>>    I  Index 420
+PN,42103
+SC,0003
+PS,C108
+CT,8,T
+OL,1,D]GLavinriskskala OBS f|rkortad version
+OL,2, 3/3                                3(3)
+OL,3,GLavinrisk Rekommendationer
+OL,4,W,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,5,B1 Liten   I allm{nhet s{kert att f{rdas
+OL,6,B          i terr{ngen. Iakttag normal
+OL,7,B          f|rsiktighet.
+OL,8,G
+OL,9,C2 M}ttlig Var f|rsiktig i lavinterr{ng*
+OL,10,G
+OL,11,F3 Bety-   Var mycket f|rsiktig i lavin-
+OL,12,F  dande   terr{ng*
+OL,13,G
+OL,14,E4 Stor    Undvik att f{rdas i lavin-
+OL,15,E          terr{ng*
+OL,16,G
+OL,17,E5 Extrem  F{rdas inte i lavinterr{ng*
+OL,18,E          eller i n{rheten av s}dan
+OL,19,G* Lavinterr{ng: Branta sluttningar
+OL,20,Goch platser med ovanliggande branta
+OL,21,Gpartier. Se www.slao.se f|r fulls. info
+OL,22,G
+OL,23,D]GV{der, sn|djupH>>>I      Index 420

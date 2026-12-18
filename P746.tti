@@ -1,0 +1,82 @@
+DE,SVT1 HD
+PN,74601
+SC,0001
+PS,C108
+CT,8,T
+OL,1,T]GSPEEDWAY Svenska Ligan
+OL,2,G
+OL,3,B
+OL,4,G
+OL,5,C 1.CSmederna    C14C11C 0C 3C698-565C28
+OL,6,C 2.CV{stervik   C14C11C 0C 3C657-561C28
+OL,7,C 3.CIndianerna  C14C 9C 1C 4C683-577C24
+OL,8,C 4.CLejonen     C14C 9C 1C 4C679-581C24
+OL,9,C 5.CDackarna    C14C 7C 0C 7C624-635C17
+OL,10,C 6.CVargarna    C14C 4C 0C10C599-624C10
+OL,11,G 7.GRospiggarna G14G 3G 0G11G530-730G 7
+OL,12,G 8.GPiraterna   G14G 1G 0G13G537-724G 2
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G        Grand Prix f|ljer >>>
+PN,74602
+SC,0002
+PS,C108
+CT,8,T
+OL,1,T]GSPEEDWAY Grand Prix
+OL,2,G
+OL,3,BGP Toru?                    B  Avslutad
+OL,4,G
+OL,5,F 1.GRobert Lambert            GGBR G 20
+OL,6,F 2.GBrady Kurtz               GAUS G 18
+OL,7,F 3.GBartosz Zmarzlik          GPOL G 16
+OL,8,F 4.GPatryk Dudek              GPOL G 14
+OL,9,F 5.GDaniel Bewley             GGBR G 12
+OL,10,F 6.CFredrik Lindgren          CSWE C 11
+OL,11,F 7.GLeon Madsen               GDEN G 10
+OL,12,F 8.GMichael Jepsen Jensen     GDEN G  9
+OL,13,F 9.GMax Fricke                GAUS G  8
+OL,14,F10.GJason Doyle               GAUS G  7
+OL,15,F11.GKacper Woryna             GPOL G  6
+OL,16,F12.GDominik Kubera            GPOL G  5
+OL,17,F13.GAnders Thomsen            GDEN G  4
+OL,18,F14.GNazar Parnitskyi          GUKR G  3
+OL,19,F15.GAndzejs Lebiediew         GLAT G  2
+OL,20,F16.GMaksymilian Pawelczak     GPOL G  1
+OL,21,F17.GAntoni Kawczynski         GPOL G
+OL,22,F18.GMikolaj Duchinski         GPOL G
+OL,23,T]G          Tabell f|ljer >>>
+PN,74603
+SC,0003
+PS,C108
+CT,8,T
+OL,1,T]GSPEEDWAY Grand Prix
+OL,2,BSt{llning f|rare - 2026-09-26
+OL,3,F 1.GRobert Lambert            GGBRF 162
+OL,4,F 2.GBartosz Zmarzlik          GPOLF 160
+OL,5,F 3.GBrady Kurtz               GAUSF 157
+OL,6,F 4.GMichael Jepsen Jensen     GDENF 111
+OL,7,F 5.GPatryk Dudek              GPOLF 103
+OL,8,F 6.GLeon Madsen               GDENF 100
+OL,9,F 7.GMax Fricke                GAUSF  97
+OL,10,F 8.GKacper Woryna             GPOLF  95
+OL,11,F 9.GJason Doyle               GAUSF  73
+OL,12,F10.GAndzejs Lebiediew         GLATF  67
+OL,13,F11.GAnders Thomsen            GDENF  62
+OL,14,F12.GJack Holder               GAUSF  55
+OL,15,F13.GJan Kvech                 GCZEF  52
+OL,16,F14.GDominik Kubera            GPOLF  44
+OL,17,F15.CFredrik Lindgren          CSWEF  36
+OL,18,F16.GDaniel Bewley             GGBRF  31
+OL,19,F17.GNazar Parnitskyi          GUKRF  24
+OL,20,F18.GKai Huckenbeck            GGERF  18
+OL,21,F19.GMaciej Janowski           GPOLF  11
+OL,22,F20.CKim Nilsson               CSWEF   9
+OL,23,T]G      Svenska Ligan f|ljer >>>

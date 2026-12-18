@@ -1,0 +1,244 @@
+DE,SVT1 HD
+PN,33401
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Europa League          C 1/9
+OL,2,G
+OL,3,C10/12FAZ          - Sturm Graz    1-0
+OL,4,G     FMarseille   - Celta Vigo    1-1
+OL,5,G     FRennes      - Din Zagreb    2-1
+OL,6,G     FAnderlecht  - Hoffenheim    1-4
+OL,7,G     FCelje       - Olympiakos    1-1
+OL,8,G     FJagiellonia - Crystal P     2-2
+OL,9,G     FOmonia Nico - Celtic        2-3
+OL,10,G     FHapoel Beer - Juventus      1-5
+OL,11,G     FArarat A    - NEC           2-3
+OL,12,G     FBenfica     - OFI Kreta     6-1
+OL,13,G     FMilan       - Sunderland    3-0
+OL,14,G     FLyon        - Union SG      2-2
+OL,15,G     FSociedad    - Torreense     3-2
+OL,16,G     FSalzburg    - Sparta Prag   1-0
+OL,17,G     FLech Poznan - Ferencvaros   2-1
+OL,18,G     FBournemouth - Vik Plzen     2-3
+OL,19,G     FLevski      - Lillestr|m    3-3
+OL,20,G     FLeverkusen  - Besiktas      4-0
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,33402
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Europa League          C 2/9
+OL,2,G
+OL,3,B 1 Juventus       6  5  1  0  20-6   16
+OL,4,B 2 Leverkusen     6  5  0  1  14-1   15
+OL,5,B 3 Benfica        6  5  0  1  19-8   15
+OL,6,B 4 Bournemouth    6  5  0  1  15-6   15
+OL,7,B 5 Ferencvaros    6  4  1  1  12-5   13
+OL,8,B 6 NEC            6  4  1  1  14-12  13
+OL,9,B 7 Union SG       6  3  3  0  14-6   12
+OL,10,B 8 AZ             6  4  0  2  12-6   12
+OL,11,C 9 Olympiakos     6  3  2  1   7-6   11
+OL,12,C10 Hoffenheim     6  3  1  2  13-8   10
+OL,13,C11 Besiktas       6  3  1  2  13-13  10
+OL,14,C12 Salzburg       6  3  1  2   6-8   10
+OL,15,C13 Crystal P      6  2  3  1  13-9    9
+OL,16,C14 Milan          6  3  0  3  11-9    9
+OL,17,C15 Anderlecht     6  3  0  3  10-8    9
+OL,18,C16 Vik Plzen      6  3  0  3  10-9    9
+OL,19,C17 Rennes         6  2  3  1   7-7    9
+OL,20,C18 Lyon           6  2  3  1   8-9    9
+OL,21,G
+OL,22,G
+OL,23,T]G    Conference League f|ljer >>>
+PN,33403
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Europa League          C 3/9
+OL,2,G
+OL,3,C19 Celtic         6  3  0  3  11-14   9
+OL,4,C20 Sociedad       6  2  2  2  13-8    8
+OL,5,C21 Levski         6  2  2  2   7-7    8
+OL,6,C22 Sunderland     6  2  2  2   5-8    8
+OL,7,C23 Din Zagreb     6  2  1  3   6-8    7
+OL,8,C24 Marseille      6  2  1  3   4-7    7
+OL,9,G25 Torreense      6  2  0  4  10-14   6
+OL,10,G26 Celje          6  1  3  2   6-10   6
+OL,11,G27 Omonia Nicosi  6  2  0  4   9-14   6
+OL,12,G28 OFI Kreta      6  2  0  4   7-13   6
+OL,13,G29 Jagiellonia B  6  1  2  3   7-10   5
+OL,14,G30 Lech Poznan    6  1  2  3   6-15   5
+OL,15,G31 Sparta Prag    6  1  1  4   8-11   4
+OL,16,G32 Celta Vigo     6  1  1  4   6-9    4
+OL,17,G33 Sturm Graz     6  1  1  4   4-10   4
+OL,18,G34 Lillestr|m     6  0  3  3   5-13   3
+OL,19,G35 Hapoel Beer S  6  0  1  5   3-15   1
+OL,20,G36 Ararat A       6  0  0  6   6-19   0
+OL,21,G
+OL,22,G
+OL,23,T]G    Conference League f|ljer >>>
+PN,33404
+SC,0004
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL Conference League kval C 4/9
+OL,2,G
+OL,3,BFinal
+OL,4,C20/8 FLincoln  - Larne      0-2
+OL,5,G     FInter ]b - FC K|pen   0-0
+OL,6,G     FTroms|   - Brighton   0-0
+OL,7,G     FMidtjyll - Rijeka     2-0
+OL,8,G     FNordsj{l - Sankt Ga   1-0
+OL,9,G     FKlaksvik - Riga FC    0-0
+OL,10,G     FPAOK     - Brann      1-1
+OL,11,G     FDrita    - Escaldes   2-2
+OL,12,G     FGornik Z - Monaco     2-3
+OL,13,G     FTwente   - Karabach   0-1
+OL,14,G     FVikingur - Banja Lu   1-3
+OL,15,G     FSion     - Ajax       2-4
+OL,16,G     FMotherwe - Freiburg   1-3
+OL,17,G     FPanathin - Hradec K   2-2
+OL,18,G     FGent     - Hibernia   0-0
+OL,19,G     FAtalanta - Hapoel T   0-0
+OL,20,G     FLugano   - Mac Tel    2-1
+OL,21,G     FHearts   - Rapid Wi   2-2
+OL,22,G     FRangers  - Jablonec   1-0
+OL,23,T]G                 >>>
+PN,33405
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Conference League kval C 5/9
+OL,2,G
+OL,3,BFinal
+OL,4,C20/8 FShamrock - KuPS       1-1
+OL,5,G     FHajduk S - Rakow      2-2
+OL,6,G     FDinamo C - Pafos FC   1-1
+OL,7,G     FBraga    - Austria    2-0
+OL,8,G     FGetafe   - Partizan   3-1
+OL,9,C26/8 FRapid Wi -BHearts   F2-2,3-4Fstr
+OL,10,C27/8 BKuPS    F- Shamrock   1-0
+OL,11,G     BJablonecF- Rangers   1-0,4-3Fstr
+OL,12,G     FMac Tel  -BLugano   F 1-1
+OL,13,G     FKarabach -BTwente   F1-4,1-2Ff|rl
+OL,14,G     BFreiburgF- Motherwe   4-1
+OL,15,G     BMonaco  F- Gornik Z   4-1
+OL,16,G     BEscaldesF- Drita     0-0,4-2Fstr
+OL,17,G     BRiga FC F- Klaksvik   2-1
+OL,18,G     BFC K|penF- Inter ]b   4-1
+OL,19,G     FRakow    -BHajduk S F2-3,2-2Ff|rl
+OL,20,G     FHradec K -BPanathin F1-2,1-1Ff|rl
+OL,21,G     BBrann   F- PAOK       3-2
+OL,22,G     BPafos FCF- Dinamo C  4-2,2-2Ff|rl
+OL,23,T]G                 >>>
+PN,33406
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Conference League kval C 6/9
+OL,2,G
+OL,3,BFinal
+OL,4,C27/8 FHapoel T -BAtalanta F 0-1
+OL,5,G     FSankt Ga -BNordsj{l F 2-3
+OL,6,G     BAjax    F- Sion       5-3
+OL,7,G     BBanja LuF- Vikingur   3-1
+OL,8,G     BBrightonF- Troms|     4-0
+OL,9,G     FAustria  -BBraga    F 0-0
+OL,10,G     FRijeka   -BMidtjyll F 1-4
+OL,11,G     FLarne    -BLincoln  F0-3,0-2Ff|rl
+OL,12,G     FHibernia -BGent     F 2-3
+OL,13,G     FPartizan -BGetafe   F 2-1
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G                 >>>
+PN,33407
+SC,0007
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Conference League      C 7/9
+OL,2,G
+OL,3,C17/12FAtalanta    -CMj{llby     F 4-0
+OL,4,G     FBraga       - Egnatia       4-2
+OL,5,G     FAjax        - Getafe        1-2
+OL,6,G     FMonaco      - Lincoln Red   6-0
+OL,7,G     FMidtjylland - Hajduk Spli   0-0
+OL,8,G     FR|da Stj{rn - Trabzonspor   2-1
+OL,9,G     FGent        - Brann         2-0
+OL,10,G     FPanathinaik - Brighton      1-1
+OL,11,G     FPafos FC    - Hearts        0-2
+OL,12,G     FLugano      - St.Truiden    2-0
+OL,13,G     FTwente      - Kairat        1-0
+OL,14,G     FBanja Luka  - Riga FC       0-6
+OL,15,G     FUni Craiova - FC K|penham   0-3
+OL,16,G     FJablonec    - Iberia 1999   1-0
+OL,17,G     FNordsj{llan - KuPS          5-1
+OL,18,G     FEscaldes    - ]rhus         0-0
+OL,19,G     FCSKA Sofia  - Thun          4-1
+OL,20,G     FKauno Z     - Freiburg      0-3
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,33408
+SC,0008
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Conference League      C 8/9
+OL,2,G
+OL,3,B 1 Monaco         6  5  1  0  18-5   16
+OL,4,B 2 Freiburg       6  5  0  1  11-7   15
+OL,5,B 3 Atalanta       6  4  1  1  17-7   13
+OL,6,B 4 Lugano         6  4  1  1  14-7   13
+OL,7,B 5 St.Truiden     6  4  1  1   8-3   13
+OL,8,B 6 Brighton       6  3  3  0  12-3   12
+OL,9,B 7 Trabzonspor    6  4  0  2  11-6   12
+OL,10,B 8 Twente         6  4  0  2  10-5   12
+OL,11,C 9 Nordsj{lland   6  3  2  1  15-8   11
+OL,12,C10 FC K|penhamn   6  3  2  1  11-6   11
+OL,13,C11 R|da Stj{rnan  6  3  2  1  10-8   11
+OL,14,C12 Gent           6  3  2  1   7-5   11
+OL,15,C13 Panathinaikos  6  3  1  2  13-9   10
+OL,16,C14 Braga          6  3  1  2  10-6   10
+OL,17,C15 Uni Craiova    6  3  1  2   9-9   10
+OL,18,C16 Brann          6  3  1  2   9-9   10
+OL,19,C17 Ajax           6  3  0  3  14-7    9
+OL,20,C18 ]rhus          6  2  3  1   6-3    9
+OL,21,G
+OL,22,G
+OL,23,T]G      Europa League f|ljer >>>
+PN,33409
+SC,0009
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Conference League      C 9/9
+OL,2,G
+OL,3,C19 Midtjylland    6  2  2  2   8-8    8
+OL,4,C20 Jablonec       6  2  2  2   6-6    8
+OL,5,C21 Egnatia        6  2  2  2   9-10   8
+OL,6,C22 CSKA Sofia     6  2  1  3  10-9    7
+OL,7,C23 Getafe         6  2  1  3   9-10   7
+OL,8,C24 Hearts         6  2  1  3   7-9    7
+OL,9,G25 Mj{llby        6  2  1  3   5-7    7
+OL,10,G26 Hajduk Split   6  2  1  3   3-8    7
+OL,11,G27 Riga FC        6  1  3  2  10-11   6
+OL,12,G28 Kairat         6  1  2  3   4-11   5
+OL,13,G29 Iberia 1999    6  1  1  4   3-7    4
+OL,14,G30 Escaldes       6  1  1  4   5-11   4
+OL,15,G31 Pafos FC       6  1  1  4   4-11   4
+OL,16,G32 Thun           6  1  0  5   6-14   3
+OL,17,G33 Banja Luka     6  1  0  5   5-14   3
+OL,18,G34 Kauno Z        6  1  0  5   4-17   3
+OL,19,G35 Lincoln Red I  6  1  0  5   4-18   3
+OL,20,G36 KuPS           6  0  1  5   3-16   1
+OL,21,G
+OL,22,G
+OL,23,T]G      Europa League f|ljer >>>

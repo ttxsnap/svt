@@ -1,0 +1,163 @@
+DE,SVT1 HD
+PN,37501
+SC,0001
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY VM herrar grupp A    C 1/6
+OL,2,G
+OL,3,C5/12 FNorge      - Lettland     1-6
+OL,4,G     FFinland    - Schweiz      7-2
+OL,5,C6/12 FFinland    - Norge        5-0
+OL,6,G     FSchweiz    - Lettland     4-4
+OL,7,C7/12 FSchweiz    - Norge        9-3
+OL,8,C8/12 FLettland   - Finland      2-7
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,F               S  V V\  O  F  GM-IM   P
+OL,18,B 1 Finland     3  3  0  0  0  19-4    6
+OL,19,B 2 Schweiz     3  1  0  0  1  15-14   3
+OL,20,C 3 Lettland    3  1  0  0  1  12-12   3
+OL,21,C 4 Norge       3  0  0  0  3   4-20   0
+OL,22,G
+OL,23,T]G         Grupp B f|ljer >>>
+PN,37502
+SC,0002
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY VM herrar grupp B    C 2/6
+OL,2,G
+OL,3,C5/12 FSlovakien  -CSverige    F 2-13
+OL,4,C6/12 FTyskland   - Tjeckien     0-16
+OL,5,C7/12 FSlovakien  - Tyskland     6-4
+OL,6,G     CSverige   F- Tjeckien     6-3
+OL,7,C8/12 FTjeckien   - Slovakien    3-1
+OL,8,G     CSverige   F- Tyskland    14-2
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,F               S  V V\  O  F  GM-IM   P
+OL,18,B 1 Sverige     3  3  0  0  0  33-7    6
+OL,19,B 2 Tjeckien    3  2  0  0  1  22-7    4
+OL,20,C 3 Slovakien   3  1  0  0  2   9-20   2
+OL,21,C 4 Tyskland    3  0  0  0  3   6-36   0
+OL,22,G
+OL,23,T]G         Grupp C f|ljer >>>
+PN,37503
+SC,0003
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY VM herrar grupp C    C 3/6
+OL,2,G
+OL,3,C5/12 FEstland    - Singapore    9-6
+OL,4,G     FThailand   - Slovenien    1-4
+OL,5,C6/12 FThailand   - Estland      4-12
+OL,6,G     FSlovenien  - Singapore    9-6
+OL,7,C7/12 FSlovenien  - Estland      4-3
+OL,8,C8/12 FSingapore  - Thailand     8-6
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,F               S  V V\  O  F  GM-IM   P
+OL,18,C 1 Slovenien   3  3  0  0  0  17-10   6
+OL,19,C 2 Estland     3  2  0  0  1  24-14   4
+OL,20,G 3 Singapore   3  1  0  0  2  20-24   2
+OL,21,G 4 Thailand    3  0  0  0  3  11-24   0
+OL,22,G
+OL,23,T]G         Grupp D f|ljer >>>
+PN,37504
+SC,0004
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY VM herrar grupp D    C 4/6
+OL,2,G
+OL,3,C5/12 FDanmark    - Japan        7-1
+OL,4,C6/12 FFilippiner - Kanada       3-5
+OL,5,C7/12 FDanmark    - Filippiner   7-4
+OL,6,G     FJapan      - Kanada       4-4
+OL,7,C8/12 FKanada     - Danmark      2-9
+OL,8,G     FJapan      - Filippiner   8-2
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,F               S  V V\  O  F  GM-IM   P
+OL,18,C 1 Danmark     3  3  0  0  0  23-7    6
+OL,19,C 2 Japan       3  1  0  0  1  13-13   3
+OL,20,G 3 Kanada      3  1  0  0  1  11-16   3
+OL,21,G 4 Filippinern 3  0  0  0  3   9-20   0
+OL,22,G
+OL,23,T]G         Slutspel f|ljer >>>
+PN,37505
+SC,0005
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY VM herrar Slutspel   C 5/6
+OL,2,G
+OL,3,B]ttondelsfinal
+OL,4,C9/12 FNorge      - Danmark      4-0
+OL,5,G     FLettland   - Japan       13-1
+OL,6,G     FTyskland   - Slovenien    7-8CSTR
+OL,7,G     FSlovakien  - Estland      6-3
+OL,8,BKvartsfinal
+OL,9,C10/12FSchweiz    - Slovakien    3-2 CSD
+OL,10,G     FFinland    - Slovenien   18-0
+OL,11,C11/12FTjeckien   - Lettland     6-2
+OL,12,G     CSverige   F- Norge        8-1
+OL,13,BSemifinal
+OL,14,C12/12FFinland    - Tjeckien     3-4 CSD
+OL,15,G     CSverige   F- Schweiz      7-2
+OL,16,BBronsmatch
+OL,17,C13/12FSchweiz    - Finland      4-6
+OL,18,BFinal
+OL,19,G     CSverige   F- Tjeckien     1-2
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G      Placeringsmatcher >>>
+PN,37506
+SC,0006
+PS,C108
+CT,8,T
+OL,1,D]GM]LSERVICE:                   14 dec
+OL,2,
+OL,3,B\versikt m}ndagens m}lservice:
+OL,4, HANDBOLL:EM (d).....................377
+OL,5, FOTOLL:  Premier League.............377
+OL,6,          La Liga....................377
+OL,7,          Serie A....................377
+OL,8,          Bundesliga (d).............377
+OL,9, ISHOCKEY:Finska ligan...............377
+OL,10, FOTBOLL: Hull-Tottenham m}lskyttar..378
+OL,11,          Atalanta-Genoa m}lskyttar..378
+OL,12,          Juventus-Monza m}lskttar...378
+OL,13,          Espanyol-Celta Vigo m}lsk..378
+OL,14,
+OL,15,
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]GResultatb|rsen 330 * Sport i SVT 399

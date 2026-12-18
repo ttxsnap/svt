@@ -1,0 +1,109 @@
+DE,SVT1 HD
+PN,35601
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Allsvenskan, herrar   C 1/4
+OL,2,C12/12FTyres|     - Aran{s     34-29
+OL,3,G     FGuif       - Torslanda  27-26
+OL,4,C13/12FV{ster}sIr - Varberg    31-20
+OL,5,G     FTumba      - IFK Ystad  27-32
+OL,6,G     FHuddinge   - Drott      21-25
+OL,7,C16/12FAran{s     - Kung{lv    35-29
+OL,8,G     FTumba      - Varberg    38-30
+OL,9,C18/12GIFK Ystad  - V{ster}sIr
+OL,10,C19/12GTorslanda  - Guif
+OL,11,G     GVarberg    - Redbergsli
+OL,12,G     GKung{lv    - Drott
+OL,13,G     GH43 Lund   - Kroppskult
+OL,14,C20/12GAran{s     - Tumba
+OL,15,C22/12GRedbergsli - Torslanda
+OL,16,C26/12GGuif       - Aran{s
+OL,17,G     GV{ster}sIr - H43 Lund
+OL,18,C6/1  GKroppskult - Huddinge
+OL,19,G     GDrott      - IFK Ystad
+OL,20,C9/1  GIFK Ystad  - Varberg
+OL,21,G     GHuddinge   - Tumba
+OL,22,G     GKung{lv    - Redbergsli
+OL,23,T]G          Tabell f|ljer >>>
+PN,35602
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Allsvenskan, herrar   C 2/4
+OL,2,G
+OL,3,B 1 Guif        13 11  1  1  402-348  23
+OL,4,C 2 IFK Ystad   13  9  1  3  400-348  19
+OL,5,C 3 H43 Lund    13  8  1  4  386-384  17
+OL,6,C 4 Redbergslid 13  7  1  5  352-361  15
+OL,7,G 5 Tumba       14  6  2  6  453-433  14
+OL,8,G 6 V{ster}sIrs 13  7  0  6  408-401  14
+OL,9,G 7 Varberg     14  6  2  6  428-428  14
+OL,10,G 8 Torslanda   13  6  1  6  418-403  13
+OL,11,G 9 Aran{s      13  6  1  6  426-418  13
+OL,12,G10 Tyres|      13  6  0  7  397-402  12
+OL,13,C11 Kroppskultu 13  4  3  6  353-371  11
+OL,14,C12 Kung{lv     13  4  2  7  382-396  10
+OL,15,F13 Drott       13  4  1  8  368-391   9
+OL,16,F14 Huddinge    13  0  0 13  347-436   0
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G        Bundesliga f|ljer >>>
+PN,35603
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Bundesliga, herrar    C 3/4
+OL,2,G
+OL,3,C10/12FR-N L|wen  - Erlangen   33-29
+OL,4,G     FBergischer - G|ppingen  33-34
+OL,5,C11/12FBalingen-W - Bietigheim 26-25
+OL,6,C12/12FEisenach   - Hannover   31-30
+OL,7,C13/12FWetzlar    - Flensburg  33-37
+OL,8,G     FBergischer - Magdeburg  26-34
+OL,9,G     FF Berlin   - Hamburg    38-31
+OL,10,G     FMelsungen  - Lemgo      32-28
+OL,11,G     FGummersbac - Stuttgart  31-24
+OL,12,C19/12GKiel       - Melsungen
+OL,13,G     GG|ppingen  - Balingen-W
+OL,14,G     GR-N L|wen  - F Berlin
+OL,15,G     GHamburg    - Gummersbac
+OL,16,C20/12GBietigheim - Flensburg
+OL,17,G     GStuttgart  - Erlangen
+OL,18,G     GHannover   - Magdeburg
+OL,19,G     GLemgo      - Eisenach
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,35604
+SC,0004
+PS,C108
+CT,8,T
+OL,1,T]GHANDBOLL Bundesliga, herrar    C 4/4
+OL,2,G
+OL,3,B 1 Magdeburg   16 15  0  1  535-447  30
+OL,4,G 2 Kiel        16 13  1  2  496-430  27
+OL,5,G 3 Flensburg   16 13  1  2  553-503  27
+OL,6,G 4 F Berlin    15 12  0  3  512-458  24
+OL,7,G 5 Gummersbach 16 11  2  3  506-464  24
+OL,8,G 6 Melsungen   16  9  2  5  492-458  20
+OL,9,G 7 Lemgo       16  9  1  6  496-494  19
+OL,10,G 8 Erlangen    16  7  1  8  483-504  15
+OL,11,G 9 Stuttgart   16  6  2  8  482-489  14
+OL,12,G10 R-N L|wen   16  6  2  8  471-489  14
+OL,13,G11 Hannover    16  5  3  8  468-485  13
+OL,14,G12 Eisenach    16  5  2  9  453-488  12
+OL,15,G13 G|ppingen   16  5  0 11  449-496  10
+OL,16,G14 Balingen-We 15  4  1 10  416-432   9
+OL,17,G15 Wetzlar     16  3  2 11  473-510   8
+OL,18,G16 Bergischer  16  4  0 12  441-492   8
+OL,19,F17 Hamburg     16  3  1 12  466-498   7
+OL,20,F18 Bietigheim  16  2  1 13  453-508   5
+OL,21,G
+OL,22,G
+OL,23,T]G       Allsvenskan f|ljer >>>

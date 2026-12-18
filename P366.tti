@@ -1,0 +1,136 @@
+DE,SVT1 HD
+PN,36601
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GBORDTENNIS Pingisligan, herrar C 1/5
+OL,2,G
+OL,3,C8/12 FRekord       -FS|derhamn     F1-5
+OL,4,G     FSp}rv{gen    -FHalmstad      F2-5
+OL,5,C15/12FEskilstuna   -FKosta         F5-4
+OL,6,G     FRekord       -FHalmstad      F3-5
+OL,7,G     FS|derhamn    -FEsl|v         F5-3
+OL,8,C16/12FEskilstuna   -FEsl|v         F1-5
+OL,9,C12/1 GKosta        -GS|derhamn
+OL,10,G     GSp}rv{gen    -GRekord
+OL,11,G     GHalmstad     -GEsl|v
+OL,12,C19/1 GS|derhamn    -GHalmstad
+OL,13,G     GRekord       -GKosta
+OL,14,C21/1 GEskilstuna   -GSp}rv{gen
+OL,15,G
+OL,16,B 1 Esl|v          6  5  0  1  28-9   15
+OL,17,B 2 Eskilstuna     6  5  0  1  26-16  15
+OL,18,B 3 S|derhamn      6  4  0  2  26-14  12
+OL,19,B 4 Halmstad       6  4  0  2  22-21  12
+OL,20,G 5 Kosta          6  2  0  4  17-23   6
+OL,21,G 6 Rekord         6  1  0  5  15-29   3
+OL,22,G 7 Sp}rv{gen      6  0  0  6   8-30   0
+OL,23,T]G    Pingisligan damer f|ljer >>>
+PN,36602
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GBORDTENNIS Pingisligan, damer  C 2/5
+OL,2,G
+OL,3,C15/11FTibble-Kungs -FEsl|v         F0-6
+OL,4,G     F[ngby        -FV}xtorp       F5-5
+OL,5,G     FEsl|v 2      -FK|ping        F3-6
+OL,6,G     FSp}rv{gen    -FSj|marken     F6-1
+OL,7,G     FV{sters      -FHalmstad      F6-3
+OL,8,C12/12FV{sters      -FEsl|v 2       F5-5
+OL,9,G     FEsl|v        -F[ngby         F6-3
+OL,10,G     FSp}rv{gen    -FKosta         F4-6
+OL,11,G     FV}xtorp      -FTibble-Kungs  F6-0
+OL,12,G     FK|ping       -FHalmstad      F4-6
+OL,13,G     FK|ping       -FEsl|v         F1-6
+OL,14,G     FTibble-Kungs -FEsl|v 2       F5-5
+OL,15,G     F[ngby        -FKosta         F3-6
+OL,16,G     FSj|marken    -FV{sters       F1-6
+OL,17,G     FHalmstad     -FSp}rv{gen     F3-6
+OL,18,C13/12FKosta        -FK|ping        F5-5
+OL,19,G     FV}xtorp      -FV{sters       F6-4
+OL,20,G     FSj|marken    -FTibble-Kungs  F6-0
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,36603
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GBORDTENNIS Pingisligan, damer  C 3/5
+OL,2,G
+OL,3,B 1 Esl|v         10 10  0  0  61-14  20
+OL,4,B 2 Kosta         10  7  2  1  55-25  16
+OL,5,B 3 K|ping        10  7  1  2  51-29  15
+OL,6,B 4 Sp}rv{gen     10  7  0  3  51-34  14
+OL,7,B 5 Halmstad      10  5  2  3  47-34  12
+OL,8,B 6 V{sters       10  3  2  5  38-48   8
+OL,9,C 7 V}xtorp       10  3  2  5  33-44   8
+OL,10,C 8 [ngby         10  2  3  5  38-47   7
+OL,11,C 9 Sj|marken     10  2  1  7  25-49   5
+OL,12,C10 Esl|v 2       10  1  2  7  23-54   4
+OL,13,C11 Tibble-Kungs{ 10  0  1  9  15-59   1
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G    Pingisligan herrar f|ljer >>>
+PN,36604
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GBORDTENNIS M{sterskapsserie, daC 4/5
+OL,2,G
+OL,3,C16/1 GHalmstad     -GV{sters
+OL,4,G     GEsl|v        -GSp}rv{gen
+OL,5,G     GKosta        -GK|ping
+OL,6,C17/1 GEsl|v        -GK|ping
+OL,7,G     GKosta        -GSp}rv{gen
+OL,8,C13/2 GHalmstad     -GKosta
+OL,9,G     GV{sters      -GEsl|v
+OL,10,C14/2 GV{sters      -GKosta
+OL,11,G     GK|ping       -GSp}rv{gen
+OL,12,G     GHalmstad     -GEsl|v
+OL,13,C13/3 GSp}rv{gen    -GHalmstad
+OL,14,G     GK|ping       -GV{sters
+OL,15,G
+OL,16,G
+OL,17,B 1 Esl|v          0  0  0  0   0-0    0
+OL,18,B 2 Halmstad       0  0  0  0   0-0    0
+OL,19,B 3 K|ping         0  0  0  0   0-0    0
+OL,20,B 4 Kosta          0  0  0  0   0-0    0
+OL,21,G 5 Sp}rv{gen      0  0  0  0   0-0    0
+OL,22,G 6 V{sters        0  0  0  0   0-0    0
+OL,23,T]G    Allsvenskan damer f|ljer >>>
+PN,36605
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GBORDTENNIS Allsvenskan, damer  C 5/5
+OL,2,G
+OL,3,C16/1 GTibble-Kungs -G[ngby
+OL,4,G     GV}xtorp      -GEsl|v 2
+OL,5,C17/1 GSj|marken    -GEsl|v 2
+OL,6,C13/2 G[ngby        -GV}xtorp
+OL,7,G     GTibble-Kungs -GSj|marken
+OL,8,C14/2 G[ngby        -GSj|marken
+OL,9,G     GTibble-Kungs -GV}xtorp
+OL,10,C13/3 GEsl|v        -GTibble-Kungs
+OL,11,C14/3 GV}xtorp      -GSj|marken
+OL,12,G     GEsl|v 2      -G[ngby
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,C 1 [ngby          0  0  0  0   0-0    0
+OL,18,C 2 Esl|v          0  0  0  0   0-0    0
+OL,19,C 3 Esl|v 2        0  0  0  0   0-0    0
+OL,20,C 4 Sj|marken      0  0  0  0   0-0    0
+OL,21,G 5 Tibble-Kungs{  0  0  0  0   0-0    0
+OL,22,G 6 V}xtorp        0  0  0  0   0-0    0
+OL,23,T]G    Pingisligan herrar f|ljer >>>

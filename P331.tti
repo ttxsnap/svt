@@ -1,0 +1,325 @@
+DE,SVT1 HD
+PN,33101
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp A        C 1/12
+OL,2,G
+OL,3,C24/9 GTjeckien   - ESP/FRA
+OL,4,G     GF{r|arna   - Polen
+OL,5,C27/9 GF{r|arna   - ESP/FRA
+OL,6,G     GPolen      - Tjeckien
+OL,7,C1/10 GTjeckien   - F{r|arna
+OL,8,G     GESP/FRA    - Polen
+OL,9,C4/10 GPolen      - F{r|arna
+OL,10,G     GESP/FRA    - Tjeckien
+OL,11,C13/11GF{r|arna   - Tjeckien
+OL,12,G     GPolen      - ESP/FRA
+OL,13,C16/11GTjeckien   - Polen
+OL,14,G     GESP/FRA    - F{r|arna
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Tjeckien       0  0  0  0   0-0    0
+OL,20,B 2 F{r|arna       0  0  0  0   0-0    0
+OL,21,G 3 Polen          0  0  0  0   0-0    0
+OL,22,G 4 ESP/FRA        0  0  0  0   0-0    0
+OL,23,T]G         Grupp B f|ljer >>>
+PN,33102
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp B        C 2/12
+OL,2,G
+OL,3,C23/9 GArmenien   - Irland
+OL,4,G     GESP/FRA    - Nordmakedo
+OL,5,C26/9 GESP/FRA    - Armenien
+OL,6,G     GIrland     - Nordmakedo
+OL,7,C30/9 GNordmakedo - Armenien
+OL,8,G     GIrland     - ESP/FRA
+OL,9,C3/10 GArmenien   - ESP/FRA
+OL,10,G     GNordmakedo - Irland
+OL,11,C12/11GArmenien   - Nordmakedo
+OL,12,G     GESP/FRA    - Irland
+OL,13,C15/11GNordmakedo - ESP/FRA
+OL,14,G     GIrland     - Armenien
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Armenien       0  0  0  0   0-0    0
+OL,20,B 2 Irland         0  0  0  0   0-0    0
+OL,21,G 3 Nordmakedonie  0  0  0  0   0-0    0
+OL,22,G 4 ESP/FRA        0  0  0  0   0-0    0
+OL,23,T]G         Grupp C f|ljer >>>
+PN,33103
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp C        C 3/12
+OL,2,G
+OL,3,C24/9 GBulgarien  - Slovenien
+OL,4,G     GIsland     - NED/POR
+OL,5,C27/9 GIsland     - Slovenien
+OL,6,G     GNED/POR    - Bulgarien
+OL,7,C1/10 GBulgarien  - Island
+OL,8,G     GSlovenien  - NED/POR
+OL,9,C4/10 GNED/POR    - Island
+OL,10,G     GSlovenien  - Bulgarien
+OL,11,C13/11GIsland     - Bulgarien
+OL,12,G     GNED/POR    - Slovenien
+OL,13,C16/11GBulgarien  - NED/POR
+OL,14,G     GSlovenien  - Island
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Bulgarien      0  0  0  0   0-0    0
+OL,20,B 2 Island         0  0  0  0   0-0    0
+OL,21,G 3 Slovenien      0  0  0  0   0-0    0
+OL,22,G 4 NED/POR        0  0  0  0   0-0    0
+OL,23,T]G         Grupp D f|ljer >>>
+PN,33104
+SC,0004
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp D        C 4/12
+OL,2,G
+OL,3,C25/9 GNOR/ENG    - Estland
+OL,4,G     GSerbien    - Israel
+OL,5,C28/9 GIsrael     - Estland
+OL,6,G     GSerbien    - NOR/ENG
+OL,7,C2/10 GNOR/ENG    - Israel
+OL,8,G     GEstland    - Serbien
+OL,9,C5/10 GEstland    - NOR/ENG
+OL,10,G     GIsrael     - Serbien
+OL,11,C11/11GIsrael     - NOR/ENG
+OL,12,G     GSerbien    - Estland
+OL,13,C14/11GEstland    - Israel
+OL,14,G     GNOR/ENG    - Serbien
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Estland        0  0  0  0   0-0    0
+OL,20,B 2 Israel         0  0  0  0   0-0    0
+OL,21,G 3 Serbien        0  0  0  0   0-0    0
+OL,22,G 4 NOR/ENG        0  0  0  0   0-0    0
+OL,23,T]G         Grupp E f|ljer >>>
+PN,33105
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp E        C 5/12
+OL,2,G
+OL,3,C25/9 CSverige   G- NOR/ENG
+OL,4,G     GBelarus    - Rum{nien
+OL,5,C28/9 GNOR/ENG    - Rum{nien
+OL,6,G     CSverige   G- Belarus
+OL,7,C2/10 GNOR/ENG    - Belarus
+OL,8,G     GRum{nien   -CSverige
+OL,9,C5/10 GBelarus    -CSverige
+OL,10,G     GRum{nien   - NOR/ENG
+OL,11,C11/11GBelarus    - NOR/ENG
+OL,12,G     CSverige   G- Rum{nien
+OL,13,C14/11GNOR/ENG    -CSverige
+OL,14,G     GRum{nien   - Belarus
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Belarus        0  0  0  0   0-0    0
+OL,20,B 2 Rum{nien       0  0  0  0   0-0    0
+OL,21,G 3 Sverige        0  0  0  0   0-0    0
+OL,22,G 4 NOR/ENG        0  0  0  0   0-0    0
+OL,23,T]G         Grupp F f|ljer >>>
+PN,33106
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp F        C 6/12
+OL,2,G
+OL,3,C25/9 GGeorgien   - BEL/GER
+OL,4,G     GCypern     - Wales
+OL,5,C28/9 GGeorgien   - Wales
+OL,6,G     GBEL/GER    - Cypern
+OL,7,C2/10 GCypern     - Georgien
+OL,8,G     GWales      - BEL/GER
+OL,9,C5/10 GBEL/GER    - Georgien
+OL,10,G     GWales      - Cypern
+OL,11,C12/11GGeorgien   - Cypern
+OL,12,G     GBEL/GER    - Wales
+OL,13,C15/11GCypern     - BEL/GER
+OL,14,G     GWales      - Georgien
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,B 1 Cypern         0  0  0  0   0-0    0
+OL,20,B 2 Georgien       0  0  0  0   0-0    0
+OL,21,G 3 Wales          0  0  0  0   0-0    0
+OL,22,G 4 BEL/GER        0  0  0  0   0-0    0
+OL,23,T]G         Grupp G f|ljer >>>
+PN,33107
+SC,0007
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp G        C 7/12
+OL,2,G
+OL,3,C26/3 GLuxemburg  - Litauen
+OL,4,G     GNordirland - Montenegro
+OL,5,C29/3 GLitauen    - Nordirland
+OL,6,G     GMontenegro - Luxemburg
+OL,7,C12/6 GLuxemburg  - Nordirland
+OL,8,G     GNED/POR    - Montenegro
+OL,9,C15/6 GMontenegro - Litauen
+OL,10,G     GNordirland - NED/POR
+OL,11,C24/9 GMontenegro - Nordirland
+OL,12,G     GNED/POR    - Luxemburg
+OL,13,C27/9 GLitauen    - NED/POR
+OL,14,G     GLuxemburg  - Montenegro
+OL,15,C1/10 GLitauen    - Luxemburg
+OL,16,G     GNED/POR    - Nordirland
+OL,17,G
+OL,18,B 1 Litauen        0  0  0  0   0-0    0
+OL,19,B 2 Luxemburg      0  0  0  0   0-0    0
+OL,20,G 3 Montenegro     0  0  0  0   0-0    0
+OL,21,G 4 Nordirland     0  0  0  0   0-0    0
+OL,22,G 5 NED/POR        0  0  0  0   0-0    0
+OL,23,T]G         Grupp H f|ljer >>>
+PN,33108
+SC,0008
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp H        C 8/12
+OL,2,G
+OL,3,C26/3 GGrekland   - Kazakstan
+OL,4,G     GLiechtenst - Ukraina
+OL,5,C29/3 GKazakstan  - Liechtenst
+OL,6,G     GUkraina    - Grekland
+OL,7,C11/6 GKazakstan  - Ungern
+OL,8,G     GGrekland   - Liechtenst
+OL,9,C14/6 GUngern     - Grekland
+OL,10,G     GUkraina    - Kazakstan
+OL,11,C23/9 GLiechtenst - Grekland
+OL,12,G     GUkraina    - Ungern
+OL,13,C26/9 GKazakstan  - Ukraina
+OL,14,G     GUngern     - Liechtenst
+OL,15,C30/9 GGrekland   - Ungern
+OL,16,G     GLiechtenst - Kazakstan
+OL,17,G
+OL,18,B 1 Grekland       0  0  0  0   0-0    0
+OL,19,B 2 Ungern         0  0  0  0   0-0    0
+OL,20,G 3 Kazakstan      0  0  0  0   0-0    0
+OL,21,G 4 Liechtenstein  0  0  0  0   0-0    0
+OL,22,G 5 Ukraina        0  0  0  0   0-0    0
+OL,23,T]G         Grupp I f|ljer >>>
+PN,33109
+SC,0009
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp I        C 9/12
+OL,2,G
+OL,3,C26/3 GAzerbajdzj - San Marino
+OL,4,G     GTurkiet    - Slovakien
+OL,5,C29/3 GSan Marino - Turkiet
+OL,6,G     GSlovakien  - Azerbajdzj
+OL,7,C12/6 GAzerbajdzj - BEL/GER
+OL,8,G     GSlovakien  - San Marino
+OL,9,C15/6 GBEL/GER    - Slovakien
+OL,10,G     GTurkiet    - Azerbajdzj
+OL,11,C25/9 GSan Marino - Slovakien
+OL,12,G     GTurkiet    - BEL/GER
+OL,13,C28/9 GAzerbajdzj - Turkiet
+OL,14,G     GBEL/GER    - San Marino
+OL,15,C2/10 GSan Marino - Azerbajdzj
+OL,16,G     GSlovakien  - BEL/GER
+OL,17,G
+OL,18,B 1 Azerbajdzjan   0  0  0  0   0-0    0
+OL,19,B 2 San Marino     0  0  0  0   0-0    0
+OL,20,G 3 Slovakien      0  0  0  0   0-0    0
+OL,21,G 4 Turkiet        0  0  0  0   0-0    0
+OL,22,G 5 BEL/GER        0  0  0  0   0-0    0
+OL,23,T]G         Grupp J f|ljer >>>
+PN,33110
+SC,0010
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp J        C10/12
+OL,2,G
+OL,3,C26/3 GMalta      - Skottland
+OL,4,G     GSchweiz    - Lettland
+OL,5,C29/3 GSkottland  - Lettland
+OL,6,G     GSchweiz    - Malta
+OL,7,C11/6 GMalta      - Danmark
+OL,8,G     GSkottland  - Schweiz
+OL,9,C14/6 GDanmark    - Skottland
+OL,10,G     GLettland   - Malta
+OL,11,C23/9 GLettland   - Skottland
+OL,12,G     GSchweiz    - Danmark
+OL,13,C26/9 GDanmark    - Lettland
+OL,14,G     GMalta      - Schweiz
+OL,15,C30/9 GLettland   - Schweiz
+OL,16,G     GSkottland  - Danmark
+OL,17,G
+OL,18,B 1 Danmark        0  0  0  0   0-0    0
+OL,19,B 2 Lettland       0  0  0  0   0-0    0
+OL,20,G 3 Malta          0  0  0  0   0-0    0
+OL,21,G 4 Skottland      0  0  0  0   0-0    0
+OL,22,G 5 Schweiz        0  0  0  0   0-0    0
+OL,23,T]G         Grupp K f|ljer >>>
+PN,33111
+SC,0011
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp K        C11/12
+OL,2,G
+OL,3,C26/3 GAlbanien   - Finland
+OL,4,G     GAndorra    - Italien
+OL,5,C29/3 GAlbanien   - Andorra
+OL,6,G     GItalien    - Finland
+OL,7,C11/6 GBosnien-He - Italien
+OL,8,G     GFinland    - Andorra
+OL,9,C14/6 GAndorra    - Bosnien-He
+OL,10,G     GItalien    - Albanien
+OL,11,C23/9 GAlbanien   - Bosnien-He
+OL,12,G     GFinland    - Italien
+OL,13,C26/9 GAndorra    - Albanien
+OL,14,G     GBosnien-He - Finland
+OL,15,C30/9 GFinland    - Albanien
+OL,16,G     GItalien    - Bosnien-He
+OL,17,G
+OL,18,B 1 Albanien       0  0  0  0   0-0    0
+OL,19,B 2 Andorra        0  0  0  0   0-0    0
+OL,20,G 3 Bosnien-Herce  0  0  0  0   0-0    0
+OL,21,G 4 Finland        0  0  0  0   0-0    0
+OL,22,G 5 Italien        0  0  0  0   0-0    0
+OL,23,T]G         Grupp L f|ljer >>>
+PN,33112
+SC,0012
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL EM-kval grupp L        C12/12
+OL,2,G
+OL,3,C26/3 GKosovo     - \sterrike
+OL,4,G     GMoldavien  - Gibraltar
+OL,5,C29/3 G\sterrike  - Moldavien
+OL,6,G     GGibraltar  - Kosovo
+OL,7,C12/6 GGibraltar  - \sterrike
+OL,8,G     GKosovo     - Kroatien
+OL,9,C15/6 GKroatien   - Gibraltar
+OL,10,G     GMoldavien  - Kosovo
+OL,11,C24/9 G\sterrike  - Gibraltar
+OL,12,G     GMoldavien  - Kroatien
+OL,13,C27/9 GKroatien   - \sterrike
+OL,14,G     GKosovo     - Moldavien
+OL,15,C1/10 GKroatien   - Kosovo
+OL,16,G     GGibraltar  - Moldavien
+OL,17,G
+OL,18,B 1 \sterrike      0  0  0  0   0-0    0
+OL,19,B 2 Kroatien       0  0  0  0   0-0    0
+OL,20,G 3 Gibraltar      0  0  0  0   0-0    0
+OL,21,G 4 Kosovo         0  0  0  0   0-0    0
+OL,22,G 5 Moldavien      0  0  0  0   0-0    0
+OL,23,T]G         Grupp A f|ljer >>>

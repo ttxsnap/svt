@@ -1,0 +1,55 @@
+DE,SVT1 HD
+PN,35401
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Handbollsligan, herrarC 1/2
+OL,2,G
+OL,3,C13/12FMalm|      - Hammarby   32-40
+OL,4,G     FAmo        - S{vehof    26-30
+OL,5,G     FAlings}s   - Kristianst 25-25
+OL,6,C16/12F\nnered    - Alings}s   23-32
+OL,7,G     FS{vehof    - Sk|vde     36-30
+OL,8,G     FKristianst - Sk}nela    30-28
+OL,9,G     FHallby     - Ystads IF  24-28
+OL,10,G     FAmo        - Lugi       40-28
+OL,11,G     FHammarby   - Karlskrona 25-31
+OL,12,C17/12FHelsingbor - Malm|      32-34
+OL,13,C20/12GKarlskrona - S{vehof
+OL,14,G     GSk|vde     - \nnered
+OL,15,G     GMalm|      - Hallby
+OL,16,G     GSk}nela    - Helsingbor
+OL,17,G     GAlings}s   - Amo
+OL,18,G     GLugi       - Hammarby
+OL,19,C21/12GYstads IF  - Kristianst
+OL,20,C26/12GS{vehof    - Alings}s
+OL,21,G     GLugi       - Malm|
+OL,22,G     GHallby     - Sk}nela
+OL,23,T]G          Tabell f|ljer >>>
+PN,35402
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Handbollsligan, herrarC 2/2
+OL,2,G
+OL,3,B 1 S{vehof     15 12  1  2  459-415  25
+OL,4,B 2 Kristiansta 16 11  2  3  503-471  24
+OL,5,B 3 Hammarby    16  9  2  5  495-469  20
+OL,6,B 4 Ystads IF   16  9  1  6  469-431  19
+OL,7,B 5 Amo         16  9  1  6  517-493  19
+OL,8,B 6 Alings}s    16  9  1  6  466-445  19
+OL,9,B 7 Helsingborg 16  7  5  4  468-460  19
+OL,10,B 8 Malm|       16  8  3  5  514-508  19
+OL,11,G 9 Sk|vde      15  7  3  5  470-464  17
+OL,12,G10 Karlskrona  15  6  1  8  448-456  13
+OL,13,C11 \nnered     16  3  4  9  487-512  10
+OL,14,C12 Lugi        16  3  1 12  495-542   7
+OL,15,C13 Sk}nela     16  3  0 13  445-509   6
+OL,16,F14 Hallby      15  1  1 13  408-469   3
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G         Matcher f|ljer >>>

@@ -1,0 +1,55 @@
+DE,SVT1 HD
+PN,35301
+SC,0001
+PS,C108
+CT,8,T
+OL,1,T]GINNEBANDY SSL, damer
+OL,2,C5/12 FPixbo      - Thorengrup   1-5
+OL,3,G     FMalm|      - Storvreta    1-6
+OL,4,G     FLund       - T{by         5-8
+OL,5,G     FLockerud   - Mora         1-4
+OL,6,G     FR|nnby     - Kalmarsund   6-5CSTR
+OL,7,G     FKarlstad   - Endre        3-5
+OL,8,C6/12 FWarberg    - V{xj|        7-3
+OL,9,C19/12GStorvreta  - Lockerud
+OL,10,G     GKalmarsund - Warberg
+OL,11,G     GV{xj|      - Pixbo
+OL,12,G     GThorengrup - Lund
+OL,13,G     GT{by       - R|nnby
+OL,14,C20/12GEndre      - Malm|
+OL,15,G     GMora       - Karlstad
+OL,16,C2/1  GV{xj|      - Storvreta
+OL,17,G     GLockerud   - Kalmarsund
+OL,18,G     GThorengrup - Malm|
+OL,19,C3/1  GT{by       - Warberg
+OL,20,G     GR|nnby     - Karlstad
+OL,21,G     GMora       - Pixbo
+OL,22,C6/1  GLund       - Endre
+OL,23,T]G          Tabell f|ljer >>>
+PN,35302
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GINNEBANDY SSL, damer
+OL,2,G
+OL,3,G
+OL,4,F               S  V V\  O  F  GM-IM   P
+OL,5,B 1 Thorengrup 10  8  2  2  0  64-26  28
+OL,6,B 2 Kalmarsund 10  7  0  2  1  61-31  23
+OL,7,B 3 Pixbo      10  7  0  0  3  83-30  21
+OL,8,B 4 T{by       10  7  0  0  3  62-38  21
+OL,9,B 5 Endre      10  7  0  0  3  45-34  21
+OL,10,B 6 R|nnby     10  5  1  2  3  63-34  18
+OL,11,B 7 Lund       10  6  0  0  4  46-34  18
+OL,12,B 8 Storvreta  10  5  0  1  4  41-57  16
+OL,13,G 9 Warberg    10  4  1  1  5  55-43  14
+OL,14,G10 Karlstad   10  4  0  0  6  41-60  12
+OL,15,G11 V{xj|      10  2  1  1  7  32-61   8
+OL,16,G12 Mora       10  2  0  1  7  29-50   7
+OL,17,F13 Malm|      10  1  0  0  9   8-79   3
+OL,18,F14 Lockerud   10  0  0  0 10  21-74   0
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G         Matcher f|ljer >>>

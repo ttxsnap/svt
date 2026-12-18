@@ -1,0 +1,325 @@
+DE,SVT1 HD
+PN,33501
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 1/12
+OL,2,G
+OL,3,BGrupp 1
+OL,4,C21/2 GSirius      - Helsingborg
+OL,5,G     GTrollh{ttan - Varberg
+OL,6,C28/2 GTrollh{ttan - Sirius
+OL,7,G     GVarberg     - Helsingborg
+OL,8,C7/3  GHelsingborg - Trollh{ttan
+OL,9,G     GSirius      - Varberg
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Trollh{ttan    0  0  0  0   0-0    0
+OL,19,G 2 Helsingborg    0  0  0  0   0-0    0
+OL,20,G 3 Sirius         0  0  0  0   0-0    0
+OL,21,G 4 Varberg        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 2 f|ljer >>>
+PN,33502
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 2/12
+OL,2,G
+OL,3,BGrupp 2
+OL,4,C21/2 GHammarby    - Norrby
+OL,5,G     GFalun       - Norrk|ping
+OL,6,C28/2 GFalun       - Hammarby
+OL,7,G     GNorrk|ping  - Norrby
+OL,8,C7/3  GNorrby      - Falun
+OL,9,G     GHammarby    - Norrk|ping
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Falun          0  0  0  0   0-0    0
+OL,19,G 2 Hammarby       0  0  0  0   0-0    0
+OL,20,G 3 Norrk|ping     0  0  0  0   0-0    0
+OL,21,G 4 Norrby         0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 3 f|ljer >>>
+PN,33503
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 3/12
+OL,2,G
+OL,3,BGrupp 3
+OL,4,C21/2 GDjurg}rden  - Nordic U
+OL,5,G     GIFK Sk|vde  - Degerfors
+OL,6,C28/2 GIFK Sk|vde  - Djurg}rden
+OL,7,G     GDegerfors   - Nordic U
+OL,8,C7/3  GNordic U    - IFK Sk|vde
+OL,9,G     GDjurg}rden  - Degerfors
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Degerfors      0  0  0  0   0-0    0
+OL,19,G 2 Djurg}rden     0  0  0  0   0-0    0
+OL,20,G 3 IFK Sk|vde     0  0  0  0   0-0    0
+OL,21,G 4 Nordic U       0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 4 f|ljer >>>
+PN,33504
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 4/12
+OL,2,G
+OL,3,BGrupp 4
+OL,4,C21/2 GH{cken      - Oddevold
+OL,5,G     GHalmstad    - Sandviken
+OL,6,C28/2 GSandviken   - H{cken
+OL,7,G     GHalmstad    - Oddevold
+OL,8,C7/3  GOddevold    - Sandviken
+OL,9,G     GH{cken      - Halmstad
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 H{cken         0  0  0  0   0-0    0
+OL,19,G 2 Halmstad       0  0  0  0   0-0    0
+OL,20,G 3 Oddevold       0  0  0  0   0-0    0
+OL,21,G 4 Sandviken      0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 5 f|ljer >>>
+PN,33505
+SC,0005
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 5/12
+OL,2,G
+OL,3,BGrupp 5
+OL,4,C21/2 GV{ster}s    - \ster
+OL,5,G     G\rgryte     - Ljungskile
+OL,6,C28/2 GLjungskile  - V{ster}s
+OL,7,G     G\rgryte     - \ster
+OL,8,C7/3  G\ster       - Ljungskile
+OL,9,G     GV{ster}s    - \rgryte
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Ljungskile     0  0  0  0   0-0    0
+OL,19,G 2 \rgryte        0  0  0  0   0-0    0
+OL,20,G 3 \ster          0  0  0  0   0-0    0
+OL,21,G 4 V{ster}s       0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 6 f|ljer >>>
+PN,33506
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 6/12
+OL,2,G
+OL,3,BGrupp 6
+OL,4,C21/2 GElfsborg    - \stersund
+OL,5,G     GKalmar      - Landskrona
+OL,6,C28/2 GLandskrona  - Elfsborg
+OL,7,G     GKalmar      - \stersund
+OL,8,C7/3  G\stersund   - Landskrona
+OL,9,G     GElfsborg    - Kalmar
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Elfsborg       0  0  0  0   0-0    0
+OL,19,G 2 Kalmar         0  0  0  0   0-0    0
+OL,20,G 3 Landskrona     0  0  0  0   0-0    0
+OL,21,G 4 \stersund      0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 7 f|ljer >>>
+PN,33507
+SC,0007
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 7/12
+OL,2,G
+OL,3,BGrupp 7
+OL,4,C21/2 GGais        - \rebro
+OL,5,G     GFBK Karlsta - G|teborg
+OL,6,C28/2 GFBK Karlsta - Gais
+OL,7,G     GG|teborg    - \rebro
+OL,8,C7/3  G\rebro      - FBK Karlsta
+OL,9,G     GGais        - G|teborg
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 FBK Karlstad   0  0  0  0   0-0    0
+OL,19,G 2 Gais           0  0  0  0   0-0    0
+OL,20,G 3 G|teborg       0  0  0  0   0-0    0
+OL,21,G 4 \rebro         0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 8 f|ljer >>>
+PN,33508
+SC,0008
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen herrar   C 8/12
+OL,2,G
+OL,3,BGrupp 8
+OL,4,C21/2 GMalm|       - V{rnamo
+OL,5,G     GKarlberg    - AIK
+OL,6,C28/2 GKarlberg    - Malm|
+OL,7,G     GAIK         - V{rnamo
+OL,8,C7/3  GV{rnamo     - Karlberg
+OL,9,G     GMalm|       - AIK
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 AIK            0  0  0  0   0-0    0
+OL,19,G 2 V{rnamo        0  0  0  0   0-0    0
+OL,20,G 3 Karlberg       0  0  0  0   0-0    0
+OL,21,G 4 Malm|          0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G        omg}ng 2 f|ljer >>>
+PN,33509
+SC,0009
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen damer    C 9/12
+OL,2,G
+OL,3,BGrupp 1
+OL,4,C7/2  GH{cken      - V{xj|
+OL,5,G     GUme}        - Djurg}rden
+OL,6,C14/2 GUme}        - H{cken
+OL,7,G     GDjurg}rden  - V{xj|
+OL,8,C21/2 GV{xj|       - Ume}
+OL,9,G     GH{cken      - Djurg}rden
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 H{cken         0  0  0  0   0-0    0
+OL,19,G 2 Djurg}rden     0  0  0  0   0-0    0
+OL,20,G 3 Ume}           0  0  0  0   0-0    0
+OL,21,G 4 V{xj|          0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 2 f|ljer >>>
+PN,33510
+SC,0010
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen damer    C10/12
+OL,2,G
+OL,3,BGrupp 2
+OL,4,C7/2  GHammarby    - Norrk|ping
+OL,5,G     GLink|ping   - BP
+OL,6,C14/2 GLink|ping   - Hammarby
+OL,7,G     GBP          - Norrk|ping
+OL,8,C21/2 GNorrk|ping  - Link|ping
+OL,9,G     GHammarby    - BP
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 BP             0  0  0  0   0-0    0
+OL,19,G 2 Hammarby       0  0  0  0   0-0    0
+OL,20,G 3 Norrk|ping     0  0  0  0   0-0    0
+OL,21,G 4 Link|ping      0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 3 f|ljer >>>
+PN,33511
+SC,0011
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen damer    C11/12
+OL,2,G
+OL,3,BGrupp 3
+OL,4,C7/2  GMalm|       - Pite}
+OL,5,G     GElfsborg    - Vittsj|
+OL,6,C14/2 GElfsborg    - Malm|
+OL,7,G     GVittsj|     - Pite}
+OL,8,C21/2 GPite}       - Elfsborg
+OL,9,G     GMalm|       - Vittsj|
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Elfsborg       0  0  0  0   0-0    0
+OL,19,G 2 Malm|          0  0  0  0   0-0    0
+OL,20,G 3 Pite}          0  0  0  0   0-0    0
+OL,21,G 4 Vittsj|        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp 4 f|ljer >>>
+PN,33512
+SC,0012
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Svenska Cupen damer    C12/12
+OL,2,G
+OL,3,BGrupp 4
+OL,4,C7/2  GAIK         - Eskilstuna
+OL,5,G     GKristiansta - Roseng}rd
+OL,6,C14/2 GRoseng}rd   - AIK
+OL,7,G     GKristiansta - Eskilstuna
+OL,8,C21/2 GEskilstuna  - Roseng}rd
+OL,9,G     GAIK         - Kristiansta
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 AIK            0  0  0  0   0-0    0
+OL,19,G 2 Eskilstuna     0  0  0  0   0-0    0
+OL,20,G 3 Roseng}rd      0  0  0  0   0-0    0
+OL,21,G 4 Kristianstad   0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G        omg}ng 3 f|ljer >>>

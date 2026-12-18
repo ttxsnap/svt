@@ -1,0 +1,271 @@
+DE,SVT1 HD
+PN,34201
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Danska ligan           C 1/10
+OL,2,G
+OL,3,C5/12 F]rhus       - Randers       2-2
+OL,4,C6/12 FMidtjylland - Silkeborg     3-1
+OL,5,G     FNordsj{llan - Lyngby        0-0
+OL,6,G     FBr|ndby     - Odense        2-2
+OL,7,G     FAC Horsens  - FC K|penham   2-2
+OL,8,C7/12 FViborg      - S|nderjylla   2-0
+OL,9,C19/2 GSilkeborg   - Randers
+OL,10,C21/2 GS|nderjylla - ]rhus
+OL,11,G     GNordsj{llan - AC Horsens
+OL,12,G     GMidtjylland - Odense
+OL,13,G     GFC K|penham - Viborg
+OL,14,C22/2 GLyngby      - Br|ndby
+OL,15,C26/2 GOdense      - Lyngby
+OL,16,C28/2 GRanders     - S|nderjylla
+OL,17,G     GAC Horsens  - Midtjylland
+OL,18,G     GBr|ndby     - Nordsj{llan
+OL,19,G     G]rhus       - FC K|penham
+OL,20,C1/3  GViborg      - Silkeborg
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,34202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Danska ligan           C 2/10
+OL,2,G
+OL,3,B 1 Midtjylland   17 11  6  0  34-18  39
+OL,4,B 2 FC K|penhamn  17 10  4  3  31-19  34
+OL,5,B 3 Viborg        17 10  3  4  28-15  33
+OL,6,B 4 Nordsj{lland  17  7  6  4  32-20  27
+OL,7,B 5 Br|ndby       17  7  3  7  26-26  24
+OL,8,B 6 Odense        17  6  6  5  22-23  24
+OL,9,C 7 ]rhus         17  5  7  5  26-24  22
+OL,10,C 8 AC Horsens    17  5  5  7  28-27  20
+OL,11,C 9 Randers       17  4  4  9  17-29  16
+OL,12,C10 Silkeborg     17  3  6  8  20-33  15
+OL,13,C11 Lyngby        17  2  6  9  22-35  12
+OL,14,C12 S|nderjylland 17  2  4 11  21-38  10
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G       Norska ligan f|ljer >>>
+PN,34203
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Norska ligan           C 3/10
+OL,2,G
+OL,3,C4/12 FMolde       - Viking        3-5
+OL,4,C5/12 FAalesund    - Bod|/Glimt    1-4
+OL,5,G     FV}lerengen  - Rosenborg     3-3
+OL,6,C6/12 FSarpsborg   - Brann         3-2
+OL,7,G     FTroms|      - Start         5-0
+OL,8,G     FKFUM Oslo   - Fredrikstad   2-1
+OL,9,G     FKristiansun - Lillestr|m    4-0
+OL,10,G     FHamKam      - Sandefjord    3-3
+OL,11,C13/12FBod|/Glimt  - Sarpsborg     1-0
+OL,12,G     FBrann       - Aalesund      0-2
+OL,13,G     FFredrikstad - Molde         2-2
+OL,14,G     FLillestr|m  - Troms|        0-3
+OL,15,G     FRosenborg   - KFUM Oslo     5-1
+OL,16,G     FSandefjord  - V}lerengen    3-0
+OL,17,G     FStart       - Kristiansun   1-3
+OL,18,G     FViking      - HamKam        3-0
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,34204
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Norska ligan           C 4/10
+OL,2,G
+OL,3,B 1 Bod|/Glimt    30 24  2  4  78-26  74
+OL,4,G 2 Viking        30 23  2  5  86-35  71
+OL,5,G 3 Rosenborg     30 16  6  8  65-39  54
+OL,6,G 4 Lillestr|m    30 16  3 11  43-42  51
+OL,7,G 5 Troms|        30 14  8  8  56-44  50
+OL,8,G 6 Molde         30 13  6 11  72-57  45
+OL,9,G 7 Brann         30 12  3 15  55-52  39
+OL,10,G 8 Fredrikstad   30  9  8 13  38-53  35
+OL,11,G 9 Sandefjord    30  8 10 12  41-46  34
+OL,12,G10 Sarpsborg     30  9  7 14  36-49  34
+OL,13,G11 KFUM Oslo     30  9  7 14  39-62  34
+OL,14,G12 V}lerengen    30  9  6 15  49-62  33
+OL,15,G13 Kristiansund  30  9  6 15  39-56  33
+OL,16,C14 HamKam        30  8  8 14  41-61  32
+OL,17,F15 Aalesund      30  6 10 14  53-70  28
+OL,18,F16 Start         30  7  4 19  32-69  25
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G     Norska ligan kval f|ljer>>>
+PN,34205
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Norska ligan kval      C 5/10
+OL,2,G
+OL,3,B]ttondelsfinal
+OL,4,C22/11FOdds Bal - Bryne      1-0
+OL,5,BKvartsfinal
+OL,6,C29/11FStab{k   - Odds Bal   2-1
+OL,7,BSemifinal
+OL,8,C6/12 FKongsvin - Stab{k     2-1
+OL,9,BFinal
+OL,10,C17/12FKongsvin - HamKam     1-1
+OL,11,C21/12GHamKam   - Kongsvin
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G       Finska ligan f|ljer>>>
+PN,34206
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL FIN, M{sterskapsserien C 6/10
+OL,2,G
+OL,3,C24/10FVPS         - Inter ]bo     0-1
+OL,4,G     FGnistan     - Oulu          3-4
+OL,5,C25/10FHJK         - KuPS          2-2
+OL,6,C28/10FOulu        - VPS           0-0
+OL,7,C29/10FInter ]bo   - HJK           2-4
+OL,8,G     FKuPS        - Gnistan       1-1
+OL,9,C1/11 FOulu        - KuPS          2-0
+OL,10,C2/11 FInter ]bo   - Gnistan       4-3
+OL,11,G     FVPS         - HJK           0-4
+OL,12,C8/11 FHJK         - Oulu          3-3
+OL,13,G     FGnistan     - VPS           5-1
+OL,14,G     FKuPS        - Inter ]bo     0-2
+OL,15,G
+OL,16,G
+OL,17,B 1 Inter ]bo     32 17 10  5  43-27  61
+OL,18,G 2 HJK           32 17  8  7  66-39  59
+OL,19,G 3 KuPS          32 14 11  7  46-33  53
+OL,20,G 4 Oulu          32 14  6 12  41-40  48
+OL,21,G 5 Gnistan       32 12 10 10  52-47  46
+OL,22,G 6 VPS           32 11  7 14  32-43  40
+OL,23,T]G   Nedflyttningsserien f|ljer >>>
+PN,34207
+SC,0007
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Finland, Nedflyttning  C 7/10
+OL,2,G
+OL,3,C12/9 FMariehamn   - TPS           1-0
+OL,4,G     FIlves       - FC Lahti      3-1
+OL,5,G     FJaro        - SJK           1-1
+OL,6,C18/9 FSJK         - Mariehamn     2-1
+OL,7,G     FFC Lahti    - Jaro          1-1
+OL,8,C19/9 FTPS         - Ilves         0-3
+OL,9,C9/10 FSJK         - FC Lahti      1-0
+OL,10,C10/10FTPS         - Jaro          0-1
+OL,11,G     FMariehamn   - Ilves         1-1
+OL,12,C17/10FFC Lahti    - TPS           5-1
+OL,13,G     FJaro        - Mariehamn     1-1
+OL,14,G     FIlves       - SJK           2-0
+OL,15,G
+OL,16,G
+OL,17,G 1 FC Lahti      27 11  6 10  35-26  39
+OL,18,G 2 Ilves         27 11  5 11  45-39  38
+OL,19,G 3 TPS           27  8  8 11  29-33  32
+OL,20,G 4 SJK           27  6  9 12  29-37  27
+OL,21,C 5 Jaro          27  4  9 14  22-49  21
+OL,22,F 6 Mariehamn     27  4  7 16  22-49  19
+OL,23,T]G    Portugisiska ligan f|ljer >>>
+PN,34208
+SC,0008
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Finska ligan kval      C 8/10
+OL,2,G
+OL,3,BFinal
+OL,4,C21/10FPK-35    - Jaro       1-1
+OL,5,C25/10BJaro    F- PK-35      1-0
+OL,6,G
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G    Portugisiska ligan f|ljer >>>
+PN,34209
+SC,0009
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
+OL,2,G
+OL,3,C11/12FAcademico V - Arouca        1-1
+OL,4,C12/12FEstoril     - Santa Clara   2-0
+OL,5,G     FMaritimo    - Rio Ave       1-2
+OL,6,G     FGil Vicente - Sporting      0-4
+OL,7,C13/12FCasa Pia    - Nacional      0-1
+OL,8,G     FMoreirense  - Famalicao     2-2
+OL,9,G     FVit Guimara - Alverca       2-1
+OL,10,G     FPorto       - Estr Amador   3-2
+OL,11,C14/12FBenfica     - Braga         3-2
+OL,12,C19/12GAlverca     - Gil Vicente
+OL,13,G     GArouca      - Casa Pia
+OL,14,C20/12GNacional    - Moreirense
+OL,15,G     GEstr Amador - Maritimo
+OL,16,G     GSanta Clara - Vit Guimara
+OL,17,C21/12GRio Ave     - Benfica
+OL,18,G     GFamalicao   - Porto
+OL,19,C22/12GBraga       - Academico V
+OL,20,G     GSporting    - Estoril
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,34210
+SC,0010
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Portugisiska ligan     C10/10
+OL,2,G
+OL,3,B 1 Porto         14 13  1  0  34-9   40
+OL,4,G 2 Benfica       14 12  1  1  41-12  37
+OL,5,G 3 Sporting      14  9  3  2  31-15  30
+OL,6,G 4 Santa Clara   14  7  4  3  20-12  25
+OL,7,G 5 Arouca        14  6  4  4  16-12  22
+OL,8,G 6 Braga         14  6  3  5  19-17  21
+OL,9,G 7 Gil Vicente   14  6  3  5  14-14  21
+OL,10,G 8 Academico V   14  6  3  5  18-19  21
+OL,11,G 9 Alverca       14  5  3  6  21-20  18
+OL,12,G10 Famalicao     14  4  5  5  20-21  17
+OL,13,G11 Nacional      14  5  1  8  14-24  16
+OL,14,G12 Moreirense    14  4  3  7  17-26  15
+OL,15,G13 Vit Guimaraes 14  3  5  6  14-14  14
+OL,16,G14 Estr Amadora  14  3  5  6  21-26  14
+OL,17,G15 Rio Ave       14  3  3  8  13-27  12
+OL,18,C16 Casa Pia      14  2  4  8   9-24  10
+OL,19,F17 Maritimo      13  2  2  9  13-28   8
+OL,20,F18 Estoril       13  1  3  9   8-23   6
+OL,21,G
+OL,22,G
+OL,23,T]G       Danska ligan f|ljer >>>

@@ -1,0 +1,136 @@
+DE,SVT1 HD
+PN,34601
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Kval till Ettan        C 1/5
+OL,2,G
+OL,3,BKvalmatch
+OL,4,C15/11FEnskede  - Vasalund   1-2
+OL,5,G     FSkara    - Eskilsmi   2-1
+OL,6,C21/11FEskilsmi -BSkara    F 0-1
+OL,7,G     BVasalundF- Enskede    1-0
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G      Matcher Norra f|ljer >>>
+PN,34602
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Ettan, Norra           C 2/5
+OL,2,G
+OL,3,C31/10FFBK Karlsta - Stockholm I   2-1
+OL,4,G     FArlanda     - Eskilstuna    3-1
+OL,5,C1/11 FKarlberg    - Assyriska     2-0
+OL,6,G     FPite}       - Stocksund     4-3
+OL,7,G     FUme}        - Sollentuna    3-0
+OL,8,G     FHammarby TF - Gefle         0-2
+OL,9,G     FVasalund    - IF Karlstad   2-1
+OL,10,G     FEnk|ping    - J{rf{lla      1-1
+OL,11,C8/11 FAssyriska   - Hammarby TF   1-2
+OL,12,G     FEskilstuna  - Enk|ping      0-1
+OL,13,G     FJ{rf{lla    - Vasalund      2-3
+OL,14,G     FGefle       - Karlberg      7-0
+OL,15,G     FIF Karlstad - Ume}          2-2
+OL,16,G     FStocksund   - FBK Karlsta   3-2
+OL,17,G     FSollentuna  - Arlanda       2-1
+OL,18,G     FStockholm I - Pite}         3-0
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G       Tabell Norra f|ljer >>>
+PN,34603
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Ettan, Norra           C 3/5
+OL,2,G
+OL,3,B 1 Stockholm I   30 21  4  5  72-25  67
+OL,4,C 2 Enk|ping      30 17  4  9  47-43  55
+OL,5,G 3 Arlanda       30 16  6  8  54-38  54
+OL,6,G 4 Eskilstuna    30 16  5  9  55-41  53
+OL,7,G 5 Hammarby TFF  30 15  7  8  57-32  52
+OL,8,G 6 FBK Karlstad  30 14  7  9  48-42  49
+OL,9,G 7 IF Karlstad   30 12  9  9  45-35  45
+OL,10,G 8 Ume}          30 12  7 11  45-46  43
+OL,11,G 9 Gefle         30 12  5 13  43-47  41
+OL,12,G10 Karlberg      30 10  7 13  40-55  37
+OL,13,G11 Assyriska     30 10  5 15  47-55  35
+OL,14,G12 Sollentuna    30  8 10 12  32-41  34
+OL,15,C13 Vasalund      30  9  7 14  44-64  34
+OL,16,F14 Pite}         30  6  9 15  39-59  27
+OL,17,F15 J{rf{lla      30  6  6 18  42-64  24
+OL,18,F16 Stocksund     30  4  6 20  52-75  18
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G      Matcher S|dra f|ljer >>>
+PN,34604
+SC,0004
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL Ettan, S|dra           C 4/5
+OL,2,G
+OL,3,C30/10FOlympic     - H{ssleholm    1-1
+OL,4,C31/10F[ngelholm   - Tv}}ker       1-0
+OL,5,G     FKristiansta - Eskilsminne   3-0
+OL,6,G     FSk|vde      - Roseng}rd     3-2
+OL,7,G     FLund        - J|nk|ping     1-0
+OL,8,C1/11 FTrelleborg  - Laholm        2-1
+OL,9,G     FAFC Malm|   - Trollh{ttan   6-3
+OL,10,G     F]tvidaberg  - Utsikten      1-2
+OL,11,C7/11 FEskilsminne - ]tvidaberg    3-0
+OL,12,G     FRoseng}rd   - AFC Malm|     2-1
+OL,13,G     FTrollh{ttan - Olympic       2-4
+OL,14,G     FH{ssleholm  - [ngelholm     0-1
+OL,15,G     FJ|nk|ping   - Trelleborg    2-3
+OL,16,G     FLaholm      - Sk|vde        2-3
+OL,17,G     FTv}}ker     - Lund          1-2
+OL,18,G     FUtsikten    - Kristiansta   0-0
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G       Tabell S|dra f|ljer >>>
+PN,34605
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Ettan, S|dra           C 5/5
+OL,2,G
+OL,3,B 1 Trelleborg    30 21  6  3  69-34  69
+OL,4,C 2 Lund          30 15  8  7  59-38  53
+OL,5,G 3 H{ssleholm    30 16  5  9  51-34  53
+OL,6,G 4 AFC Malm|     30 13  8  9  59-47  47
+OL,7,G 5 ]tvidaberg    30 13  8  9  53-46  47
+OL,8,G 6 Roseng}rd     30 11 10  9  48-45  43
+OL,9,G 7 Sk|vde        30 10 11  9  42-49  41
+OL,10,G 8 Olympic       30 12  4 14  58-59  40
+OL,11,G 9 J|nk|ping     30 11  6 13  37-34  39
+OL,12,G10 Trollh{ttan   30 10  8 12  53-58  38
+OL,13,G11 Tv}}ker       30 10  8 12  40-45  38
+OL,14,G12 Kristianstad  30 10  7 13  37-41  37
+OL,15,C13 Eskilsminne   30 10  6 14  48-60  36
+OL,16,F14 [ngelholm     30  8  9 13  38-50  33
+OL,17,F15 Laholm        30  9  5 16  42-50  32
+OL,18,F16 Utsikten      30  3  7 20  27-71  16
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G     Kval till Ettan f|ljer >>>

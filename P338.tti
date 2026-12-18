@@ -1,0 +1,55 @@
+DE,SVT1 HD
+PN,33801
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Italien, Serie A       C 1/2
+OL,2,G
+OL,3,C11/12FUdinese     - Frosinone     2-3
+OL,4,C12/12FCagliari    - Venezia       0-0
+OL,5,G     FLecce       - Sassuolo      0-1
+OL,6,G     FComo        - Bologna       2-1
+OL,7,C13/12FLazio       - Roma          2-1
+OL,8,G     FInter       - Torino        3-3
+OL,9,G     FParma       - Fiorentina    1-0
+OL,10,G     FNapoli      - Milan         1-1
+OL,11,C14/12FAtalanta    - Genoa         3-0
+OL,12,G     FJuventus    - Monza         1-2
+OL,13,C18/12GFrosinone   - Lazio
+OL,14,G     GLecce       - Inter
+OL,15,C19/12GSassuolo    - Parma
+OL,16,G     GMilan       - Como
+OL,17,G     GRoma        - Juventus
+OL,18,C20/12GFiorentina  - Bologna
+OL,19,G     GTorino      - Cagliari
+OL,20,G     GVenezia     - Monza
+OL,21,G     GGenoa       - Udinese
+OL,22,G     GAtalanta    - Napoli
+OL,23,T]G          Tabell f|ljer >>>
+PN,33802
+SC,0002
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL Italien, Serie A       C 2/2
+OL,2,G
+OL,3,B 1 Lazio         15 12  3  0  34-13  39
+OL,4,G 2 Inter         15 10  4  1  43-24  34
+OL,5,G 3 Milan         15 10  4  1  31-15  34
+OL,6,G 4 Roma          15 10  3  2  41-14  33
+OL,7,G 5 Como          15 10  2  3  25-13  32
+OL,8,G 6 Frosinone     15  8  3  4  35-26  27
+OL,9,G 7 Juventus      15  7  3  5  24-17  24
+OL,10,G 8 Bologna       15  6  4  5  19-17  22
+OL,11,G 9 Atalanta      15  6  4  5  28-27  22
+OL,12,G10 Napoli        15  5  5  5  20-16  20
+OL,13,G11 Genoa         15  5  2  8  15-25  17
+OL,14,G12 Cagliari      15  5  2  8  11-21  17
+OL,15,G13 Torino        15  4  4  7  21-25  16
+OL,16,G14 Monza         15  5  1  9  24-30  16
+OL,17,G15 Lecce         15  4  1 10  14-28  13
+OL,18,G16 Fiorentina    15  3  3  9  20-31  12
+OL,19,G17 Sassuolo      15  3  3  9  18-33  12
+OL,20,F18 Parma         15  3  2 10  11-26  11
+OL,21,F19 Venezia       15  3  2 10  10-26  11
+OL,22,F20 Udinese       15  2  3 10  16-33   9
+OL,23,T]G         Matcher f|ljer >>>

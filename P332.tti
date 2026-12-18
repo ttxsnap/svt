@@ -1,0 +1,352 @@
+DE,SVT1 HD
+PN,33201
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Champions League damer C 1/13
+OL,2,G
+OL,3,C18/11FH{cken      - Man City      0-2
+OL,4,G     FReal Madrid - Inter         3-1
+OL,5,G     FJuventus    - OH Leuven     2-0
+OL,6,G     FChelsea     - Paris SG      1-0
+OL,7,C19/11FAustria Wie - B M~nchen     0-4
+OL,8,G     FParis FC    - HB K|ge       2-1
+OL,9,G     FArsenal     - Lyon          0-2
+OL,10,G     FBenfica     - Roma          2-3
+OL,11,G     FBarcelona   - Servette      6-0
+OL,12,C16/12FParis SG    - Juventus      1-0
+OL,13,G     FHB K|ge     - Benfica       3-3
+OL,14,G     FOH Leuven   - Chelsea       0-4
+OL,15,G     FMan City    - Austria Wie   3-0
+OL,16,G     FServette    - Paris FC      0-1
+OL,17,G     FInter       - Arsenal       1-6
+OL,18,G     FRoma        - Real Madrid   1-6
+OL,19,G     FLyon        - H{cken        2-0
+OL,20,G     FB M~nchen   - Barcelona     4-2
+OL,21,G
+OL,22,G
+OL,23,T]G          Tabell f|ljer >>>
+PN,33202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Champions League damer C 2/13
+OL,2,G
+OL,3,B 1 Lyon           6  5  1  0  24-0   16
+OL,4,B 2 B M~nchen      6  4  2  0  17-7   14
+OL,5,B 3 Chelsea        6  4  2  0   8-0   14
+OL,6,B 4 Barcelona      6  4  1  1  28-7   13
+OL,7,C 5 Real Madrid    6  3  3  0  16-6   12
+OL,8,C 6 Man City       6  3  3  0  13-5   12
+OL,9,C 7 Arsenal        6  3  2  1  13-6   11
+OL,10,C 8 Juventus       6  3  0  3  10-10   9
+OL,11,C 9 Paris SG       6  2  2  2   9-5    8
+OL,12,C10 Paris FC       6  2  2  2   8-12   8
+OL,13,C11 Benfica        6  2  1  3  10-14   7
+OL,14,C12 Roma           6  2  1  3   6-17   7
+OL,15,G13 HB K|ge        6  1  2  3  10-16   5
+OL,16,G14 Inter          6  1  1  4   5-20   4
+OL,17,G15 Servette       6  1  0  5   7-23   3
+OL,18,G16 H{cken         6  0  2  4   1-9    2
+OL,19,G17 OH Leuven      6  0  2  4   2-17   2
+OL,20,G18 Austria Wien   6  0  1  5   3-16   1
+OL,21,G
+OL,22,G
+OL,23,T]G         Europa Cup f|ljer >>>
+PN,33203
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Europa Cup damer       C 3/13
+OL,2,G
+OL,3,B]ttondelsfinal
+OL,4,C28/10FBrann    - Czarni S   3-0
+OL,5,G     FSpartak  -CHammarby F 1-3
+OL,6,G     FSociedad - Fenerbah   2-0
+OL,7,G     FPSV      - Frankfur   0-2
+OL,8,G     FWolfsbur - Feyenoor   7-0
+OL,9,G     FAjax     -CMalm|    F 1-2
+OL,10,C29/10FRosenbor - Br|ndby    1-1
+OL,11,G     FSparta P - Torreens   2-2
+OL,12,C10/11FFeyenoor -BWolfsbur F 0-3
+OL,13,C11/11FCzarni S -BBrann    F 1-5
+OL,14,G     FFenerbah -BSociedad F 0-2
+OL,15,G     BBr|ndby F- Rosenbor   2-0
+OL,16,G     BFrankfurF- PSV        2-1
+OL,17,G     CMalm|   F-BAjax     F 0-2
+OL,18,G     BHammarbyF- Spartak    4-0
+OL,19,C12/11BTorreensF- Sparta P   3-0
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G                 >>>
+PN,33204
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Europa Cup damer       C 4/13
+OL,2,G
+OL,3,BKvartsfinal
+OL,4,C3/2  GBrann    - Torreens
+OL,5,G     GFrankfur - Sociedad
+OL,6,C4/2  CHammarbyG- Ajax
+OL,7,G     GBr|ndby  - Wolfsbur
+OL,8,C10/2 GSociedad - Frankfur
+OL,9,G     GAjax     -CHammarby
+OL,10,G     GTorreens - Brann
+OL,11,C11/2 GWolfsbur - Br|ndby
+OL,12,BSemifinal
+OL,13,C23/3 GSGE/RSO  - BRA/TOR
+OL,14,G     GHIF/AJX  - BIF/WOB
+OL,15,C30/3 GBRA/TOR  - SGE/RSO
+OL,16,G     GBIF/WOB  - HIF/AJX
+OL,17,BFinal
+OL,18,C1/5  GVinn.SF1 - Vinn.SF2
+OL,19,C8/5  GVinn.SF2 - Vinn.SF1
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G                 >>>
+PN,33205
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp A       C 5/13
+OL,2,G
+OL,3,C24/6 GBrasilien   - Nya Zeeland
+OL,4,C26/6 GNordkorea   - AUT/SLV
+OL,5,C29/6 GAUT/SLV     - Nya Zeeland
+OL,6,C30/6 GBrasilien   - Nordkorea
+OL,7,C5/7  GAUT/SLV     - Brasilien
+OL,8,G     GNya Zeeland - Nordkorea
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Brasilien      0  0  0  0   0-0    0
+OL,19,B 2 Nya Zeeland    0  0  0  0   0-0    0
+OL,20,G 3 Nordkorea      0  0  0  0   0-0    0
+OL,21,G 4 AUT/SLV        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp B f|ljer >>>
+PN,33206
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp B       C 6/13
+OL,2,G
+OL,3,C25/6 GColombia    - Danmark
+OL,4,G     GEngland     - Marocko
+OL,5,C30/6 GDanmark     - Marocko
+OL,6,G     GEngland     - Colombia
+OL,7,C5/7  GDanmark     - England
+OL,8,G     GMarocko     - Colombia
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Colombia       0  0  0  0   0-0    0
+OL,19,B 2 Danmark        0  0  0  0   0-0    0
+OL,20,G 3 England        0  0  0  0   0-0    0
+OL,21,G 4 Marocko        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp C f|ljer >>>
+PN,33207
+SC,0007
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp C       C 7/13
+OL,2,G
+OL,3,C26/6 GSpanien     - Australien
+OL,4,G     GMalawi      - Argentina
+OL,5,C1/7  GArgentina   - Australien
+OL,6,G     GSpanien     - Malawi
+OL,7,C6/7  GArgentina   - Spanien
+OL,8,G     GAustralien  - Malawi
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Argentina      0  0  0  0   0-0    0
+OL,19,B 2 Australien     0  0  0  0   0-0    0
+OL,20,G 3 Malawi         0  0  0  0   0-0    0
+OL,21,G 4 Spanien        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp D f|ljer >>>
+PN,33208
+SC,0008
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp D       C 8/13
+OL,2,G
+OL,3,C26/6 GItalien     - VEN/ZAF
+OL,4,C27/6 GKanada      - Kina
+OL,5,C1/7  GKanada      - Italien
+OL,6,C2/7  GVEN/ZAF     - Kina
+OL,7,C7/7  GVEN/ZAF     - Kanada
+OL,8,G     GKina        - Italien
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Kanada         0  0  0  0   0-0    0
+OL,19,B 2 Kina           0  0  0  0   0-0    0
+OL,20,G 3 Italien        0  0  0  0   0-0    0
+OL,21,G 4 VEN/ZAF        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp E f|ljer >>>
+PN,33209
+SC,0009
+PS,C108
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp E       C 9/13
+OL,2,G
+OL,3,C27/6 GTyskland    - HTI/GHA
+OL,4,C28/6 GSydkorea    - Norge
+OL,5,C2/7  GTyskland    - Sydkorea
+OL,6,C3/7  GNorge       - HTI/GHA
+OL,7,C7/7  GNorge       - Tyskland
+OL,8,G     GHTI/GHA     - Sydkorea
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Tyskland       0  0  0  0   0-0    0
+OL,19,B 2 Norge          0  0  0  0   0-0    0
+OL,20,G 3 Sydkorea       0  0  0  0   0-0    0
+OL,21,G 4 HTI/GHA        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp F f|ljer >>>
+PN,33210
+SC,0010
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp F       C10/13
+OL,2,G
+OL,3,C27/6 GFrankrike   - Island
+OL,4,G     GKamerun     - Jamaica
+OL,5,C2/7  GJamaica     - Island
+OL,6,C3/7  GFrankrike   - Kamerun
+OL,7,C7/7  GJamaica     - Frankrike
+OL,8,G     GIsland      - Kamerun
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Kamerun        0  0  0  0   0-0    0
+OL,19,B 2 Frankrike      0  0  0  0   0-0    0
+OL,20,G 3 Island         0  0  0  0   0-0    0
+OL,21,G 4 Jamaica        0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp G f|ljer >>>
+PN,33211
+SC,0011
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp G       C11/13
+OL,2,G
+OL,3,C28/6 GNederl{nder - Algeriet
+OL,4,G     GJapan       - Mexiko
+OL,5,C3/7  GAlgeriet    - Mexiko
+OL,6,C4/7  GJapan       - Nederl{nder
+OL,7,C8/7  GAlgeriet    - Japan
+OL,8,G     GMexiko      - Nederl{nder
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Algeriet       0  0  0  0   0-0    0
+OL,19,B 2 Japan          0  0  0  0   0-0    0
+OL,20,G 3 Mexiko         0  0  0  0   0-0    0
+OL,21,G 4 Nederl{nderna  0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Grupp H f|ljer >>>
+PN,33212
+SC,0012
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM damer grupp H       C12/13
+OL,2,G
+OL,3,C29/6 GUSA         - Filippinern
+OL,4,G     GIrland      -CSverige
+OL,5,C4/7  CSverige    G- Filippinern
+OL,6,G     GUSA         - Irland
+OL,7,C9/7  CSverige    G- USA
+OL,8,G     GFilippinern - Irland
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Irland         0  0  0  0   0-0    0
+OL,19,B 2 Filippinerna   0  0  0  0   0-0    0
+OL,20,G 3 Sverige        0  0  0  0   0-0    0
+OL,21,G 4 USA            0  0  0  0   0-0    0
+OL,22,G
+OL,23,T]G         Slutspel f|ljer >>>
+PN,33213
+SC,0013
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL VM slutspel            C13/13
+OL,2,B]ttondelsfinal
+OL,3,C10/7 G1C       - 2D
+OL,4,C11/7 G1A       - 2B
+OL,5,G     G1B       - 2A
+OL,6,G     G1D       - 2C
+OL,7,C12/7 G1E       - 2F
+OL,8,C13/7 G1G       - 2H
+OL,9,G     G1F       - 2E
+OL,10,G     G1H       - 2G
+OL,11,BKvartsfinal
+OL,12,C16/7 G1E/2F    - 1G/2H
+OL,13,C17/7 G1A/2B    - 1C/2D
+OL,14,G     G1F/2E    - 1H/2G
+OL,15,G     G1B/2A    - 1D/2C
+OL,16,BSemifinal
+OL,17,C20/7 GVinn.KF1 - Vinn.KF2
+OL,18,C21/7 GVinn.KF3 - Vinn.KF4
+OL,19,BBronsmatch
+OL,20,C24/7 GF|rl.SF1 - F|rl.SF2
+OL,21,BFinal
+OL,22,C25/7 GVinn.SF1 - Vinn.SF2
+OL,23,T]G               >>>

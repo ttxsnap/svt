@@ -1,0 +1,136 @@
+DE,SVT1 HD
+PN,37301
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GBASKET NBA                     C 1/5
+OL,2,G
+OL,3,C18/12FIndiana   - Portland  100-108
+OL,4,G     FPhiladelp - Dallas    111-108
+OL,5,G     FDenver    - Atlanta   115-122
+OL,6,C19/12GToronto   - Golden St
+OL,7,G     GCharlotte - Oklahoma
+OL,8,G     GWashingto - New York
+OL,9,G     GDetroit   - Cleveland
+OL,10,G     GBoston    - Utah
+OL,11,G     GBrooklyn  - Orlando
+OL,12,G     GMilwaukee - Phoenix
+OL,13,G     GSan Anton - Chicago
+OL,14,G     GMemphis   - Houston
+OL,15,G     GMinnesota - LA Lakers
+OL,16,G     GNew Orlea - Sacrament
+OL,17,G     GMiami     - LA Clippe
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]GTabell Eastern Conference f|ljer >>>
+PN,37302
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GBASKET NBA, Eastern Conference C 2/5
+OL,2,G
+OL,3,C            Eastern Conference
+OL,4,B 1 Boston                27 19  8  .704
+OL,5,B 2 Philadelphia          28 19  9  .679
+OL,6,B 3 Miami                 26 17  9  .654
+OL,7,B 4 Atlanta               26 16 10  .615
+OL,8,B 5 Detroit               26 15 11  .577
+OL,9,B 6 New York              27 15 12  .556
+OL,10,C 7 Orlando               25 13 12  .520
+OL,11,C 8 Chicago               26 11 15  .423
+OL,12,C 9 Cleveland             27 11 16  .407
+OL,13,C10 Indiana               27 11 16  .407
+OL,14,G11 Toronto               26 10 16  .385
+OL,15,G12 Brooklyn              26  9 17  .346
+OL,16,G13 Washington            27  9 18  .333
+OL,17,G14 Charlotte             25  8 17  .320
+OL,18,G15 Milwaukee             28  5 23  .179
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]GTabell Western Conference f|ljer >>>
+PN,37303
+SC,0003
+PS,C108
+CT,8,T
+OL,1,T]GBASKET NBA, Western Conference C 3/5
+OL,2,G
+OL,3,C            Western Conference
+OL,4,B 1 San Antonio           28 23  5  .821
+OL,5,B 2 LA Lakers             26 20  6  .769
+OL,6,B 3 Houston               27 20  7  .741
+OL,7,B 4 Minnesota             28 20  8  .714
+OL,8,B 5 Memphis               28 19  9  .679
+OL,9,B 6 Portland              27 16 11  .593
+OL,10,C 7 Dallas                26 15 11  .577
+OL,11,C 8 Denver                25 14 11  .560
+OL,12,C 9 Oklahoma              26 14 12  .538
+OL,13,C10 Golden State          26 14 12  .538
+OL,14,G11 Phoenix               26 12 14  .462
+OL,15,G12 New Orleans           28  8 20  .286
+OL,16,G13 Utah                  28  7 21  .250
+OL,17,G14 LA Clippers           25  5 20  .200
+OL,18,G15 Sacramento            25  3 22  .120
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G    VM-kval herrar, grupp L >>>
+PN,37304
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GBASKET VM-kval herrar, grupp L C 4/5
+OL,2,G
+OL,3,C27/11FEstland   - Frankrike  73-81
+OL,4,G     CSverige  F- Ungern     88-81
+OL,5,G     FSlovenien - Finland    92-107
+OL,6,C30/11FFinland   - Estland    63-88
+OL,7,G     FUngern    - Slovenien  76-88
+OL,8,G     FFrankrike -CSverige  F130-126 CEF
+OL,9,C25/2 GSlovenien - Frankrike
+OL,10,G     CSverige  G- Finland
+OL,11,G     GEstland   - Ungern
+OL,12,C28/2 GFrankrike - Estland
+OL,13,G     GFinland   - Slovenien
+OL,14,G     GUngern    -CSverige
+OL,15,G
+OL,16,B 1 Frankrike    10  9  1   892-772   19
+OL,17,B 2 Finland      10  6  4   815-814   16
+OL,18,B 3 Slovenien    10  5  5   852-853   15
+OL,19,G 4 Sverige      10  5  5   863-879   15
+OL,20,G 5 Ungern       10  4  6   807-829   14
+OL,21,G 6 Estland      10  4  6   804-808   14
+OL,22,G
+OL,23,T]G    EM-kval damer, grupp H >>>
+PN,37305
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GBASKET EM-kval damer, grupp H  C 5/5
+OL,2,G
+OL,3,C12/11FLitauen   - Finland    74-76
+OL,4,G     FBelgien   -CSverige  F 93-78
+OL,5,C15/11FFinland   - Litauen    74-69
+OL,6,G     CSverige  F- Belgien    74-81
+OL,7,C11/2 GFinland   - Belgien
+OL,8,G     GLitauen   -CSverige
+OL,9,C14/2 GBelgien   - Litauen
+OL,10,G     CSverige  G- Finland
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,B 1 Belgien       4  3  1   339-297    7
+OL,17,B 2 Finland       4  3  1   308-316    7
+OL,18,B 3 Litauen       4  2  2   303-284    6
+OL,19,B 4 Sverige       4  0  4   294-347    4
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G      NBA Matcher f|ljer >>>

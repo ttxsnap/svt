@@ -1,0 +1,55 @@
+DE,SVT1 HD
+PN,42701
+SC,0001
+PS,C108
+CT,8,T
+OL,1,D]GG|taland                 18/12 12:15
+OL,2,HB           IFIsaberg     CMullsj|
+OL,3,HB           IF            CAlpin
+OL,4, Temperatur   F3           CSt{ngt f s{s
+OL,5, V{der/Vind   FMulet/Lugnt C-/-
+OL,6, Sn| i terr{ngF0/-         C-/-
+OL,7, Sn| nedfarterF40          C-
+OL,8, Nedfarter \/SF5/7         C-/-
+OL,9, Liftar \/S   F5/3         C-/-
+OL,10, Snowb/L{ngdspFS/- km      C-/-
+OL,11, Information  F0370-339300 C-
+OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,13,HB           IFSkiBikeHike C
+OL,14,HB           IFUlricehamn  C
+OL,15, Temperatur   FEnd helg|pp C
+OL,16, V{der/Vind   FHalvklart/L.C
+OL,17, Sn| i terr{ngF0/-         C
+OL,18, Sn| nedfarterF65          C
+OL,19, Nedfarter \/SF5/3         C
+OL,20, Liftar \/S   F6/2         C
+OL,21, Snowb/L{ngdspFS/- km      C
+OL,22, Information  F0321-345245 C
+OL,23,D]G                H   I    Index 420
+PN,42702
+SC,0002
+PS,C108
+CT,8,T
+OL,1,D]GG|taland                 23/12 12:15
+OL,2,HB           IFVall}sen    C
+OL,3,HB           IF            C
+OL,4, Temperatur   FSt{ngt f s{sC
+OL,5, V{der/Vind   F-           C
+OL,6, Sn| i terr{ngF-/-         C
+OL,7, Sn| nedfarterF-/-         C
+OL,8, Nedfarter \/SF-           C
+OL,9, Liftar \/S   F-/-         C
+OL,10, Snowb/L{ngdspF-/-         C
+OL,11, Information  F-           C
+OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+OL,13,
+OL,14,
+OL,15,CUtf|rs}karens trafikregler:
+OL,16,
+OL,17,FVar uppm{rksam - Visa h{nsyn
+OL,18, Upptr{d s} att du inte riskerar att
+OL,19, skada n}gon annan.
+OL,20,
+OL,21,
+OL,22,
+OL,23,D]GAutomatisk fortsH>>>I    Index 420
