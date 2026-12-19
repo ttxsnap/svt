@@ -1,26 +1,26 @@
 DE,SVT1 HD
 PN,85400
 SC,0000
-PS,8100
+PS,8110
 OL,1,T]G           M]LSERVICE test
 OL,2,G
 OL,3,BIshockey NHL
 OL,4,FOttawa       - Chicago              1-5
 OL,5,C(0-1,0-0,1-4)
-OL,6,GNY Rangers   - Nashville    X - XB01:00
-OL,7,C(X-X,X-X,X-X)
-OL,8,GPhiladelphia - Detroit      X - XB01:00
-OL,9,C(X-X,X-X,X-X)
-OL,10,GPittsburgh   - Seattle      X - XB01:00
-OL,11,C(X-X,X-X,X-X)
-OL,12,GBuffalo      - Montreal     X - XB01:30
-OL,13,C(X-X,X-X,X-X)
-OL,14,GMinnesota    - Anaheim      X - XB02:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GColorado     - Carolina     X - XB03:00
-OL,17,C(X-X,X-X,X-X)
-OL,18,GVegas        - NY Islanders X - XB04:00
-OL,19,C(X-X,X-X,X-X)
+OL,6,FNY Rangers   - Nashville            1-5
+OL,7,C(0-0,1-2,0-3)
+OL,8,FPhiladelphia - Detroit              5-2
+OL,9,C(1-1,2-1,2-0)
+OL,10,FPittsburgh   - Seattle              5-4
+OL,11,C(2-1,1-2,1-1,1-0)
+OL,12,FBuffalo      - Montreal             4-3
+OL,13,C(0-0,1-2,2-1,1-0)
+OL,14,FMinnesota    - Anaheim              3-2
+OL,15,C(1-2,1-0,1-0)
+OL,16,GColorado     - Carolina     2 - 1B03:00
+OL,17,C(0-0,2-1,X-X)
+OL,18,GVegas        - NY Islanders 0 - 1B04:00
+OL,19,C(0-1,0-0,X-X)
 OL,20,G
 OL,21,G
 OL,22,G

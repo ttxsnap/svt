@@ -1,32 +1,5 @@
 DE,SVT1 HD
 PN,37401
-SC,0000
-PS,8110
-CT,8,T
-OL,1,T]GHANDBOLL EM damer grupp A
-OL,2,G
-OL,3,C3/12 FSlovenien  - Island     33-29
-OL,4,G     FUngern     - Montenegro 28-33
-OL,5,C5/12 FMontenegro - Island     28-20
-OL,6,G     FUngern     - Slovenien  30-30
-OL,7,C7/12 FSlovenien  - Montenegro 29-31
-OL,8,G     FIsland     - Ungern     24-35
-OL,9,G
-OL,10,B 1 Montenegro   3  3  0  0   92-77    6
-OL,11,B 2 Ungern       3  1  1  1   93-87    3
-OL,12,G 3 Slovenien    3  1  1  1   92-90    3
-OL,13,G 4 Island       3  0  0  3   73-96    0
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G         Grupp B f|ljer >>>
-PN,37402
 SC,0001
 PS,8100
 CT,8,T
@@ -53,7 +26,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp B f|ljer >>>
-PN,37403
+PN,37402
 SC,0002
 PS,8100
 CT,8,T
@@ -80,7 +53,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp C f|ljer >>>
-PN,37404
+PN,37403
 SC,0003
 PS,8100
 CT,8,T
@@ -107,7 +80,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp D f|ljer >>>
-PN,37405
+PN,37404
 SC,0004
 PS,8100
 CT,8,T
@@ -134,7 +107,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp E f|ljer >>>
-PN,37406
+PN,37405
 SC,0005
 PS,8100
 CT,8,T
@@ -161,7 +134,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp F f|ljer >>>
-PN,37407
+PN,37406
 SC,0006
 PS,8100
 CT,8,T
@@ -188,7 +161,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp I f|ljer >>>
-PN,37408
+PN,37407
 SC,0007
 PS,8100
 CT,8,T
@@ -215,7 +188,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G         Grupp II f|ljer >>>
-PN,37409
+PN,37408
 SC,0008
 PS,8100
 CT,8,T
@@ -242,7 +215,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G        Slutspel f|ljer >>>
-PN,37410
+PN,37409
 SC,0009
 PS,8100
 CT,8,T
@@ -252,9 +225,9 @@ OL,3,BSemifinal
 OL,4,C18/12FUngern     - Tyskland   25-29
 OL,5,G     FNorge      - Frankrike  32-33CEF
 OL,6,BBronsmatch
-OL,7,C20/12GUngern     - Norge
+OL,7,C20/12GNorge      - Ungern
 OL,8,BFinal
-OL,9,G     GTyskland   - Frankrike
+OL,9,G     GFrankrike  - Tyskland
 OL,10,G
 OL,11,G
 OL,12,G
@@ -269,7 +242,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G      Placeringsmatcher >>>
-PN,37411
+PN,37410
 SC,0010
 PS,8100
 CT,8,T

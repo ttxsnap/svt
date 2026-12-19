@@ -8,18 +8,18 @@ OL,2,G
 OL,3,C18/12FIndiana   - Portland  100-108
 OL,4,G     FPhiladelp - Dallas    111-108
 OL,5,G     FDenver    - Atlanta   115-122
-OL,6,C19/12GToronto   - Golden St
-OL,7,G     GCharlotte - Oklahoma
-OL,8,G     GWashingto - New York
-OL,9,G     GDetroit   - Cleveland
-OL,10,G     GBoston    - Utah
-OL,11,G     GBrooklyn  - Orlando
-OL,12,G     GMilwaukee - Phoenix
-OL,13,G     GSan Anton - Chicago
-OL,14,G     GMemphis   - Houston
-OL,15,G     GMinnesota - LA Lakers
-OL,16,G     GNew Orlea - Sacrament
-OL,17,G     GMiami     - LA Clippe
+OL,6,C19/12FToronto   - Golden St 115-112
+OL,7,G     FCharlotte - Oklahoma  121-109
+OL,8,G     FWashingto - New York  108-105
+OL,9,G     FDetroit   - Cleveland 118-109
+OL,10,G     FBoston    - Utah      144-129
+OL,11,G     FBrooklyn  - Orlando    97-101
+OL,12,G     FMilwaukee - Phoenix   113-119
+OL,13,G     FSan Anton - Chicago   107-111
+OL,14,G     FMemphis   - Houston   104-131
+OL,15,G     FMinnesota - LA Lakers 116-131
+OL,16,G     FNew Orlea - Sacrament 112-123
+OL,17,G     FMiami     - LA Clippe 117-106
 OL,18,G
 OL,19,G
 OL,20,G
@@ -33,21 +33,21 @@ CT,8,T
 OL,1,T]GBASKET NBA, Eastern Conference C 2/5
 OL,2,G
 OL,3,C            Eastern Conference
-OL,4,B 1 Boston                27 19  8  .704
+OL,4,B 1 Boston                28 20  8  .714
 OL,5,B 2 Philadelphia          28 19  9  .679
-OL,6,B 3 Miami                 26 17  9  .654
+OL,6,B 3 Miami                 27 18  9  .667
 OL,7,B 4 Atlanta               26 16 10  .615
-OL,8,B 5 Detroit               26 15 11  .577
-OL,9,B 6 New York              27 15 12  .556
-OL,10,C 7 Orlando               25 13 12  .520
-OL,11,C 8 Chicago               26 11 15  .423
-OL,12,C 9 Cleveland             27 11 16  .407
+OL,8,B 5 Detroit               27 16 11  .593
+OL,9,B 6 Orlando               26 14 12  .538
+OL,10,C 7 New York              28 15 13  .536
+OL,11,C 8 Chicago               27 12 15  .444
+OL,12,C 9 Toronto               27 11 16  .407
 OL,13,C10 Indiana               27 11 16  .407
-OL,14,G11 Toronto               26 10 16  .385
-OL,15,G12 Brooklyn              26  9 17  .346
-OL,16,G13 Washington            27  9 18  .333
-OL,17,G14 Charlotte             25  8 17  .320
-OL,18,G15 Milwaukee             28  5 23  .179
+OL,14,G11 Cleveland             28 11 17  .393
+OL,15,G12 Washington            28 10 18  .357
+OL,16,G13 Charlotte             26  9 17  .346
+OL,17,G14 Brooklyn              27  9 18  .333
+OL,18,G15 Milwaukee             29  5 24  .172
 OL,19,G
 OL,20,G
 OL,21,G
@@ -60,21 +60,21 @@ CT,8,T
 OL,1,T]GBASKET NBA, Western Conference C 3/5
 OL,2,G
 OL,3,C            Western Conference
-OL,4,B 1 San Antonio           28 23  5  .821
-OL,5,B 2 LA Lakers             26 20  6  .769
-OL,6,B 3 Houston               27 20  7  .741
-OL,7,B 4 Minnesota             28 20  8  .714
-OL,8,B 5 Memphis               28 19  9  .679
+OL,4,B 1 San Antonio           29 23  6  .793
+OL,5,B 2 LA Lakers             27 21  6  .778
+OL,6,B 3 Houston               28 21  7  .750
+OL,7,B 4 Minnesota             29 20  9  .690
+OL,8,B 5 Memphis               29 19 10  .655
 OL,9,B 6 Portland              27 16 11  .593
 OL,10,C 7 Dallas                26 15 11  .577
 OL,11,C 8 Denver                25 14 11  .560
-OL,12,C 9 Oklahoma              26 14 12  .538
-OL,13,C10 Golden State          26 14 12  .538
-OL,14,G11 Phoenix               26 12 14  .462
-OL,15,G12 New Orleans           28  8 20  .286
-OL,16,G13 Utah                  28  7 21  .250
-OL,17,G14 LA Clippers           25  5 20  .200
-OL,18,G15 Sacramento            25  3 22  .120
+OL,12,C 9 Oklahoma              27 14 13  .519
+OL,13,C10 Golden State          27 14 13  .519
+OL,14,G11 Phoenix               27 13 14  .481
+OL,15,G12 New Orleans           29  8 21  .276
+OL,16,G13 Utah                  29  7 22  .241
+OL,17,G14 LA Clippers           26  5 21  .192
+OL,18,G15 Sacramento            26  4 22  .154
 OL,19,G
 OL,20,G
 OL,21,G
