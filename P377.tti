@@ -3,25 +3,25 @@ PN,37700
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,BHandboll EM damer Placerings
-OL,3,FDanmark      - Nederl{nde 29-28C(13-12)
-OL,4,BHandboll EM damer semifinal
-OL,5,FNorge       - Frankrik 32-33 efC(15-15)
-OL,6,FUngern       - Tyskland   25-29C(13-16)
-OL,7,BBandy Elitserien
-OL,8,FSandviken    - Bolln{s       12-2C(4-1)
-OL,9,FEdsbyn       - Sirius         9-4C(4-0)
-OL,10,FVilla Lidk|p - V{nersborg     9-3C(7-0)
-OL,11,F]by/Tjureda  - Gripen         4-5C(2-3)
-OL,12,FHammarby     - Broberg        2-1C(0-1)
-OL,13,BInnebandy SSL
-OL,14,FFalun        - Nykvarn              8-5
-OL,15,C(3-2,3-1,2-2)
-OL,16,FPixbo       - Warberg            3-4 ef
-OL,17,C(0-2,1-1,2-0,0-1)
-OL,18,BIshockey SDHL
-OL,19,FLink|ping    - Djurg}rden           3-4
-OL,20,C(2-1,0-2,1-1)
-OL,21,FSDE          - Lule}                1-2
-OL,22,C(0-1,0-0,1-0,0-1)
+OL,2,BIshockey SHL
+OL,3,GBryn{s       - F{rjestad    X - XB15:15
+OL,4,C(X-X,X-X,X-X)
+OL,5,GDjurg}rden   - R|gle        X - XB15:15
+OL,6,C(X-X,X-X,X-X)
+OL,7,GHV71         - Fr|lunda     X - XB15:15
+OL,8,C(X-X,X-X,X-X)
+OL,9,GLule}        - V{xj|        X - XB15:15
+OL,10,C(X-X,X-X,X-X)
+OL,11,GLink|ping    - \rebro       X - XB18:00
+OL,12,C(X-X,X-X,X-X)
+OL,13,GMalm|        - Skellefte}   X - XB18:00
+OL,14,C(X-X,X-X,X-X)
+OL,15,GTimr}        - Bj|rkl|ven   X - XB18:00
+OL,16,C(X-X,X-X,X-X)
+OL,17,BBandy Elitserien
+OL,18,GV{ster}s  - Vetlanda  X - XC(X-X)B15:00
+OL,19,GFrilles}s - Tillberga X - XC(X-X)B15:00
+OL,20,BBasket SBL damer
+OL,21,GH|gsbo       - AIK          X - XB16:30
+OL,22,C(X-X,X-X,X-X,X-X)
 OL,23,T]G M}lserviceindex 376 * Resultat 330

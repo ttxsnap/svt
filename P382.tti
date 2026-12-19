@@ -3,25 +3,25 @@ PN,38200
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,G
-OL,3,BBandy Elitserien
-OL,4,F]by/Tjureda   - Gripen        4-5C(2-3)
-OL,5,CMattsson 1         Floren 20
-OL,6,CHagman 33          Floren 23
-OL,7,CMattsson 66        Callander 45+1
-OL,8,CHagman 70          Floren 64
-OL,9,C                   Norin 90+5
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,2,BFotboll Eredivisie
+OL,3,GExcelsior    - AZ           X - XB16:30
+OL,4,GFor Sittard  - Sparta Rotte X - XB18:45
+OL,5,GUtrecht      - Heerenveen   X - XB21:00
+OL,6,BFotboll WSL
+OL,7,GBrighton     - Chelsea      X - XB13:45
+OL,8,GAston Villa  - London City  X - XB13:45
+OL,9,BFotboll Frauen-Bundesliga
+OL,10,GK|ln         - Stuttgart    X - XB12:00
+OL,11,GN~rnberg     - W Bremen     X - XB14:00
+OL,12,BFotboll Championship
+OL,13,GBirmingham   - West Ham     X - XB13:30
+OL,14,GBristol C    - Cardiff      X - XB13:30
+OL,15,GWatford      - Bolton       X - XB13:30
+OL,16,GSwansea      - Preston      X - XB13:30
+OL,17,GMillwall     - Charlton     X - XB13:30
+OL,18,GSouthampton  - Blackburn    X - XB16:00
+OL,19,GBurnley      - Stoke        X - XB16:00
+OL,20,GNorwich      - Wolverhampto X - XB16:00
+OL,21,GMiddlesbroug - Portsmouth   X - XB16:00
+OL,22,GDerby        - Lincoln C    X - XB16:00
 OL,23,T]G M}lserviceindex 376 * Resultat 330

@@ -1,54 +1,26 @@
 DE,SVT1 HD
-PN,62201
-SC,0001
+PN,62200
+SC,0000
 PS,8100
-CT,8,T
-OL,1,A]GMKanal 5 Fredag 18/12GGGGGGGGGG1(2)
+OL,1,A]GMKanal 5 L|rdag 19/12
 OL,2,
 OL,3,G06.00BG{rdsg}rdsserien
-OL,4,G06.15BHouse hunters international
-OL,5,G06.35BGrey's anatomy
-OL,6,G07.20BAlla mot alla med Filip och
-OL,7,BBBBBBBFredrik
-OL,8,G08.05BPolisjakt Sverige
-OL,9,G08.50BGr{nsbevakarna Sverige
-OL,10,G09.50BA Keller Christmas vacation
-OL,11,G11.40BV{lkommen till K|ping
-OL,12,G12.40BH{r {r ditt kylsk}p
-OL,13,G13.50BTunnelbanan
-OL,14,G14.55BSommaren med sl{kten
-OL,15,G15.30BSommaren med sl{kten
-OL,16,G16.00BJeopardy!
-OL,17,G17.05BPolisjakt Sverige
-OL,18,G18.10BGr{nsbevakarna Sverige
-OL,19,G19.00BRenoveringsdr|mmar
-OL,20,G20.00BGr{nsbevakarna Sverige
-OL,21,G21.00BKalle och chokladfabriken
-OL,22,G23.20BMan of steel
-OL,23,A]GReservation f|r {ndringar * TV3 620
-PN,62202
-SC,0002
-PS,8100
-CT,8,T
-OL,1,A]GMKanal 5 Fredag 18/12GGGGGGGGGG2(2)
-OL,2,
-OL,3,G02.10BHusdr|mmen Norge
-OL,4,G03.30BH{r {r ditt kylsk}p
-OL,5,G04.30BJeopardy!
-OL,6,G05.35-06.00BSommaren med sl{kten
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
+OL,4,G06.05BV{lkommen till K|ping
+OL,5,G06.50BJeopardy!
+OL,6,G07.45BA Christmas cookie catastrophe
+OL,7,G09.45BL{ngd}kning: -
+OL,8,G13.10BKompaniet
+OL,9,G14.40BHusdr|mmen Norge
+OL,10,G16.15BHur man blir av med en kille p}
+OL,11,BBBBBBB10 dagar
+OL,12,G18.30BGrease
+OL,13,G21.00BWonka
+OL,14,G23.20BAmerican sniper
+OL,15,G02.05BGr{nsbevakarna Sverige
+OL,16,G03.05BH{r {r ditt kylsk}p
+OL,17,G04.00BGr{nsbevakarna Sverige
+OL,18,G05.00BSommaren med sl{kten
+OL,19,G05.30-06.00BSommaren med sl{kten
 OL,20,G
 OL,21,G
 OL,22,G

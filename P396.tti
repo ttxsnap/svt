@@ -2,25 +2,25 @@ DE,SVT1 HD
 PN,39600
 SC,0000
 PS,8100
-OL,1,G
+OL,1,T]G             M]LSERVICE
 OL,2,G
-OL,3,G
-OL,4,G
+OL,3,BFotboll Premier League
+OL,4,GBrentford    - Newcastle    X - XB13:30
 OL,5,G
-OL,6,G
+OL,6,GBournemouth  - Coventry     X - XB16:00
 OL,7,G
-OL,8,G
+OL,8,GLeeds        - Fulham       X - XB16:00
 OL,9,G
-OL,10,G
+OL,10,GMan City     - Hull         X - XB16:00
 OL,11,G
-OL,12,G
+OL,12,GLiverpool    - Tottenham    X - XB18:30
 OL,13,G
-OL,14,G
-OL,15,G
+OL,14,BFotboll Serie A
+OL,15,GSassuolo     - Parma        X - XB15:00
 OL,16,G
-OL,17,G
+OL,17,GMilan        - Como         X - XB18:00
 OL,18,G
-OL,19,G
+OL,19,GRoma         - Juventus     X - XB20:45
 OL,20,G
 OL,21,G
 OL,22,G

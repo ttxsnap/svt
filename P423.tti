@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      18/12 14:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -30,12 +30,12 @@ PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      18/12 14:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
 OL,4, Temperatur   FSt{ngt f s{sCEnd helg|pp
-OL,5, V{der/Vind   F-/-         CMulet/M}ttl.
-OL,6, Sn| i terr{ngF-/-         C26/1
+OL,5, V{der/Vind   F-/-         C-/Frisk
+OL,6, Sn| i terr{ngF-/-         C24/1
 OL,7, Sn| nedfarterF-           C80
 OL,8, Nedfarter \/SF-/-         C36/26
 OL,9, Liftar \/S   F-/-         C31/13
@@ -57,15 +57,15 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      18/12 14:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
-OL,4, Temperatur   F-13         CSt{ngt f s{s
-OL,5, V{der/Vind   FHalvklart/S.C-/-
+OL,4, Temperatur   F-1          CSt{ngt f s{s
+OL,5, V{der/Vind   FHalvklart/F.C-/-
 OL,6, Sn| i terr{ngF18/-        C-/-
 OL,7, Sn| nedfarterF55          C-
-OL,8, Nedfarter \/SF4/53        C-/-
-OL,9, Liftar \/S   F4/14        C-/-
+OL,8, Nedfarter \/SF23/34       C-/-
+OL,9, Liftar \/S   F13/5        C-/-
 OL,10, Snowb/L{ngdspFS/0 km      C-/-
 OL,11, Information  F0684-15500  C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

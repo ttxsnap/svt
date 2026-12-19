@@ -6,22 +6,22 @@ CT,8,T
 OL,1,T]G         NHL-matchen fakta
 OL,2,G                                 G 1/8
 OL,3,BIshockey NHL
-OL,4,GVegas          - NY Islanders     0 - 1
-OL,5,C(0-1,0-0,X-X)
+OL,4,FVegas           - NY Islanders      2-3
+OL,5,C(0-1,0-0,2-1,0-1)
 OL,6,G
 OL,7,CF|rsta:G0-1 5/4 (11.03) Emil Heineman (
 OL,8,GSchaefer/Finley)
 OL,9,CAndra:G
-OL,10,G
-OL,11,CSkott:G14-9 (12-9,2-0)
-OL,12,CUtv,GVGK: 1x2
-OL,13,CDomare:GRiley Brace,Trevor Hanson
-OL,14,CPublik:G
+OL,10,CTredje:G1-1 5/4 (40.22) Tomas Hertl (
+OL,11,GEichel/Marner), 1-2 5/4 (50.51) Quinn
+OL,12,GFinley (Eklund/Schaefer), 2-2 (54.19)
+OL,13,GMitchell Marner (Karlsson/Connelly)
+OL,14,CFj{rde:G2-3 (62.41) Mathew Barzal
 OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
+OL,16,CSkott:G38-30 (12-9,16-5,9-13,1-3)
+OL,17,CUtv,GVGK: 4x2 NYI: 3x2
+OL,18,CDomare:GRiley Brace,Trevor Hanson
+OL,19,CPublik:G16731
 OL,20,G
 OL,21,G
 OL,22,G
@@ -33,25 +33,25 @@ CT,8,T
 OL,1,T]G         NHL-matchen fakta
 OL,2,G                                 G 2/8
 OL,3,BIshockey NHL
-OL,4,GColorado       - Carolina         2 - 1
-OL,5,C(0-0,2-1,X-X)
+OL,4,FColorado        - Carolina          3-4
+OL,5,C(0-0,2-1,1-2,0-1)
 OL,6,G
 OL,7,CF|rsta:G
 OL,8,CAndra:G1-0 (21.19) Devon Toews (Hughes/
 OL,9,GNelson), 1-1 (30.34) Jordan Staal (
 OL,10,GChatfield/Ehlers), 2-1 (36.13) T.J.
 OL,11,GHughes (Schwartz/Lehkonen)
-OL,12,G
-OL,13,CSkott:G22-21 (8-12,14-9)
-OL,14,CUtv,GCOL: 3x2 CAR: 3x2
-OL,15,CDomare:GPeter MacDougall,Ben Betker
-OL,16,CPublik:G
-OL,17,G
+OL,12,CTredje:G2-2 (40.52) Sean Walker 2-3
+OL,13,G(43.15) Sebastian Antero Aho (
+OL,14,GSvechnikov), 3-3 5/4 (59.43) Cale Makar
+OL,15,G(Landeskog),
+OL,16,CFj{rde:G3-4 (64.47) Shayne Gostisbehere
+OL,17,G(Antero/Jarvis)
 OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,19,CSkott:G35-34 (8-12,13-9,13-9,1-4)
+OL,20,CUtv,GCOL: 4x2 CAR: 6x2
+OL,21,CDomare:GPeter MacDougall,Ben Betker
+OL,22,CPublik:G18107
 OL,23,T]G
 PN,32803
 SC,0003
@@ -75,7 +75,7 @@ OL,15,G
 OL,16,CSkott:G25-22 (12-7,7-7,6-8)
 OL,17,CUtv,GMIN: 2x2 ANA: 3x2
 OL,18,CDomare:GFurman South,Jake Brenk
-OL,19,CPublik:G
+OL,19,CPublik:G18646
 OL,20,G
 OL,21,G
 OL,22,G
@@ -104,7 +104,7 @@ OL,17,G
 OL,18,CSkott:G34-26 (10-9,14-10,9-7,1-0)
 OL,19,CUtv,GBUF: 4x2 MTL: 5x2
 OL,20,CDomare:GBrandon Blandina,Frederick L'Ec
-OL,21,CPublik:G
+OL,21,CPublik:G19070
 OL,22,G
 OL,23,T]G
 PN,32805
@@ -130,7 +130,7 @@ OL,16,G
 OL,17,CSkott:G19-23 (8-8,6-6,5-9)
 OL,18,CUtv,GNYR: 3x2 NSH: 5x2
 OL,19,CDomare:GGarrett Rank,Carter Sandlak
-OL,20,CPublik:G
+OL,20,CPublik:G18006
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -157,7 +157,7 @@ OL,16,G
 OL,17,CSkott:G20-30 (5-7,5-17,10-6)
 OL,18,CUtv,GPHI: 1x2 DET: 3x2
 OL,19,CDomare:GChris Rooney,Brandon Schrader
-OL,20,CPublik:G
+OL,20,CPublik:G19172
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -185,7 +185,7 @@ OL,17,G/Koivunen)
 OL,18,CSkott:G40-34 (14-7,9-17,15-10,2-0)
 OL,19,CUtv,GPIT: 3x2 SEA: 1x2
 OL,20,CDomare:GJordan Samuels-Thomas,Jean Hebe
-OL,21,CPublik:G
+OL,21,CPublik:G16369
 OL,22,G
 OL,23,T]G
 PN,32808
@@ -211,7 +211,7 @@ OL,16,G
 OL,17,CSkott:G23-30 (11-7,6-14,6-9)
 OL,18,CUtv,GOTT: 5x2 1x5 CHI: 4x2 1x5 1x10
 OL,19,CDomare:GKelly Sutherland,Chris Schlenke
-OL,20,CPublik:G
+OL,20,CPublik:G12098
 OL,21,G
 OL,22,G
 OL,23,T]G

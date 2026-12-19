@@ -3,25 +3,25 @@ PN,42701
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GG|taland                 18/12 14:15
+OL,1,D]GG|taland                 19/12 08:15
 OL,2,HB           IFIsaberg     CMullsj|
 OL,3,HB           IF            CAlpin
 OL,4, Temperatur   F3           CSt{ngt f s{s
 OL,5, V{der/Vind   FMulet/Lugnt C-/-
 OL,6, Sn| i terr{ngF0/-         C-/-
-OL,7, Sn| nedfarterF40          C-
+OL,7, Sn| nedfarterF50          C-
 OL,8, Nedfarter \/SF5/7         C-/-
-OL,9, Liftar \/S   F5/3         C-/-
+OL,9, Liftar \/S   F6/2         C-/-
 OL,10, Snowb/L{ngdspFS/- km      C-/-
 OL,11, Information  F0370-339300 C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFSkiBikeHike C
 OL,14,HB           IFUlricehamn  C
 OL,15, Temperatur   FEnd helg|pp C
-OL,16, V{der/Vind   FHalvklart/L.C
+OL,16, V{der/Vind   FMulet/Svag  C
 OL,17, Sn| i terr{ngF0/-         C
-OL,18, Sn| nedfarterF65          C
-OL,19, Nedfarter \/SF5/3         C
+OL,18, Sn| nedfarterF63          C
+OL,19, Nedfarter \/SF7/1         C
 OL,20, Liftar \/S   F6/2         C
 OL,21, Snowb/L{ngdspFS/- km      C
 OL,22, Information  F0321-345245 C

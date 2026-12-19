@@ -3,25 +3,25 @@ PN,37800
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,G
-OL,3,BBasket SBL damer
-OL,4,FVisby        - Uppsala            76-69
-OL,5,C(17-15,17-19,24-16,18-19)
-OL,6,FLule}        - \stersund         110-68
-OL,7,C(27-25,37-12,29-14,17-17)
-OL,8,BBasket SBL
-OL,9,FNorrk|ping   - Bor}s              95-74
-OL,10,C(22-25,28-13,24-19,21-17)
-OL,11,FUme}         - K|ping             91-88
-OL,12,C(16-23,24-19,30-27,21-19)
-OL,13,FN{ssj|       - J{mtland           77-74
-OL,14,C(18-14,21-19,16-22,22-19)
-OL,15,FH|gsbo       - S|dert{lje         86-78
-OL,16,C(13-22,29-23,27-15,17-18)
-OL,17,BFotboll Serie A
-OL,18,FFrosinone    - Lazio                2-6
-OL,19,FLecce        - Inter                1-5
-OL,20,G
-OL,21,BFotboll Bundesliga
-OL,22,FB M~nchen    - W Bremen             2-0
+OL,2,BBandy Elitserien damer
+OL,3,GVilla Lid - M|lndal   X - XC(X-X)B14:00
+OL,4,GUppsala   - Sandviken X - XC(X-X)B15:00
+OL,5,GHammarby  - Skir|     X - XC(X-X)B16:00
+OL,6,BBasket SBL damer
+OL,7,GBrahe        - Eos Lund     X - XB14:00
+OL,8,C(X-X,X-X,X-X,X-X)
+OL,9,GOnsala       - Alvik        X - XB16:00
+OL,10,C(X-X,X-X,X-X,X-X)
+OL,11,BBasket SBL
+OL,12,GSloga Uppsal - Lule}        X - XB17:04
+OL,13,C(X-X,X-X,X-X,X-X)
+OL,14,BIshockey SDHL
+OL,15,GBryn{s       - F{rjestad    X - XB11:30
+OL,16,C(X-X,X-X,X-X)
+OL,17,GSkellefte}   - Modo         X - XB15:00
+OL,18,C(X-X,X-X,X-X)
+OL,19,BInnebandy SSL
+OL,20,GVisby        - Dalen        X - XB17:00
+OL,21,C(X-X,X-X,X-X)
+OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

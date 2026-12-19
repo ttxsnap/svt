@@ -3,18 +3,18 @@ PN,41501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der fredag kl. 22.10       1(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 1/4
+OL,1,D]GSj|v{der l|rdag kl. 04.44       1(4)
+OL,2,D]GUtsikter till s|ndag morgon    C 1/4
 OL,3,G
 OL,4,FV{der|versikt
 OL,5,G Ett omfattande l}gtrycksomr}de
 OL,6,G str{cker sig fr}n Brittiska |arna upp
 OL,7,G |ver Norska havet. En h|gtrycksrygg
-OL,8,G f|rskjuts |sterut |ver Baltikum och
-OL,9,G Finland.
-OL,10,
-OL,11,FTyska bukten och Fiskebankarna
-OL,12,G Syd eller sydost 8-13. Tidvis regn med
+OL,8,G f|rskjuts |sterut |ver Ryssland.
+OL,9,
+OL,10,FTyska bukten och Fiskebankarna
+OL,11,G Syd eller sydost 8-13. I natt
+OL,12,G avtagande till 4-9. Tidvis regn med
 OL,13,G m}ttlig sikt.
 OL,14,
 OL,15,FSyd Utsira
@@ -30,22 +30,22 @@ PN,41502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der fredag kl. 22.10       2(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 2/4
+OL,1,D]GSj|v{der l|rdag kl. 04.44       2(4)
+OL,2,D]GUtsikter till s|ndag morgon    C 2/4
 OL,3,G
 OL,4,FSkagerrak och Kattegatt
-OL,5,G Sydost 12-kuling 17. Imorgon f|rmiddag
+OL,5,G Sydost 12-kuling 17. P} f|rmiddagen
 OL,6,G avtagande till 7-12.  Risk f|r d}lig
 OL,7,G sikt eller dimma. Tidvis regn med
 OL,8,G m}ttlig sikt.
 OL,9,
 OL,10,FV{nern
-OL,11,G Sydost 7-12. Imorgon avtagande, p}
+OL,11,G Sydost 6-11, avtagande, p}
 OL,12,G eftermiddagen 2-7. Mest god sikt,
 OL,13,G tidvis n}got regn.
 OL,14,
 OL,15,F\resund, B{lten och Sydv{stra \stersj|n
-OL,16,G Sydost 6-11. God sikt, imorgon kv{ll
+OL,16,G Sydost 6-11. God sikt, men fr}n ikv{ll
 OL,17,G regn med m}ttlig sikt.
 OL,18,G
 OL,19,
@@ -57,51 +57,51 @@ PN,41503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der fredag kl. 22.10       3(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 3/4
+OL,1,D]GSj|v{der l|rdag kl. 04.44       3(4)
+OL,2,D]GUtsikter till s|ndag morgon    C 3/4
 OL,3,G
 OL,4,FS|dra \stersj|n
-OL,5,G Sydost 5-10. Imorgon f|rmiddag 3-7.
-OL,6,G God sikt.
+OL,5,G Sydost 5-10. I f|rmiddag 3-7. I natt
+OL,6,G }ter 5-10. Mest god sikt.
 OL,7,
-OL,8,FSyd|stra \stersj|n, Mellersta \stersj|n
-OL,9,Foch Norra \stersj|n
-OL,10,G Syd eller sydost 7-12. Imorgon i de
-OL,11,G v{stra farvattnen avtagande till 2-7.
-OL,12,G Tidvis regn med m}ttlig sikt
-OL,13,
-OL,14,FRigabukten
-OL,15,G Sydost 7-12. Tidvis regn med m}ttlig
-OL,16,G sikt.
-OL,17,G
-OL,18,
-OL,19,
-OL,20,
-OL,21,
+OL,8,FSyd|stra \stersj|n, Mellersta
+OL,9,F\stersj|n, Norra \stersj|n och
+OL,10,FRigabukten
+OL,11,G Syd eller sydost 7-12, i de v{stra
+OL,12,G farvattnen 2-7 och tillf{lligt
+OL,13,G v{xlande 1-5. I natt n}got avtagande.
+OL,14,G Tidvis regn med m}ttlig sikt.
+OL,15,
+OL,16,FFinska viken
+OL,17,G Sydost 7-12. Mest god sikt. I natt
+OL,18,G n}got avtagande. I eftermiddag regn
+OL,19,G eller sn| med m}ttlig eller d}lig
+OL,20,G sikt.
+OL,21,G
 OL,22,
 OL,23,D]G V{derindex 400
 PN,41504
 SC,0004
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der fredag kl. 22.10       4(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 4/4
+OL,1,D]GSj|v{der l|rdag kl. 04.44       4(4)
+OL,2,D]GUtsikter till s|ndag morgon    C 4/4
 OL,3,G
-OL,4,FFinska viken
-OL,5,G Syd 2-7. I natt sydost och |kande till
-OL,6,G 7-12. Mest god sikt. Imorgon
-OL,7,G eftermiddag regn eller sn| med m}ttlig
-OL,8,G eller d}lig sikt.
+OL,4,F]lands hav, Sk{rg}rdshavet och S|dra
+OL,5,FBottenhavet
+OL,6,G Sydost 7-12.  I eftermiddag avtagande,
+OL,7,G i natt 2-7 eller v{xlande. i
+OL,8,G eftermiddag regn med m}ttlig sikt.
 OL,9,
-OL,10,F]lands hav och Sk{rg}rdshavet
-OL,11,G Sydost 5-10. Mest god sikt, imorgon
-OL,12,G eftermiddag regn med m}ttlig sikt.
-OL,13,
-OL,14,FS|dra Bottenhavet, Norra Bottenhavet,
-OL,15,FNorra Kvarken och Bottenviken
-OL,16,G Syd eller sydv{st 8-13. Imorgon syd
-OL,17,G eller sydost. Mest god sikt.
-OL,18,G
+OL,10,FNorra Bottenhavet, Norra Kvarken och
+OL,11,FBottenviken
+OL,12,G Syd eller sydost 8-13. I kv{ll
+OL,13,G avtagande och i natt 2-7. Mest god
+OL,14,G sikt.
+OL,15,G
+OL,16,
+OL,17,
+OL,18,
 OL,19,
 OL,20,
 OL,21,
