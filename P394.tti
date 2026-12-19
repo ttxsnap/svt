@@ -3,7 +3,7 @@ PN,39401
 SC,0001
 PS,8100
 CT,8,T
-OL,1,T]G             M]LSERVICE        C 1/2
+OL,1,T]G             M]LSERVICE        C 1/4
 OL,2,G
 OL,3,BInnebandy SSL
 OL,4,FLund             - Mullsj|          4-9
@@ -18,11 +18,11 @@ OL,12,C                   Vibring Lind 42.46
 OL,13,C                   Andersson Ca 46.16
 OL,14,C                   Liberg 56.16
 OL,15,G
-OL,16,GVisby        - Dalen        0 - 0B17:00
-OL,17,C(0-0,X-X,X-X)
+OL,16,G
+OL,17,G
 OL,18,G
-OL,19,GAIK          - Storvreta    0 - 0B17:00
-OL,20,C(0-0,X-X,X-X)
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330
@@ -30,25 +30,79 @@ PN,39402
 SC,0002
 PS,8100
 CT,8,T
-OL,1,T]G             M]LSERVICE        C 2/2
+OL,1,T]G             M]LSERVICE        C 2/4
 OL,2,G
 OL,3,BInnebandy SSL
-OL,4,GKalmarsund   - J|nk|ping    X - XB17:30
-OL,5,C(X-X,X-X,X-X)
-OL,6,G
-OL,7,GV{xj|        - Link|ping    X - XB18:00
-OL,8,C(X-X,X-X,X-X)
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
+OL,4,FVisby            - Dalen           5-11
+OL,5,C(1-3,2-4,2-4)
+OL,6,CLagemyr 15.26      Forslund 7.38
+OL,7,CGanevik 21.16      Johansson 9.45
+OL,8,CNilsson 27.06      Forsman 11.40
+OL,9,CKvint 44.42        Persson 24.07
+OL,10,CLindberg 59.29     Bod`n 27.29
+OL,11,C                   Hedlund 30.17
+OL,12,C                   Wiklund 32.57
+OL,13,C                   Lundholm 43.13
+OL,14,C                   Sandstr5.01
+OL,15,C                   Hedlund 48.26
+OL,16,C                   Backby 56.05
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39403
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 3/4
+OL,2,G
+OL,3,BInnebandy SSL
+OL,4,FAIK              - Storvreta        4-9
+OL,5,C(0-1,1-4,3-4)
+OL,6,CM|ller 26.49       Eriksson 8.03
+OL,7,C]berg 47.37        Schmuki 24.40
+OL,8,CEriksson 58.07     Kalldin 25.53
+OL,9,CBj|rk 59.10        Schmuki 32.43
+OL,10,C                   Ulriksson 38.34
+OL,11,C                   Lindholm 48.43
+OL,12,C                   Kohonen 51.06
+OL,13,C                   Lindholm 56.22
+OL,14,C                   Nystedt 58.23
 OL,15,G
 OL,16,G
 OL,17,G
 OL,18,G
 OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39404
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 4/4
+OL,2,G
+OL,3,BInnebandy SSL
+OL,4,FKalmarsund      - J|nk|ping      7-6 es
+OL,5,C(2-1,1-2,3-3,0-0,1-0)
+OL,6,CForsman Eklu 14.26 Johannesson 11.14
+OL,7,CStjernberg 19.15   Johansson 32.16
+OL,8,CFridell 29.23      Rohlin 35.42
+OL,9,CErol 41.22         Kristensen 43.36
+OL,10,CDudovic 52.30      Jacobsson 45.16
+OL,11,CNelson 53.00       Johansson 54.37
+OL,12,CFridell 70.01 str
+OL,13,G
+OL,14,FV{xj|           - Link|ping      4-3 ef
+OL,15,C(1-1,2-1,0-1,1-0)
+OL,16,CIiskola 6.25       Seth 12.23
+OL,17,CIiskola 32.29      Sunell 25.45
+OL,18,C\hgren 38.30       Puncochar 46.06
+OL,19,CFolkesson Al 60.01
 OL,20,G
 OL,21,G
 OL,22,G

@@ -13,8 +13,8 @@ OL,7,G     FBuffalo    - Montreal    4-3C  SD
 OL,8,G     FMinnesota  - Anaheim     3-2
 OL,9,G     FColorado   - Carolina    3-4C  SD
 OL,10,G     FVegas      - NY Islande  2-3C  SD
-OL,11,C19/12GNew Jersey - Boston
-OL,12,GG     Florida    - Calgary
+OL,11,C19/12FNew Jersey - Boston      5-2
+OL,12,G     FFlorida    - Calgary     4-1
 OL,13,GG     Edmonton   - Utah
 OL,14,GG     Columbus   - Los Angele
 OL,15,GG     Washington - St Louis
@@ -34,17 +34,17 @@ OL,1,T]GISHOCKEY NHL, Eastern ConferencC 2/3
 OL,2,G
 OL,3,C           Atlantic Division
 OL,4,B 1 Ottawa       37 22 10  5 117-102  49
-OL,5,B 2 Florida      35 20 10  5 115-101  45
+OL,5,B 2 Florida      36 21 10  5 119-102  47
 OL,6,B 3 Tampa Bay    34 19 11  4 108-104  42
 OL,7,G 4 Montreal     36 17 12  7 104-108  41
-OL,8,G 5 Boston       34 19 14  1 118-105  39
+OL,8,G 5 Boston       35 19 15  1 120-110  39
 OL,9,G 6 Buffalo      35 17 13  5 112-116  39
 OL,10,G 7 Toronto      36 12 18  6 104-119  30
 OL,11,G 8 Detroit      35 12 18  5  91-111  29
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     35 27  5  3 142-73   57
-OL,15,B 2 New Jersey   35 26  9  0 143-98   52
+OL,15,B 2 New Jersey   36 27  9  0 148-100  54
 OL,16,B 3 NY Islanders 35 16 12  7 101-101  39
 OL,17,G 4 NY Rangers   36 18 16  2 100-113  38
 OL,18,G 5 Washington   32 18 14  0 116-107  36
@@ -75,7 +75,7 @@ OL,15,B 2 Vegas        36 19  8  9 124-110  47
 OL,16,B 3 Anaheim      37 17 17  3 135-137  37
 OL,17,G 4 San Jose     38 17 18  3 110-145  37
 OL,18,G 5 Seattle      34 15 13  6 116-123  36
-OL,19,G 6 Calgary      36 14 18  4  91-129  32
+OL,19,G 6 Calgary      37 14 19  4  92-133  32
 OL,20,G 7 Los Angeles  32 14 16  2  94-103  30
 OL,21,G 8 Vancouver    37  7 28  2  96-162  16
 OL,22,G

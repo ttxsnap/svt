@@ -3,25 +3,25 @@ PN,38700
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,G
-OL,3,BIshockey SHL
-OL,4,GLink|ping      - \rebro           18:00
-OL,5,C(X-X,X-X,X-X)
-OL,6,G
-OL,7,CSkott:G
-OL,8,CUtv,G
-OL,9,CDomare:G
-OL,10,CPublik:G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
+OL,2,BIshockey SHL
+OL,3,FLink|ping       - \rebro            3-4
+OL,4,C(0-1,0-0,3-2,0-1)
+OL,5,CF|rsta:G0-1 (10.01) Max Veronneau (
+OL,6,GQuenneville/Dickinson)
+OL,7,CAndra:G
+OL,8,CTredje:G0-2 (40.51) Max Veronneau (
+OL,9,GStachowiak/Nor`n), 1-2 (47.42) Samu
+OL,10,GTuomaala (Hultstr|m), 2-2 (50.55) Johan
+OL,11,GS|dergran (Carpenhammar/Lennstr|m),
+OL,12,G2-3 (54.09) Glenn Gustafsson (Polin),
+OL,13,G3-3 5/4 (59.52) Zion Nybeck (Elie/
+OL,14,GLennstr|m)
+OL,15,CFj{rde:G3-4 (62.01) Erik Nor`n
 OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
+OL,17,CSkott:G30-26 (6-10,11-9,12-6,1-1)
+OL,18,CUtv,GLHC: 2x2 \HK: 5x2
+OL,19,CDomare:GMikael Sj|qvist,Kristoffer Folk
+OL,20,CPublik:G
 OL,21,G
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

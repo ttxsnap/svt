@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BIshockey SHL
-OL,3,GBryn{s       - F{rjestad    2 - 0B15:15
-OL,4,C(1-0,1-0,X-X)
-OL,5,GDjurg}rden   - R|gle        2 - 1B15:15
-OL,6,C(1-0,1-1,0-0)
-OL,7,GHV71         - Fr|lunda     0 - 0B15:15
-OL,8,C(0-0,0-0,0-0)
-OL,9,GLule}        - V{xj|        3 - 1B15:15
-OL,10,C(0-1,3-0,0-0)
-OL,11,GLink|ping    - \rebro       X - XB18:00
-OL,12,C(X-X,X-X,X-X)
-OL,13,GMalm|        - Skellefte}   X - XB18:00
-OL,14,C(X-X,X-X,X-X)
-OL,15,GTimr}        - Bj|rkl|ven   X - XB18:00
-OL,16,C(X-X,X-X,X-X)
+OL,3,FBryn{s       - F{rjestad            4-2
+OL,4,C(1-0,1-0,2-2)
+OL,5,FDjurg}rden   - R|gle                4-2
+OL,6,C(1-0,1-1,2-1)
+OL,7,FHV71         - Fr|lunda             1-0
+OL,8,C(0-0,0-0,0-0,1-0)
+OL,9,FLule}        - V{xj|                4-2
+OL,10,C(0-1,3-0,1-1)
+OL,11,FLink|ping    - \rebro               3-4
+OL,12,C(0-1,0-0,3-2,0-1)
+OL,13,FMalm|        - Skellefte}           0-4
+OL,14,C(0-3,0-0,0-1)
+OL,15,FTimr}        - Bj|rkl|ven           3-6
+OL,16,C(2-0,0-3,1-3)
 OL,17,BBandy Elitserien
 OL,18,FV{ster}s     - Vetlanda      10-3C(3-2)
 OL,19,FFrilles}s    - Tillberga      5-3C(3-1)
 OL,20,BBasket SBL damer
-OL,21,GH|gsbo      - AIK         43 - 23B16:30
-OL,22,C(23-9,20-14,X-X,X-X)
+OL,21,FH|gsbo       - AIK                88-56
+OL,22,C(23-9,25-14,18-21,22-12)
 OL,23,T]G M}lserviceindex 376 * Resultat 330

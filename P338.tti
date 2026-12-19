@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Italien, Serie A       C 1/2
 OL,2,G
-OL,3,C12/12FComo        - Bologna       2-1
-OL,4,C13/12FLazio       - Roma          2-1
-OL,5,G     FInter       - Torino        3-3
-OL,6,G     FParma       - Fiorentina    1-0
-OL,7,G     FNapoli      - Milan         1-1
-OL,8,C14/12FAtalanta    - Genoa         3-0
-OL,9,G     FJuventus    - Monza         1-2
-OL,10,C18/12FFrosinone   - Lazio         2-6
-OL,11,G     FLecce       - Inter         1-5
-OL,12,C19/12FSassuolo    - Parma         4-1
-OL,13,G     GMilan       - Como
-OL,14,G     GRoma        - Juventus
-OL,15,C20/12GFiorentina  - Bologna
-OL,16,G     GTorino      - Cagliari
-OL,17,G     GVenezia     - Monza
-OL,18,G     GGenoa       - Udinese
-OL,19,G     GAtalanta    - Napoli
-OL,20,C2/1  GCagliari    - Genoa
-OL,21,G     GFiorentina  - Lazio
-OL,22,G     GTorino      - Venezia
+OL,3,C13/12FInter       - Torino        3-3
+OL,4,G     FParma       - Fiorentina    1-0
+OL,5,G     FNapoli      - Milan         1-1
+OL,6,C14/12FAtalanta    - Genoa         3-0
+OL,7,G     FJuventus    - Monza         1-2
+OL,8,C18/12FFrosinone   - Lazio         2-6
+OL,9,G     FLecce       - Inter         1-5
+OL,10,C19/12FSassuolo    - Parma         4-1
+OL,11,G     FMilan       - Como          1-1
+OL,12,G     FRoma        - Juventus      0-3
+OL,13,C20/12GFiorentina  - Bologna
+OL,14,G     GTorino      - Cagliari
+OL,15,G     GVenezia     - Monza
+OL,16,G     GGenoa       - Udinese
+OL,17,G     GAtalanta    - Napoli
+OL,18,C2/1  GCagliari    - Genoa
+OL,19,G     GFiorentina  - Lazio
+OL,20,G     GTorino      - Venezia
+OL,21,G     GRoma        - Frosinone
+OL,22,G     GMonza       - Milan
 OL,23,T]G          Tabell f|ljer >>>
 PN,33802
 SC,0002
@@ -34,11 +34,11 @@ OL,1,T]GFOTBOLL Italien, Serie A       C 2/2
 OL,2,G
 OL,3,B 1 Lazio         16 13  3  0  40-15  42
 OL,4,G 2 Inter         16 11  4  1  48-25  37
-OL,5,G 3 Milan         15 10  4  1  31-15  34
-OL,6,G 4 Roma          15 10  3  2  41-14  33
-OL,7,G 5 Como          15 10  2  3  25-13  32
-OL,8,G 6 Frosinone     16  8  3  5  37-32  27
-OL,9,G 7 Juventus      15  7  3  5  24-17  24
+OL,5,G 3 Milan         16 10  5  1  32-16  35
+OL,6,G 4 Roma          16 10  3  3  41-17  33
+OL,7,G 5 Como          16 10  3  3  26-14  33
+OL,8,G 6 Juventus      16  8  3  5  27-17  27
+OL,9,G 7 Frosinone     16  8  3  5  37-32  27
 OL,10,G 8 Bologna       15  6  4  5  19-17  22
 OL,11,G 9 Atalanta      15  6  4  5  28-27  22
 OL,12,G10 Napoli        15  5  5  5  20-16  20

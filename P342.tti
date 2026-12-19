@@ -221,24 +221,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
 OL,2,G
-OL,3,C11/12FAcademico V - Arouca        1-1
-OL,4,C12/12FEstoril     - Santa Clara   2-0
-OL,5,G     FMaritimo    - Rio Ave       1-2
-OL,6,G     FGil Vicente - Sporting      0-4
-OL,7,C13/12FCasa Pia    - Nacional      0-1
-OL,8,G     FMoreirense  - Famalicao     2-2
-OL,9,G     FVit Guimara - Alverca       2-1
-OL,10,G     FPorto       - Estr Amador   3-2
-OL,11,C14/12FBenfica     - Braga         3-2
-OL,12,C19/12GAlverca     - Gil Vicente
-OL,13,G     GArouca      - Casa Pia
-OL,14,C20/12GNacional    - Moreirense
-OL,15,G     GEstr Amador - Maritimo
-OL,16,G     GSanta Clara - Vit Guimara
-OL,17,C21/12GRio Ave     - Benfica
-OL,18,G     GFamalicao   - Porto
-OL,19,C22/12GBraga       - Academico V
-OL,20,G     GSporting    - Estoril
+OL,3,C12/12FMaritimo    - Rio Ave       1-2
+OL,4,G     FGil Vicente - Sporting      0-4
+OL,5,C13/12FMoreirense  - Famalicao     2-2
+OL,6,G     FCasa Pia    - Nacional      0-1
+OL,7,G     FVit Guimara - Alverca       2-1
+OL,8,G     FPorto       - Estr Amador   3-2
+OL,9,C14/12FBenfica     - Braga         3-2
+OL,10,C19/12FAlverca     - Gil Vicente   0-1
+OL,11,G     GArouca      - Casa Pia
+OL,12,C20/12GNacional    - Moreirense
+OL,13,G     GEstr Amador - Maritimo
+OL,14,G     GSanta Clara - Vit Guimara
+OL,15,C21/12GRio Ave     - Benfica
+OL,16,G     GFamalicao   - Porto
+OL,17,C22/12GBraga       - Academico V
+OL,18,G     GSporting    - Estoril
+OL,19,C27/12GSanta Clara - Estr Amador
+OL,20,C28/12GMaritimo    - Braga
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -252,11 +252,11 @@ OL,3,B 1 Porto         14 13  1  0  34-9   40
 OL,4,G 2 Benfica       14 12  1  1  41-12  37
 OL,5,G 3 Sporting      14  9  3  2  31-15  30
 OL,6,G 4 Santa Clara   14  7  4  3  20-12  25
-OL,7,G 5 Arouca        14  6  4  4  16-12  22
-OL,8,G 6 Braga         14  6  3  5  19-17  21
-OL,9,G 7 Gil Vicente   14  6  3  5  14-14  21
+OL,7,G 5 Gil Vicente   15  7  3  5  15-14  24
+OL,8,G 6 Arouca        14  6  4  4  16-12  22
+OL,9,G 7 Braga         14  6  3  5  19-17  21
 OL,10,G 8 Academico V   14  6  3  5  18-19  21
-OL,11,G 9 Alverca       14  5  3  6  21-20  18
+OL,11,G 9 Alverca       15  5  3  7  21-21  18
 OL,12,G10 Famalicao     14  4  5  5  20-21  17
 OL,13,G11 Nacional      14  5  1  8  14-24  16
 OL,14,G12 Moreirense    14  4  3  7  17-26  15

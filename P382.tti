@@ -4,9 +4,9 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BFotboll Eredivisie
-OL,3,GExcelsior    - AZ           1 - 1B16:30
-OL,4,GFor Sittard  - Sparta Rotte X - XB18:45
-OL,5,GUtrecht      - Heerenveen   X - XB21:00
+OL,3,FExcelsior    - AZ                   1-3
+OL,4,FFor Sittard  - Sparta Rotte         1-2
+OL,5,FUtrecht      - Heerenveen           0-0
 OL,6,BFotboll WSL
 OL,7,FBrighton     - Chelsea              1-2
 OL,8,FAston Villa  - London City          0-1
@@ -19,9 +19,9 @@ OL,14,FBristol C    - Cardiff              1-4
 OL,15,FWatford      - Bolton               3-2
 OL,16,FSwansea      - Preston              1-1
 OL,17,FMillwall     - Charlton             1-1
-OL,18,GSouthampton  - Blackburn    1 - 1B16:00
-OL,19,GBurnley      - Stoke        0 - 2B16:00
-OL,20,GNorwich      - Wolverhampto 1 - 1B16:00
-OL,21,GMiddlesbroug - Portsmouth   0 - 0B16:00
-OL,22,GDerby        - Lincoln C    0 - 0B16:00
+OL,18,FSouthampton  - Blackburn            3-2
+OL,19,FBurnley      - Stoke                3-3
+OL,20,FNorwich      - Wolverhampto         3-1
+OL,21,FMiddlesbroug - Portsmouth           1-0
+OL,22,FDerby        - Lincoln C            1-1
 OL,23,T]G M}lserviceindex 376 * Resultat 330

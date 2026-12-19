@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Spanien, Primera DivisiC 1/2
 OL,2,G
-OL,3,C12/12FVillarreal  - Rayo Vallec   2-0
-OL,4,G     FMalaga      - Barcelona     0-6
-OL,5,G     FBetis       - Santander     1-1
-OL,6,C13/12FAt Madrid   - Valencia      2-2
-OL,7,G     FLa Coruna   - Bilbao        1-1
-OL,8,G     FSociedad    - Getafe        2-0
-OL,9,G     FReal Madrid - Osasuna       5-0
-OL,10,C14/12FEspanyol    - Celta Vigo    1-1
-OL,11,C19/12FSevilla     - Santander     4-0
-OL,12,G     GValencia    - Espanyol
-OL,13,G     GOsasuna     - Villarreal
-OL,14,G     GBarcelona   - Sociedad
-OL,15,C20/12GRayo Vallec - Malaga
-OL,16,G     GCelta Vigo  - At Madrid
-OL,17,G     GAlaves      - Elche
-OL,18,G     GGetafe      - Levante
-OL,19,G     GLa Coruna   - Real Madrid
-OL,20,C21/12GBilbao      - Betis
-OL,21,C2/1  GRayo Vallec - At Madrid
-OL,22,G     GLevante     - Valencia
+OL,3,C12/12FBetis       - Santander     1-1
+OL,4,C13/12FAt Madrid   - Valencia      2-2
+OL,5,G     FLa Coruna   - Bilbao        1-1
+OL,6,G     FSociedad    - Getafe        2-0
+OL,7,G     FReal Madrid - Osasuna       5-0
+OL,8,C14/12FEspanyol    - Celta Vigo    1-1
+OL,9,C19/12FSevilla     - Santander     4-0
+OL,10,G     FValencia    - Espanyol      0-2
+OL,11,G     FOsasuna     - Villarreal    1-3
+OL,12,G     GBarcelona   - Sociedad
+OL,13,C20/12GRayo Vallec - Malaga
+OL,14,G     GCelta Vigo  - At Madrid
+OL,15,G     GAlaves      - Elche
+OL,16,G     GGetafe      - Levante
+OL,17,G     GLa Coruna   - Real Madrid
+OL,18,C21/12GBilbao      - Betis
+OL,19,C2/1  GRayo Vallec - At Madrid
+OL,20,G     GLevante     - Valencia
+OL,21,G     GSociedad    - Osasuna
+OL,22,G     GEspanyol    - Barcelona
 OL,23,T]G          Tabell f|ljer >>>
 PN,33902
 SC,0002
@@ -32,21 +32,21 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Spanien, Primera DivisiC 2/2
 OL,2,G
-OL,3,B 1 Barcelona     17 16  0  1  68-18  48
+OL,3,B 1 Barcelona     18 17  0  1  71-18  51
 OL,4,G 2 Real Madrid   17 13  1  3  44-14  40
 OL,5,G 3 At Madrid     17 11  2  4  37-22  35
 OL,6,G 4 Betis         16  9  4  3  28-23  31
 OL,7,G 5 Sevilla       17  8  5  4  32-23  29
-OL,8,G 6 Sociedad      17  8  1  8  28-34  25
-OL,9,G 7 Bilbao        16  6  6  4  26-17  24
-OL,10,G 8 Villarreal    16  7  3  6  26-20  24
-OL,11,G 9 Alaves        16  5  6  5  25-24  21
-OL,12,G10 Santander     17  6  3  8  25-40  21
-OL,13,G11 La Coruna     16  4  7  5  20-24  19
-OL,14,G12 Osasuna       16  5  4  7  16-29  19
-OL,15,G13 Espanyol      16  4  6  6  17-17  18
+OL,8,G 6 Villarreal    17  8  3  6  29-21  27
+OL,9,G 7 Sociedad      18  8  1  9  28-37  25
+OL,10,G 8 Bilbao        16  6  6  4  26-17  24
+OL,11,G 9 Espanyol      17  5  6  6  19-17  21
+OL,12,G10 Alaves        16  5  6  5  25-24  21
+OL,13,G11 Santander     17  6  3  8  25-40  21
+OL,14,G12 La Coruna     16  4  7  5  20-24  19
+OL,15,G13 Osasuna       17  5  4  8  17-32  19
 OL,16,G14 Rayo Vallecan 16  5  3  8  18-30  18
-OL,17,G15 Valencia      16  4  5  7  15-23  17
+OL,17,G15 Valencia      17  4  5  8  15-25  17
 OL,18,G16 Celta Vigo    16  2  8  6  14-19  14
 OL,19,G17 Levante       16  2  7  7  22-30  13
 OL,20,F18 Getafe        16  3  4  9   8-26  13

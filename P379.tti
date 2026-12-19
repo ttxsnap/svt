@@ -7,10 +7,10 @@ OL,2,G
 OL,3,BInnebandy SSL
 OL,4,FLund         - Mullsj|              4-9
 OL,5,C(1-4,1-2,2-3)
-OL,6,GAIK          - Storvreta    0 - 0B17:00
-OL,7,C(0-0,X-X,X-X)
-OL,8,GKalmarsund   - J|nk|ping    X - XB17:30
-OL,9,C(X-X,X-X,X-X)
+OL,6,FAIK          - Storvreta            4-9
+OL,7,C(0-1,1-4,3-4)
+OL,8,FKalmarsund  - J|nk|ping          7-6 es
+OL,9,C(2-1,1-2,3-3,0-0,1-0)
 OL,10,G
 OL,11,BInnebandy SSL damer
 OL,12,FKalmarsund   - Warberg              9-4
@@ -19,9 +19,9 @@ OL,14,FV{xj|        - Pixbo               0-13
 OL,15,C(0-1,0-8,0-4)
 OL,16,FStorvreta IB - Lockerud             7-3
 OL,17,C(4-0,2-2,1-1)
-OL,18,GThorengruppe - Lund         7 - 2B15:30
-OL,19,C(4-0,3-1,0-1)
-OL,20,GT{by         - R|nnby       2 - 2B15:30
-OL,21,C(1-0,0-0,1-2)
+OL,18,FThorengruppe - Lund                 7-3
+OL,19,C(4-0,3-1,0-2)
+OL,20,FT{by        - R|nnby             3-2 es
+OL,21,C(1-0,0-0,1-2,0-0,1-0)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

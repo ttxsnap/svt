@@ -12,7 +12,7 @@ OL,6,G     FM|lndal     - V{ster}s      2-8
 OL,7,G     FSkir|       - Uppsala       2-5
 OL,8,C19/12FVilla Lidk| - M|lndal      10-3
 OL,9,G     FUppsala     - Sandviken     2-4
-OL,10,G  G   Hammarby    - Skir|
+OL,10,G     FHammarby    - Skir|         3-1
 OL,11,C20/12GV{ster}s    - V{nersborg
 OL,12,C26/12GSkir|       - M|lndal
 OL,13,G  G   V{nersborg  - Villa Lidk|
@@ -39,8 +39,8 @@ OL,6,B 3 Sandviken      9  7  0  2  60-17  14
 OL,7,B 4 Uppsala        9  4  1  4  29-38   9
 OL,8,B 5 M|lndal        9  3  0  6  37-57   6
 OL,9,B 6 V{nersborg     8  2  1  5  32-37   5
-OL,10,B 7 Skir|          8  1  0  7   8-75   2
-OL,11,B 8 Hammarby       8  0  0  8   8-58   0
+OL,10,B 7 Hammarby       9  1  0  8  11-59   2
+OL,11,B 8 Skir|          9  1  0  8   9-78   2
 OL,12,G
 OL,13,G
 OL,14,G

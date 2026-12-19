@@ -19,12 +19,12 @@ OL,13,G     FSwansea     - Preston       1-1
 OL,14,G     FMillwall    - Charlton      1-1
 OL,15,G     FBristol C   - Cardiff       1-4
 OL,16,G     FBirmingham  - West Ham      0-2
-OL,17,G     GDerby       - Lincoln C
-OL,18,G     GWrexham     - QPR
-OL,19,G     GSouthampton - Blackburn
-OL,20,G     GNorwich     - Wolverhampt
-OL,21,G     GMiddlesbrou - Portsmouth
-OL,22,G     GBurnley     - Stoke
+OL,17,G     FDerby       - Lincoln C     1-1
+OL,18,G     FWrexham     - QPR           2-1
+OL,19,G     FSouthampton - Blackburn     3-2
+OL,20,G     FNorwich     - Wolverhampt   3-1
+OL,21,G     FMiddlesbrou - Portsmouth    1-0
+OL,22,G     FBurnley     - Stoke         3-3
 OL,23,T]G        Spelschema f|ljer >>>
 PN,33702
 SC,0002
@@ -59,21 +59,21 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL England, Championship  C 3/4
 OL,2,G
-OL,3,B 1 Middlesbrough 21 12  6  3  40-24  42
-OL,4,B 2 Wolverhampton 21 12  6  3  37-21  42
+OL,3,B 1 Middlesbrough 22 13  6  3  41-24  45
+OL,4,B 2 Wolverhampton 22 12  6  4  38-24  42
 OL,5,C 3 W Bromwich    22 12  6  4  34-20  42
-OL,6,C 4 Stoke         21 13  2  6  29-22  41
+OL,6,C 4 Stoke         22 13  3  6  32-25  42
 OL,7,C 5 Birmingham    22 10  6  6  37-26  36
-OL,8,C 6 Swansea       22 10  5  7  35-28  35
-OL,9,C 7 West Ham      22  9  7  6  44-28  34
-OL,10,C 8 Southampton   21 10  6  5  37-25  32
-OL,11,G 9 Sheffield U   22  8  8  6  33-26  32
-OL,12,G10 QPR           21  8  8  5  30-24  32
-OL,13,G11 Bolton        22  9  3 10  34-40  30
-OL,14,G12 Norwich       21  8  5  8  41-32  29
-OL,15,G13 Wrexham       21  7  8  6  24-23  29
-OL,16,G14 Portsmouth    21  8  5  8  23-23  29
-OL,17,G15 Blackburn     21  8  5  8  29-31  29
+OL,8,C 6 Southampton   22 11  6  5  40-27  35
+OL,9,C 7 Swansea       22 10  5  7  35-28  35
+OL,10,C 8 West Ham      22  9  7  6  44-28  34
+OL,11,G 9 Norwich       22  9  5  8  44-33  32
+OL,12,G10 Sheffield U   22  8  8  6  33-26  32
+OL,13,G11 QPR           22  8  8  6  31-26  32
+OL,14,G12 Wrexham       22  8  8  6  26-24  32
+OL,15,G13 Bolton        22  9  3 10  34-40  30
+OL,16,G14 Portsmouth    22  8  5  9  23-24  29
+OL,17,G15 Blackburn     22  8  5  9  31-34  29
 OL,18,G16 Cardiff       22  7  7  8  40-41  28
 OL,19,G17 Charlton      22  6  7  9  22-31  25
 OL,20,G18 Millwall      22  6  6 10  30-36  24
@@ -86,11 +86,11 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL England, Championship  C 4/4
 OL,2,G
-OL,3,G19 Lincoln C     21  5  5 11  21-36  20
+OL,3,G19 Lincoln C     22  5  6 11  22-37  21
 OL,4,G20 Watford       22  5  5 12  22-38  20
-OL,5,G21 Bristol C     22  5  4 13  20-41  19
-OL,6,F22 Derby         21  4  6 11  19-36  18
-OL,7,F23 Burnley       21  2 10  9  27-40  16
+OL,5,G21 Derby         22  4  7 11  20-37  19
+OL,6,F22 Bristol C     22  5  4 13  20-41  19
+OL,7,F23 Burnley       22  2 11  9  30-43  17
 OL,8,F24 Preston       22  3  6 13  22-38  15
 OL,9,G
 OL,10,G

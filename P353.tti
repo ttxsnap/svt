@@ -9,8 +9,8 @@ OL,3,C6/12 FWarberg    - V{xj|        7-3
 OL,4,C19/12FStorvreta  - Lockerud     7-3
 OL,5,G     FKalmarsund - Warberg      9-4
 OL,6,G     FV{xj|      - Pixbo        0-13
-OL,7,G     GThorengrup - Lund
-OL,8,G     GT{by       - R|nnby
+OL,7,G     FThorengrup - Lund         7-3
+OL,8,G     FT{by       - R|nnby       3-2CSTR
 OL,9,C20/12GEndre      - Malm|
 OL,10,G     GMora       - Karlstad
 OL,11,C2/1  GV{xj|      - Storvreta
@@ -34,14 +34,14 @@ OL,1,T]GINNEBANDY SSL, damer
 OL,2,G
 OL,3,G
 OL,4,F               S  V V\  O  F  GM-IM   P
-OL,5,B 1 Thorengrup 10  8  2  2  0  64-26  28
+OL,5,B 1 Thorengrup 11  9  2  2  0  71-29  31
 OL,6,B 2 Kalmarsund 11  8  0  2  1  70-35  26
 OL,7,B 3 Pixbo      11  8  0  0  3  96-30  24
-OL,8,B 4 T{by       10  7  0  0  3  62-38  21
+OL,8,B 4 T{by       11  7  1  1  3  65-40  23
 OL,9,B 5 Endre      10  7  0  0  3  45-34  21
-OL,10,B 6 Storvreta  11  6  0  1  4  48-60  19
-OL,11,B 7 R|nnby     10  5  1  2  3  63-34  18
-OL,12,B 8 Lund       10  6  0  0  4  46-34  18
+OL,10,B 6 R|nnby     11  5  1  3  3  65-37  19
+OL,11,B 7 Storvreta  11  6  0  1  4  48-60  19
+OL,12,B 8 Lund       11  6  0  0  5  49-41  18
 OL,13,G 9 Warberg    11  4  1  1  6  59-52  14
 OL,14,G10 Karlstad   10  4  0  0  6  41-60  12
 OL,15,G11 V{xj|      11  2  1  1  8  32-74   8
