@@ -1,26 +1,54 @@
 DE,SVT1 HD
-PN,39700
-SC,0000
+PN,39701
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BFotboll LaLiga
-OL,4,GSevilla      - Santander    X - XB14:00
-OL,5,G
-OL,6,GValencia     - Espanyol     X - XB16:15
-OL,7,G
-OL,8,GOsasuna      - Villarreal   X - XB18:30
+OL,4,FSevilla          - Santander        4-0
+OL,5,CUre 14
+OL,6,CVargas 34
+OL,7,CKochorashvili 83
+OL,8,CScuri 90
 OL,9,G
-OL,10,GBarcelona    - Sociedad     X - XB21:00
-OL,11,G
-OL,12,BFotboll Bundesliga                15:30
-OL,13,GAugsburg        - Paderborn       X - X
-OL,14,G
-OL,15,GLeverkusen      - Frankfurt       X - X
-OL,16,G
-OL,17,GElversberg      - Hamburg         X - X
+OL,10,GValencia     - Espanyol     0 - 2B16:15
+OL,11,C                   Fernandez 9
+OL,12,C                   Copete 45+1 sjm
+OL,13,G
+OL,14,GOsasuna      - Villarreal   X - XB18:30
+OL,15,G
+OL,16,GBarcelona    - Sociedad     X - XB21:00
+OL,17,G
 OL,18,G
-OL,19,GMainz           - K|ln            X - X
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39702
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BFotboll Bundesliga                15:30
+OL,4,GAugsburg        - Paderborn       3 - 1
+OL,5,CGregoritsch 62     Tigges 20
+OL,6,Cter Horst 71 sjm
+OL,7,CClaude-Maurice 75
+OL,8,G
+OL,9,GLeverkusen      - Frankfurt       1 - 0
+OL,10,CMoreira 11        AUtv: Baum 63
+OL,11,G
+OL,12,GElversberg      - Hamburg         1 - 1
+OL,13,COnyeka 52          Gr|nb{k 49
+OL,14,G
+OL,15,GMainz           - K|ln            2 - 2
+OL,16,CTietz 4            El Mala 21
+OL,17,CPosch 11           Sebulonsen 65
+OL,18,G
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G

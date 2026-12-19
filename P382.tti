@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BFotboll Eredivisie
-OL,3,GExcelsior    - AZ           X - XB16:30
+OL,3,GExcelsior    - AZ           1 - 1B16:30
 OL,4,GFor Sittard  - Sparta Rotte X - XB18:45
 OL,5,GUtrecht      - Heerenveen   X - XB21:00
 OL,6,BFotboll WSL
-OL,7,GBrighton     - Chelsea      X - XB13:45
-OL,8,GAston Villa  - London City  X - XB13:45
+OL,7,FBrighton     - Chelsea              1-2
+OL,8,FAston Villa  - London City          0-1
 OL,9,BFotboll Frauen-Bundesliga
-OL,10,GK|ln         - Stuttgart    X - XB12:00
-OL,11,GN~rnberg     - W Bremen     X - XB14:00
+OL,10,FK|ln         - Stuttgart            2-0
+OL,11,FN~rnberg     - W Bremen             2-1
 OL,12,BFotboll Championship
-OL,13,GBirmingham   - West Ham     X - XB13:30
-OL,14,GBristol C    - Cardiff      X - XB13:30
-OL,15,GWatford      - Bolton       X - XB13:30
-OL,16,GSwansea      - Preston      X - XB13:30
-OL,17,GMillwall     - Charlton     X - XB13:30
-OL,18,GSouthampton  - Blackburn    X - XB16:00
-OL,19,GBurnley      - Stoke        X - XB16:00
-OL,20,GNorwich      - Wolverhampto X - XB16:00
-OL,21,GMiddlesbroug - Portsmouth   X - XB16:00
-OL,22,GDerby        - Lincoln C    X - XB16:00
+OL,13,FBirmingham   - West Ham             0-2
+OL,14,FBristol C    - Cardiff              1-4
+OL,15,FWatford      - Bolton               3-2
+OL,16,FSwansea      - Preston              1-1
+OL,17,FMillwall     - Charlton             1-1
+OL,18,GSouthampton  - Blackburn    1 - 1B16:00
+OL,19,GBurnley      - Stoke        0 - 2B16:00
+OL,20,GNorwich      - Wolverhampto 1 - 1B16:00
+OL,21,GMiddlesbroug - Portsmouth   0 - 0B16:00
+OL,22,GDerby        - Lincoln C    0 - 0B16:00
 OL,23,T]G M}lserviceindex 376 * Resultat 330

@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 14:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -17,28 +17,28 @@ OL,11, Information  F-           C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFLofsdalen   CRamundberget
 OL,14,HB           IF            C
-OL,15, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
-OL,16, V{der/Vind   F-/-         C-/-
-OL,17, Sn| i terr{ngF-/-         C-/-
-OL,18, Sn| nedfarterF-           C-
-OL,19, Nedfarter \/SF-/-         C-/-
-OL,20, Liftar \/S   F-/-         C-/-
-OL,21, Snowb/L{ngdspF-/-         C-/-
-OL,22, Information  F-           C-
+OL,15, Temperatur   FSt{ngt f s{sC-2
+OL,16, V{der/Vind   F-/-         CHalvklart/F.
+OL,17, Sn| i terr{ngF-/-         C0/-
+OL,18, Sn| nedfarterF-           C30
+OL,19, Nedfarter \/SF-/-         C11/39
+OL,20, Liftar \/S   F-/-         C8/2
+OL,21, Snowb/L{ngdspF-/-         CS/0 km
+OL,22, Information  F-           C0684-668800
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
 PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 14:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
 OL,4, Temperatur   FSt{ngt f s{sCEnd helg|pp
-OL,5, V{der/Vind   F-/-         C-/Frisk
+OL,5, V{der/Vind   F-/-         C-/M}ttlig
 OL,6, Sn| i terr{ngF-/-         C24/1
 OL,7, Sn| nedfarterF-           C80
-OL,8, Nedfarter \/SF-/-         C36/26
-OL,9, Liftar \/S   F-/-         C31/13
+OL,8, Nedfarter \/SF-/-         C37/25
+OL,9, Liftar \/S   F-/-         C32/12
 OL,10, Snowb/L{ngdspF-/-         CS/0 km
 OL,11, Information  F-           C0771-840000
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -57,7 +57,7 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      19/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      19/12 14:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
 OL,4, Temperatur   F-1          CSt{ngt f s{s

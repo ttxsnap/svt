@@ -59,24 +59,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Tyska ligan            C 3/6
 OL,2,G
-OL,3,C12/12FK|ln        - RB Leipzig    4-1
-OL,4,G     FDortmund    - Augsburg      4-2
-OL,5,G     FPaderborn   - Elversberg    1-4
-OL,6,G     FStuttgart   - U Berlin      2-1
-OL,7,G     FM|nchenglad - Frankfurt     2-2
-OL,8,C13/12FMainz       - Freiburg      1-4
-OL,9,G     FHoffenheim  - B M~nchen     3-1
-OL,10,G     FW Bremen    - Leverkusen    0-3
-OL,11,C18/12FB M~nchen   - W Bremen      2-0
-OL,12,C19/12GAugsburg    - Paderborn
-OL,13,G     GLeverkusen  - Frankfurt
-OL,14,G     GElversberg  - Hamburg
-OL,15,G     GMainz       - K|ln
-OL,16,G     GRB Leipzig  - Dortmund
-OL,17,C20/12GFreiburg    - Stuttgart
-OL,18,G     GU Berlin    - Hoffenheim
-OL,19,G     GSchalke 04  - M|nchenglad
-OL,20,C8/1  GDortmund    - Mainz
+OL,3,C12/12FM|nchenglad - Frankfurt     2-2
+OL,4,C13/12FMainz       - Freiburg      1-4
+OL,5,G     FHoffenheim  - B M~nchen     3-1
+OL,6,G     FW Bremen    - Leverkusen    0-3
+OL,7,C18/12FB M~nchen   - W Bremen      2-0
+OL,8,C19/12GAugsburg    - Paderborn
+OL,9,G     GLeverkusen  - Frankfurt
+OL,10,G     GElversberg  - Hamburg
+OL,11,G     GMainz       - K|ln
+OL,12,G     GRB Leipzig  - Dortmund
+OL,13,C20/12GFreiburg    - Stuttgart
+OL,14,G     GU Berlin    - Hoffenheim
+OL,15,G     GSchalke 04  - M|nchenglad
+OL,16,C8/1  GDortmund    - Mainz
+OL,17,C9/1  GFrankfurt   - Schalke 04
+OL,18,G     GK|ln        - Freiburg
+OL,19,G     GHoffenheim  - Elversberg
+OL,20,G     GPaderborn   - RB Leipzig
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -113,23 +113,23 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Nederl{ndska ligan     C 5/6
 OL,2,G
-OL,3,C12/12FUtrecht     - For Sittard   1-0
-OL,4,G     FHeerenveen  - GA Eagles     3-0
-OL,5,G     FZwolle      - Excelsior     0-2
-OL,6,C13/12FPSV Eindhov - Telstar       4-1
-OL,7,G     FWillem      - ADO Den Haa   0-0
-OL,8,G     FGroningen   - Feyenoord     6-5
-OL,9,G     FAZ          - NEC           0-1
-OL,10,G     FAjax        - Cambuur       2-1
-OL,11,C18/12FTelstar     - Willem        2-0
-OL,12,C19/12GExcelsior   - AZ
-OL,13,G     GFor Sittard - Sparta Rott
-OL,14,G     GUtrecht     - Heerenveen
-OL,15,C20/12GNEC         - ADO Den Haa
-OL,16,G     GCambuur     - Groningen
-OL,17,G     GFeyenoord   - Twente
-OL,18,G     GGA Eagles   - Ajax
-OL,19,G     GPSV Eindhov - Zwolle
+OL,3,C12/12FHeerenveen  - GA Eagles     3-0
+OL,4,G     FZwolle      - Excelsior     0-2
+OL,5,C13/12FPSV Eindhov - Telstar       4-1
+OL,6,G     FWillem      - ADO Den Haa   0-0
+OL,7,G     FGroningen   - Feyenoord     6-5
+OL,8,G     FAZ          - NEC           0-1
+OL,9,G     FAjax        - Cambuur       2-1
+OL,10,C18/12FTelstar     - Willem        2-0
+OL,11,C19/12GExcelsior   - AZ
+OL,12,G     GFor Sittard - Sparta Rott
+OL,13,G     GUtrecht     - Heerenveen
+OL,14,C20/12GNEC         - ADO Den Haa
+OL,15,G     GCambuur     - Groningen
+OL,16,G     GFeyenoord   - Twente
+OL,17,G     GGA Eagles   - Ajax
+OL,18,G     GPSV Eindhov - Zwolle
+OL,19,C8/1  GTwente      - For Sittard
 OL,20,G
 OL,21,G
 OL,22,G

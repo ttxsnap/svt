@@ -1,52 +1,24 @@
 DE,SVT1 HD
-PN,73001
-SC,0001
+PN,73000
+SC,0000
 PS,8100
-CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
-OL,3,BSt. Moritz (damer)               B19.12
-OL,4,BSuper GB-BUppskjutit
-OL,5,BStartlista - Favoriter
+OL,3,BSt. Moritz (damer)               B18.12
+OL,4,BSuper GB-BSlutst{llning
+OL,5,B
 OL,6,G
-OL,7,F (1)GEster Ledecka         GCZEG
-OL,8,F (2)GLaura Gauche          GFRAG
-OL,9,F (3)GAsja Zenere           GITAG
-OL,10,F (4)GJacqueline Wiles      GUSAG
-OL,11,F (5)GAriane Raedler        GAUTG
-OL,12,F (6)GAlice Robinson        GNZLG
-OL,13,F (7)GElena Curtoni         GITAG
-OL,14,F (8)GKajsa Lie             GNORG
-OL,15,F (9)GSofia Goggia          GITAG
-OL,16,F(10)GMarta Bassino         GITAG
+OL,7,F  1.GLauren Macuga         GUSAG1:15.52
+OL,8,F  2.GCornelia H~tter       GAUTG1:15.87
+OL,9,F  3.GSofia Goggia          GITAG1:16.16
+OL,10,F  4.GLaura Pirovano        GITAG1:16.26
+OL,11,F  5.GAlice Robinson        GNZLG1:16.51
+OL,12,F  6.GCorinne Suter         GSUIG1:16.81
+OL,13,F  7.GMarta Bassino         GITAG1:16.84
+OL,14,F  7.GRicarda Haaser        GAUTG1:16.84
+OL,15,F  9.GMikaela Shiffrin      GUSAG1:16.86
+OL,16,F 10.GRoberta Melesi        GITAG1:17.04
 OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,73002
-SC,0002
-PS,8100
-CT,8,T
-OL,1,T]GALPINT V{rldscupen
-OL,2,G
-OL,3,BVal Gardena-Gr|den (herrar)      B19.12
-OL,4,BSt|rtloppB-BInte startat
-OL,5,BStartlista - Favoriter
-OL,6,G
-OL,7,F (1)GNils Alphand          GFRAG
-OL,8,F (2)GCameron Alexander     GCANG
-OL,9,F (3)GDaniel Hemetsberger   GAUTG
-OL,10,F (4)GMiha Hrobat           GSLOG
-OL,11,F (5)GCyprien Sarrazin      GFRAG
-OL,12,F (6)GStefan Rogentin       GSUIG
-OL,13,F (7)GDominik Paris         GITAG
-OL,14,F (8)GMattia Casse          GITAG
-OL,15,F (9)GAlexis Monney         GSUIG
-OL,16,F(10)GMarco Odermatt        GSUIG
-OL,17,F(32)CFelix Monsen          CSWEC
 OL,18,G
 OL,19,G
 OL,20,G

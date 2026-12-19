@@ -11,17 +11,17 @@ OL,6,GVimmerby     - Leksand      X - XB18:00
 OL,7,C(X-X,X-X,X-X)
 OL,8,G
 OL,9,BIshockey Liiga
-OL,10,GHPK          - IFK Helsingf X - XB16:00
-OL,11,C(X-X,X-X,X-X)
-OL,12,GKooKoo       - Pelicans     X - XB16:00
-OL,13,C(X-X,X-X,X-X)
-OL,14,GLukko        - Ilves        X - XB16:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GSport        - K{rp{t       X - XB16:00
-OL,17,C(X-X,X-X,X-X)
-OL,18,G[ss{t        - K-Espoo      X - XB16:00
-OL,19,C(X-X,X-X,X-X)
-OL,20,GKalPa        - Tappara      X - XB16:00
-OL,21,C(X-X,X-X,X-X)
+OL,10,GHPK          - IFK Helsingf 1 - 2B16:00
+OL,11,C(1-0,0-2,X-X)
+OL,12,GKooKoo       - Pelicans     1 - 0B16:00
+OL,13,C(1-0,0-0,X-X)
+OL,14,GLukko        - Ilves        0 - 1B16:00
+OL,15,C(0-1,0-0,X-X)
+OL,16,GSport        - K{rp{t       0 - 0B16:00
+OL,17,C(0-0,0-0,X-X)
+OL,18,G[ss{t        - K-Espoo      2 - 1B16:00
+OL,19,C(1-1,1-0,X-X)
+OL,20,GKalPa        - Tappara      1 - 1B16:00
+OL,21,C(0-1,1-0,X-X)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

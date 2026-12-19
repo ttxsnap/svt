@@ -1,26 +1,54 @@
 DE,SVT1 HD
-PN,39600
-SC,0000
+PN,39601
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BFotboll Premier League
-OL,4,GBrentford    - Newcastle    X - XB13:30
-OL,5,G
-OL,6,GBournemouth  - Coventry     X - XB16:00
-OL,7,G
-OL,8,GLeeds        - Fulham       X - XB16:00
+OL,4,FBrentford        - Newcastle        1-4
+OL,5,COuattara 4         Barnes 34
+OL,6,AUtv: Kelleher 31  CJoelinton 47
+OL,7,C                   Barnes 51
+OL,8,C                   Fernandez-Pardo 57
 OL,9,G
-OL,10,GMan City     - Hull         X - XB16:00
+OL,10,GBournemouth  - Coventry     1 - 0B16:00
+OL,11,CSilva 45+1
+OL,12,G
+OL,13,GLeeds        - Fulham       0 - 0B16:00
+OL,14,G
+OL,15,GMan City     - Hull         1 - 0B16:00
+OL,16,CHaaland 42
+OL,17,G
+OL,18,GLiverpool    - Tottenham    X - XB18:30
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39602
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BFotboll Serie A
+OL,4,FSassuolo         - Parma            4-1
+OL,5,CEsposito 68 str    Valeri 40
+OL,6,CThorstvedt 89
+OL,7,CValeri 90+1 sjm
+OL,8,CDominguez 90+7
+OL,9,G
+OL,10,GMilan        - Como         X - XB18:00
 OL,11,G
-OL,12,GLiverpool    - Tottenham    X - XB18:30
+OL,12,GRoma         - Juventus     X - XB20:45
 OL,13,G
-OL,14,BFotboll Serie A
-OL,15,GSassuolo     - Parma        X - XB15:00
+OL,14,G
+OL,15,G
 OL,16,G
-OL,17,GMilan        - Como         X - XB18:00
+OL,17,G
 OL,18,G
-OL,19,GRoma         - Juventus     X - XB20:45
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G

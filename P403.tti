@@ -4,25 +4,25 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
-OL,2,D]Gfredag 18 december 13.50 svenskC 1/2
+OL,2,D]Gl|rdag 19 december 13.50 svenskC 1/2
 OL,3,
-OL,4,GAten      G15 (14) BeijingFkv  G-1 (-1)
-OL,5,GBerlin     G4  (9) Budapest     G9  (2)
+OL,4,GAten      G16 (15) BeijingFkv  G-2 (-1)
+OL,5,GBerlin     G8  (4) Budapest    G11  (9)
 OL,6,G
-OL,7,GBiarritz  G10 (11) Bukarest    G11 (10)
-OL,8,GCatania   G17 (18) ChicagoFmo   G0  (1)
+OL,7,GBiarritz  G12 (10) Bukarest     G9 (11)
+OL,8,GCatania   G21 (17) ChicagoFmo   G0  (0)
 OL,9,G
-OL,10,GEilat     G19 (19) Frankfurt    G8  (8)
-OL,11,GGeneve     G7  (6) Helsingfors  G0  (1)
+OL,10,GEilat     G20 (19) Frankfurt    G8  (8)
+OL,11,GGeneve     G9  (7) Helsingfors  G2  (0)
 OL,12,G
-OL,13,GJerusalem G17 (17) Kapstaden   G25 (23)
-OL,14,GKairo     G19 (18) K|penhamn    G6  (7)
+OL,13,GJerusalem G18 (17) Kapstaden   G28 (25)
+OL,14,GKairo     G20 (19) K|penhamn    G5  (6)
 OL,15,G
-OL,16,GKreta     G17 (15) Las Palmas  G22 (23)
-OL,17,GLarnaca   G17 (15) Lissabon    G17 (13)
+OL,16,GKreta     G19 (17) Las Palmas  G23 (22)
+OL,17,GLarnaca   G17 (17) Lissabon    G17 (17)
 OL,18,G
-OL,19,GLondon    G11 (10) Madeira     G21 (17)
-OL,20,GMalaga    G16 (15) Mallorca    G16 (16)
+OL,19,GLondon    G10 (11) Madeira     G20 (21)
+OL,20,GMalaga    G17 (16) Mallorca    G19 (16)
 OL,21,G
 OL,22,D]GTemperatur dagen f|re inom parentes
 OL,23,D]GTemperaturer i Sverige 402
@@ -31,25 +31,25 @@ SC,0002
 PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
-OL,2,D]Gfredag 18 december 13.50 svenskC 2/2
+OL,2,D]Gl|rdag 19 december 13.50 svenskC 2/2
 OL,3,
-OL,4,GMalta   G17 (17) Mexiko CityFmoG20 (12)
-OL,5,GMoskva   G0 (-2) MumbaiFkv     G29 (27)
+OL,4,GMalta   G19 (17) Mexiko CityFmoG14 (20)
+OL,5,GMoskva   G0  (0) MumbaiFkv     G30 (29)
 OL,6,G
-OL,7,GNice    G12 (13) New YorkFmo    G9  (9)
-OL,8,GOslo    G-1 (-4) Paris         G11 (11)
+OL,7,GNice    G11 (12) New YorkFmo    G9  (9)
+OL,8,GOslo     G3 (-1) Paris         G12 (11)
 OL,9,G
-OL,10,GPrag     G1  (2) Reykjavik     G-3 (-3)
-OL,11,GRhodos  G18 (17) Rio de JanFmo G27 (24)
+OL,10,GPrag     G1  (1) Reykjavik     G-2 (-3)
+OL,11,GRhodos  G17 (18) Rio de JanFmo G30 (27)
 OL,12,G
-OL,13,GRom     G16 (15) San FranFmo    G8 (10)
-OL,14,GSofia   G-2 (-3) SingaporeFkv  G29 (27)
+OL,13,GRom     G16 (16) San FranFmo   G10  (8)
+OL,14,GSofia   G-3 (-2) SingaporeFkv  G28 (29)
 OL,15,G
-OL,16,GTokyoFkvG13  (9) Sunny Beach    G9  (8)
-OL,17,GTunis   G20 (20) SydneyFkv     G19 (25)
+OL,16,GTokyoFkvG11 (13) Sunny Beach    G9  (9)
+OL,17,GTunis   G22 (20) SydneyFkv     G20 (19)
 OL,18,G
-OL,19,GValenciaG14 (11) Warszawa       G1  (4)
-OL,20,GWien     G9  (2)
+OL,19,GValenciaG20 (14) Warszawa       G9  (1)
+OL,20,GWien    G13  (9)
 OL,21,G
 OL,22,D]GTemperatur dagen f|re inom parentes
 OL,23,D]GTemperaturer i Sverige 402

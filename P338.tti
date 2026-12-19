@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Italien, Serie A       C 1/2
 OL,2,G
-OL,3,C12/12FLecce       - Sassuolo      0-1
-OL,4,G     FComo        - Bologna       2-1
-OL,5,C13/12FLazio       - Roma          2-1
-OL,6,G     FInter       - Torino        3-3
-OL,7,G     FParma       - Fiorentina    1-0
-OL,8,G     FNapoli      - Milan         1-1
-OL,9,C14/12FAtalanta    - Genoa         3-0
-OL,10,G     FJuventus    - Monza         1-2
-OL,11,C18/12FFrosinone   - Lazio         2-6
-OL,12,G     FLecce       - Inter         1-5
-OL,13,C19/12GSassuolo    - Parma
-OL,14,G     GMilan       - Como
-OL,15,G     GRoma        - Juventus
-OL,16,C20/12GFiorentina  - Bologna
-OL,17,G     GTorino      - Cagliari
-OL,18,G     GVenezia     - Monza
-OL,19,G     GGenoa       - Udinese
-OL,20,G     GAtalanta    - Napoli
-OL,21,C2/1  GCagliari    - Genoa
-OL,22,G     GFiorentina  - Lazio
+OL,3,C12/12FComo        - Bologna       2-1
+OL,4,C13/12FLazio       - Roma          2-1
+OL,5,G     FInter       - Torino        3-3
+OL,6,G     FParma       - Fiorentina    1-0
+OL,7,G     FNapoli      - Milan         1-1
+OL,8,C14/12FAtalanta    - Genoa         3-0
+OL,9,G     FJuventus    - Monza         1-2
+OL,10,C18/12FFrosinone   - Lazio         2-6
+OL,11,G     FLecce       - Inter         1-5
+OL,12,C19/12FSassuolo    - Parma         4-1
+OL,13,G     GMilan       - Como
+OL,14,G     GRoma        - Juventus
+OL,15,C20/12GFiorentina  - Bologna
+OL,16,G     GTorino      - Cagliari
+OL,17,G     GVenezia     - Monza
+OL,18,G     GGenoa       - Udinese
+OL,19,G     GAtalanta    - Napoli
+OL,20,C2/1  GCagliari    - Genoa
+OL,21,G     GFiorentina  - Lazio
+OL,22,G     GTorino      - Venezia
 OL,23,T]G          Tabell f|ljer >>>
 PN,33802
 SC,0002
@@ -46,10 +46,10 @@ OL,13,G11 Genoa         15  5  2  8  15-25  17
 OL,14,G12 Cagliari      15  5  2  8  11-21  17
 OL,15,G13 Torino        15  4  4  7  21-25  16
 OL,16,G14 Monza         15  5  1  9  24-30  16
-OL,17,G15 Lecce         16  4  1 11  15-33  13
-OL,18,G16 Fiorentina    15  3  3  9  20-31  12
-OL,19,G17 Sassuolo      15  3  3  9  18-33  12
-OL,20,F18 Parma         15  3  2 10  11-26  11
-OL,21,F19 Venezia       15  3  2 10  10-26  11
+OL,17,G15 Sassuolo      16  4  3  9  22-34  15
+OL,18,G16 Lecce         16  4  1 11  15-33  13
+OL,19,G17 Fiorentina    15  3  3  9  20-31  12
+OL,20,F18 Venezia       15  3  2 10  10-26  11
+OL,21,F19 Parma         16  3  2 11  12-30  11
 OL,22,F20 Udinese       15  2  3 10  16-33   9
 OL,23,T]G         Matcher f|ljer >>>

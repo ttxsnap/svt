@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Turkiska ligan         C 1/8
 OL,2,G
-OL,3,C12/12FAlanyaspor  - Samsunspor    1-2
-OL,4,G     FEy~pspor    - Galatasaray   0-4
-OL,5,C13/12FKocaelispor - Genclerbirl   2-1
-OL,6,G     FRizespor    - Basaksehir    2-0
-OL,7,G     FG|ztepe     - Konyaspor     3-1
-OL,8,G     FFenerbahce  - Trabzonspor   3-1
-OL,9,C14/12FGaziantep   - Besiktas      1-3
-OL,10,C18/12FKasimpasa   - Fenerbahce    0-0
-OL,11,G     FAmedspor    - G|ztepe       3-0
-OL,12,C19/12GKonyaspor   - Ey~pspor
-OL,13,G     GBasaksehir  - Erzurumspor
-OL,14,G     GGalatasaray - Alanyaspor
-OL,15,C20/12GGenclerbirl - Corum FK
-OL,16,G     GSamsunspor  - Gaziantep
-OL,17,G     GBesiktas    - Rizespor
-OL,18,C21/12GTrabzonspor - Kocaelispor
-OL,19,C15/1 GGaziantep   - Galatasaray
-OL,20,C16/1 GRizespor    - Genclerbirl
+OL,3,C13/12FKocaelispor - Genclerbirl   2-1
+OL,4,G     FRizespor    - Basaksehir    2-0
+OL,5,G     FG|ztepe     - Konyaspor     3-1
+OL,6,G     FFenerbahce  - Trabzonspor   3-1
+OL,7,C14/12FGaziantep   - Besiktas      1-3
+OL,8,C18/12FKasimpasa   - Fenerbahce    0-0
+OL,9,G     FAmedspor    - G|ztepe       3-0
+OL,10,C19/12FKonyaspor   - Ey~pspor      1-0
+OL,11,G     FBasaksehir  - Erzurumspor   1-1
+OL,12,G     GGalatasaray - Alanyaspor
+OL,13,C20/12GGenclerbirl - Corum FK
+OL,14,G     GSamsunspor  - Gaziantep
+OL,15,G     GBesiktas    - Rizespor
+OL,16,C21/12GTrabzonspor - Kocaelispor
+OL,17,C15/1 GGaziantep   - Galatasaray
+OL,18,C16/1 GRizespor    - Genclerbirl
+OL,19,G     GCorum FK    - Konyaspor
+OL,20,G     GFenerbahce  - Amedspor
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -39,17 +39,17 @@ OL,6,G 4 Besiktas      15 10  2  3  37-18  32
 OL,7,G 5 Fenerbahce    16  8  4  4  39-15  28
 OL,8,G 6 Kasimpasa     16  7  7  2  23-16  28
 OL,9,G 7 Kocaelispor   15  8  3  4  20-14  27
-OL,10,G 8 Basaksehir    15  7  3  5  30-24  24
+OL,10,G 8 Basaksehir    16  7  4  5  31-25  25
 OL,11,G 9 Rizespor      15  7  2  6  22-21  23
 OL,12,G10 G|ztepe       16  6  4  6  27-25  22
-OL,13,G11 Corum FK      15  5  1  9  23-33  16
-OL,14,G12 Genclerbirlig 15  4  3  8  15-26  15
-OL,15,G13 Erzurumspor F 15  4  3  8  12-24  15
-OL,16,G14 Konyaspor     15  4  2  9  13-22  14
+OL,13,G11 Konyaspor     16  5  2  9  14-22  17
+OL,14,G12 Corum FK      15  5  1  9  23-33  16
+OL,15,G13 Erzurumspor F 16  4  4  8  13-25  16
+OL,16,G14 Genclerbirlig 15  4  3  8  15-26  15
 OL,17,G15 Alanyaspor    15  3  4  8  13-25  13
 OL,18,F16 Samsunspor    15  4  1 10  19-36  13
 OL,19,F17 Gaziantep     15  2  2 11  11-27   8
-OL,20,F18 Ey~pspor      15  1  1 13   4-40   4
+OL,20,F18 Ey~pspor      16  1  1 14   4-41   4
 OL,21,G
 OL,22,G
 OL,23,T]G      Grekiska ligan f|ljer >>>
@@ -58,27 +58,27 @@ SC,0003
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Grekiska ligan         C 3/8
-OL,2,C12/12FIraklis     - Aris          1-2
-OL,3,G     FLevadiakos  - Asteras       1-1
-OL,4,C13/12FAtromitos   - Olympiakos    1-2
-OL,5,G     FAEK Athen   - Volos         4-0
-OL,6,G     FPAOK        - Panathinaik   1-2
-OL,7,C14/12FKifisia     - OFI Kreta     2-2
-OL,8,C16/12FAtromitos   - AEK Athen     0-3
-OL,9,C19/12GVolos       - Levadiakos
-OL,10,G     GAsteras     - PAOK
-OL,11,G     GKifisia     - Atromitos
-OL,12,C20/12GOlympiakos  - Panetolikos
-OL,13,G     GPanathinaik - Iraklis
-OL,14,G     GOFI Kreta   - Kalamata
-OL,15,G     GAris        - AEK Athen
-OL,16,C23/12GOlympiakos  - AEK Athen
-OL,17,C9/1  GLevadiakos  - OFI Kreta
-OL,18,G     GAEK Athen   - Atromitos
-OL,19,G     GKalamata    - Olympiakos
-OL,20,G     GIraklis     - Volos
-OL,21,C10/1 GAsteras     - Panathinaik
-OL,22,G     GAris        - PAOK
+OL,2,C12/12FLevadiakos  - Asteras       1-1
+OL,3,C13/12FAtromitos   - Olympiakos    1-2
+OL,4,G     FAEK Athen   - Volos         4-0
+OL,5,G     FPAOK        - Panathinaik   1-2
+OL,6,C14/12FKifisia     - OFI Kreta     2-2
+OL,7,C16/12FAtromitos   - AEK Athen     0-3
+OL,8,C19/12GVolos       - Levadiakos
+OL,9,G     GAsteras     - PAOK
+OL,10,G     GKifisia     - Atromitos
+OL,11,C20/12GOlympiakos  - Panetolikos
+OL,12,G     GPanathinaik - Iraklis
+OL,13,G     GOFI Kreta   - Kalamata
+OL,14,G     GAris        - AEK Athen
+OL,15,C23/12GOlympiakos  - AEK Athen
+OL,16,C9/1  GLevadiakos  - OFI Kreta
+OL,17,G     GAEK Athen   - Atromitos
+OL,18,G     GKalamata    - Olympiakos
+OL,19,G     GIraklis     - Volos
+OL,20,C10/1 GAsteras     - Panathinaik
+OL,21,G     GAris        - PAOK
+OL,22,G     GPanetolikos - Kifisia
 OL,23,T]G          Tabell f|ljer >>>
 PN,34104
 SC,0004
@@ -166,27 +166,27 @@ SC,0007
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 7/8
-OL,2,C5/12 FAberdeen    - Dundee U      1-2
-OL,3,G     FSt Mirren   - Hearts        0-5
-OL,4,C7/12 FHibernian   - Rangers       1-2
-OL,5,C12/12FDundee U    - St Mirren     0-2
-OL,6,G     FFalkirk     - Aberdeen      0-0
-OL,7,G     FKilmarnock  - Dundee FC     3-1
-OL,8,C13/12FHearts      - Motherwell    3-0
-OL,9,C19/12GDundee U    - Kilmarnock
-OL,10,G     GHibernian   - St. Johnsto
-OL,11,G     GMotherwell  - Dundee FC
-OL,12,G     GSt Mirren   - Falkirk
-OL,13,C20/12GAberdeen    - Celtic
-OL,14,G     GRangers     - Hearts
-OL,15,C26/12GCeltic      - Motherwell
-OL,16,G     GDundee FC   - St Mirren
-OL,17,G     GFalkirk     - Dundee U
-OL,18,G     GSt. Johnsto - Aberdeen
-OL,19,G     GKilmarnock  - Rangers
-OL,20,C27/12GHearts      - Hibernian
-OL,21,C30/12GAberdeen    - Motherwell
-OL,22,G     GDundee U    - Celtic
+OL,2,C12/12FFalkirk     - Aberdeen      0-0
+OL,3,G     FDundee U    - St Mirren     0-2
+OL,4,C13/12FHearts      - Motherwell    3-0
+OL,5,C19/12GDundee U    - Kilmarnock
+OL,6,G     GHibernian   - St. Johnsto
+OL,7,G     GMotherwell  - Dundee FC
+OL,8,G     GSt Mirren   - Falkirk
+OL,9,C20/12GAberdeen    - Celtic
+OL,10,G     GRangers     - Hearts
+OL,11,C26/12GCeltic      - Motherwell
+OL,12,G     GDundee FC   - St Mirren
+OL,13,G     GFalkirk     - Dundee U
+OL,14,G     GSt. Johnsto - Aberdeen
+OL,15,G     GKilmarnock  - Rangers
+OL,16,C27/12GHearts      - Hibernian
+OL,17,C30/12GAberdeen    - Motherwell
+OL,18,G     GDundee U    - Celtic
+OL,19,G     GHibernian   - St Mirren
+OL,20,G     GKilmarnock  - Falkirk
+OL,21,G     GRangers     - Dundee FC
+OL,22,G     GSt. Johnsto - Hearts
 OL,23,T]G          Tabell f|ljer >>>
 PN,34108
 SC,0008

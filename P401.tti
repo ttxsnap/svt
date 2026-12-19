@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r l|rdag
+OL,1,        Tp}t      CPrognos f|r s|ndag
 OL,2,C     ^Tz4     S##################
-OL,3,^     Thu _TjGMest mulet. Tidvis
-OL,4,^     Tz     Gsn| i inlandet. Vid
-OL,5,^    T 5    Gkusten n}got regn,
-OL,6,^    Tj'     Grisk f|r halka. 0-12
-OL,7,^   T`5      Gminusgr, vid kusten
-OL,8,^   Tz5      Gn}gon plusgrad.
-OL,9,^  WhT!      G
-OL,10,^ W`~'   _WjGMulet. Tidvis sn| i
-OL,11,^ Wj?!        Gv{ster, regn/bl|tsn|
-OL,12,^ Wj          Gi |ster. Risk f|r
-OL,13,^ Q*W          Gishalka, s{rskilt i
-OL,14,^ Q W          Gkustlandet. -4 till
-OL,15,^ Qj|0        G+4 grader.
-OL,16,^ Qz        G
-OL,17,^ Q7    _QjGMulet. Tidvis regn
-OL,18,^SjQ'         Gp} vissa h}ll, sn| i
-OL,19,^S"  `       Gnv. -1 till +4 gr.
+OL,3,^     Thu _TjGMest mulet och
+OL,4,^     Tz     Guppeh}ll. I fj{llen
+OL,5,^    T 5    Gtidvis klart v{der.
+OL,6,^    Tj'     G0-5 minusgrader.
+OL,7,^   T`5      G
+OL,8,^   Tz5  _WjGMest mulet.Till en
+OL,9,^  WhT!      Gb|rjan delvis klart
+OL,10,^ W`~'       Gi J{mtlandsfj{llen.
+OL,11,^ Wj?!        GSenare sn| fr}n
+OL,12,^ Wj          Gsydv{st. -4 till +2
+OL,13,^ Q*W          Ggrader.
+OL,14,^ Q W          G
+OL,15,^ Qj|0    _QjGMest mulet. Till
+OL,16,^ Qz        Geftermiddagen drar
+OL,17,^ Q7        Gdet in sn| och regn
+OL,18,^SjQ'         Gfr}n v{ster. 0 till
+OL,19,^S"  `       G+4 grader.
 OL,20,^ So7         G
-OL,21,^ S*55 !   _SjGMulet. Passerande
-OL,22,^  S/%!         Gregn i |ster fr{mst.
-OL,23,^  Sj5            GOmkring 5 plusgr.
+OL,21,^ S*55 !   _SjGRegn drar in fr}n
+OL,22,^  S/%!         Gv{ster. 2-6 plusgr.
+OL,23,^  Sj5            G

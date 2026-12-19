@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan Norra     C 1/6
 OL,2,G
-OL,3,C13/12FVallentuna - Lindl|ven   4-6
-OL,4,G     FSurahammar - V{sby       2-5
-OL,5,C18/12FKalix      - Pite}       1-5
-OL,6,G     FVallentuna - Borl{nge    3-4
-OL,7,G     FNorrt{lje  - V{sby       2-4
-OL,8,G     FKiruna     - Aspl|ven    4-1
-OL,9,G     FLindl|ven  - Sundsvall   5-6C STR
-OL,10,G     FSollentuna - Enk|ping    1-11
-OL,11,G     FJ{rf{lla   - Surahammar  4-2
-OL,12,G     FStr|msbro  - Wings      10-0
-OL,13,C19/12G\rnsk|ldsv - Boden
-OL,14,GG     Hudiksvall - Str|msbro
-OL,15,C27/12GBoden      - Pite}
-OL,16,C28/12GNorrt{lje  - Str|msbro
-OL,17,GG     Sollentuna - Vallentuna
-OL,18,GG     Sundsvall  - Hudiksvall
-OL,19,GG     Wings      - V{sby
-OL,20,C29/12GPite}      - Boden
-OL,21,GG     Aspl|ven   - \rnsk|ldsv
-OL,22,C30/12GV{sby      - Wings
+OL,3,C18/12FKalix      - Pite}       1-5
+OL,4,G     FVallentuna - Borl{nge    3-4
+OL,5,G     FNorrt{lje  - V{sby       2-4
+OL,6,G     FKiruna     - Aspl|ven    4-1
+OL,7,G     FLindl|ven  - Sundsvall   5-6C STR
+OL,8,G     FSollentuna - Enk|ping    1-11
+OL,9,G     FJ{rf{lla   - Surahammar  4-2
+OL,10,G     FStr|msbro  - Wings      10-0
+OL,11,C19/12G\rnsk|ldsv - Boden
+OL,12,GG     Hudiksvall - Str|msbro
+OL,13,C27/12GBoden      - Pite}
+OL,14,C28/12GNorrt{lje  - Str|msbro
+OL,15,GG     Sollentuna - Vallentuna
+OL,16,GG     Sundsvall  - Hudiksvall
+OL,17,GG     Wings      - V{sby
+OL,18,C29/12GPite}      - Boden
+OL,19,GG     Aspl|ven   - \rnsk|ldsv
+OL,20,C30/12GV{sby      - Wings
+OL,21,GG     J{rf{lla   - Enk|ping
+OL,22,GG     Vallentuna - Sollentuna
 OL,23,T]G          Tabell f|ljer >>>
 PN,36402
 SC,0002
@@ -59,26 +59,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Hockeyettan S|dra     C 3/6
 OL,2,G
-OL,3,C16/12FNyk|ping   - Mariestad   2-6
-OL,4,G     FMj|lby     - Kung{lv     3-2C  SD
-OL,5,G     FTingsryd   - Boro/Vetla  6-1
-OL,6,C17/12FTyringe    - Karlskrona  1-8
-OL,7,C18/12FGrums      - Hanviken    4-0
-OL,8,G     FTran}s     - Halmstad    3-6
-OL,9,G     FGr{storp   - Tingsryd    1-4
-OL,10,G     FM|rrum     - Troja-Ljun  2-5
-OL,11,G     FV{stervik  - Vita H{ste  3-6
-OL,12,G     FMariestad  - Dalen       1-5
-OL,13,C19/12GHuddinge   - Nyk|ping
-OL,14,GG     Bor}s      - Mj|lby
-OL,15,C28/12GHanviken   - Huddinge
-OL,16,GG     Nyk|ping   - Vita H{ste
-OL,17,GG     Halmstad   - Troja-Ljun
-OL,18,GG     Mj|lby     - Tran}s
-OL,19,GG     Bor}s      - Dalen
-OL,20,GG     Kung{lv    - Grums
-OL,21,GG     Tyringe    - Tingsryd
-OL,22,GG     Boro/Vetla - V{stervik
+OL,3,C16/12FMj|lby     - Kung{lv     3-2C  SD
+OL,4,C17/12FTyringe    - Karlskrona  1-8
+OL,5,C18/12FGrums      - Hanviken    4-0
+OL,6,G     FTran}s     - Halmstad    3-6
+OL,7,G     FGr{storp   - Tingsryd    1-4
+OL,8,G     FM|rrum     - Troja-Ljun  2-5
+OL,9,G     FV{stervik  - Vita H{ste  3-6
+OL,10,G     FMariestad  - Dalen       1-5
+OL,11,C19/12GHuddinge   - Nyk|ping
+OL,12,GG     Bor}s      - Mj|lby
+OL,13,C28/12GHanviken   - Huddinge
+OL,14,GG     Nyk|ping   - Vita H{ste
+OL,15,GG     Halmstad   - Troja-Ljun
+OL,16,GG     Mj|lby     - Tran}s
+OL,17,GG     Bor}s      - Dalen
+OL,18,GG     Kung{lv    - Grums
+OL,19,GG     Tyringe    - Tingsryd
+OL,20,GG     Boro/Vetla - V{stervik
+OL,21,GG     Karlskrona - M|rrum
+OL,22,GG     Mariestad  - Gr{storp
 OL,23,T]G          Tabell f|ljer >>>
 PN,36404
 SC,0004
@@ -113,25 +113,25 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Finl{ndska ligan      C 5/6
 OL,2,G
-OL,3,C17/12FK{rp{t     - K-Espoo     2-3C  SD
-OL,4,G     FIlves      - KooKoo      0-3
-OL,5,C18/12FSaiPa      - HPK         4-0
-OL,6,G     FPelicans   - TPS ]bo     2-1
-OL,7,G     FJYP Jyv{sk - [ss{t       3-0
-OL,8,G     FJukurit    - Jokerit     4-5
-OL,9,G     FIFK Helsin - Lukko       5-4
-OL,10,G     FTappara    - KalPa       1-2C  SD
-OL,11,C19/12GHPK        - IFK Helsin
-OL,12,GG     KooKoo     - Pelicans
-OL,13,GG     Lukko      - Ilves
-OL,14,GG     Sport      - K{rp{t
-OL,15,GG     [ss{t      - K-Espoo
-OL,16,GG     KalPa      - Tappara
-OL,17,C20/12GJokerit    - SaiPa
-OL,18,C21/12GTPS ]bo    - K{rp{t
-OL,19,GG     Sport      - Tappara
-OL,20,C26/12GKalPa      - IFK Helsin
-OL,21,GG     Jokerit    - HPK
+OL,3,C18/12FSaiPa      - HPK         4-0
+OL,4,G     FTappara    - KalPa       1-2C  SD
+OL,5,C19/12GHPK        - IFK Helsin
+OL,6,GG     KooKoo     - Pelicans
+OL,7,GG     Lukko      - Ilves
+OL,8,GG     Sport      - K{rp{t
+OL,9,GG     [ss{t      - K-Espoo
+OL,10,GG     KalPa      - Tappara
+OL,11,C20/12GJokerit    - SaiPa
+OL,12,C21/12GTPS ]bo    - K{rp{t
+OL,13,GG     Sport      - Tappara
+OL,14,C26/12GKalPa      - IFK Helsin
+OL,15,GG     Jokerit    - HPK
+OL,16,GG     Jukurit    - SaiPa
+OL,17,GG     K-Espoo    - Pelicans
+OL,18,GG     K{rp{t     - JYP Jyv{sk
+OL,19,GG     Sport      - Lukko
+OL,20,GG     Tappara    - KooKoo
+OL,21,GG     TPS ]bo    - [ss{t
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
 PN,36406

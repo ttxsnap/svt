@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BFotboll Premier League
-OL,3,GBrentford    - Newcastle    X - XB13:30
-OL,4,GBournemouth  - Coventry     X - XB16:00
-OL,5,GLeeds        - Fulham       X - XB16:00
-OL,6,GMan City     - Hull         X - XB16:00
+OL,3,FBrentford    - Newcastle            1-4
+OL,4,GBournemouth  - Coventry     1 - 0B16:00
+OL,5,GLeeds        - Fulham       0 - 0B16:00
+OL,6,GMan City     - Hull         1 - 0B16:00
 OL,7,GLiverpool    - Tottenham    X - XB18:30
 OL,8,BFotboll Serie A
-OL,9,GSassuolo     - Parma        X - XB15:00
+OL,9,FSassuolo     - Parma                4-1
 OL,10,GMilan        - Como         X - XB18:00
 OL,11,GRoma         - Juventus     X - XB20:45
 OL,12,BFotboll LaLiga
-OL,13,GSevilla      - Santander    X - XB14:00
-OL,14,GValencia     - Espanyol     X - XB16:15
+OL,13,FSevilla      - Santander            4-0
+OL,14,GValencia     - Espanyol     0 - 2B16:15
 OL,15,GOsasuna      - Villarreal   X - XB18:30
 OL,16,GBarcelona    - Sociedad     X - XB21:00
 OL,17,BFotboll Bundesliga
-OL,18,GAugsburg     - Paderborn    X - XB15:30
-OL,19,GLeverkusen   - Frankfurt    X - XB15:30
-OL,20,GElversberg   - Hamburg      X - XB15:30
-OL,21,GMainz        - K|ln         X - XB15:30
+OL,18,GAugsburg     - Paderborn    3 - 1B15:30
+OL,19,GLeverkusen   - Frankfurt    1 - 0B15:30
+OL,20,GElversberg   - Hamburg      1 - 1B15:30
+OL,21,GMainz        - K|ln         2 - 2B15:30
 OL,22,GRB Leipzig   - Dortmund     X - XB18:30
 OL,23,T]G M}lserviceindex 376 * Resultat 330

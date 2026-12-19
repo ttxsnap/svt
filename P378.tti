@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BBandy Elitserien damer
-OL,3,GVilla Lid - M|lndal   X - XC(X-X)B14:00
-OL,4,GUppsala   - Sandviken X - XC(X-X)B15:00
-OL,5,GHammarby  - Skir|     X - XC(X-X)B16:00
+OL,3,FVilla Lidk|p - M|lndal       10-3C(5-1)
+OL,4,FUppsala      - Sandviken      2-4C(0-3)
+OL,5,GHammarby  - Skir|     2 - 0C(2-0)B16:00
 OL,6,BBasket SBL damer
-OL,7,GBrahe        - Eos Lund     X - XB14:00
-OL,8,C(X-X,X-X,X-X,X-X)
-OL,9,GOnsala       - Alvik        X - XB16:00
-OL,10,C(X-X,X-X,X-X,X-X)
+OL,7,FBrahe        - Eos Lund           72-79
+OL,8,C(17-18,29-20,5-24,21-17)
+OL,9,GOnsala      - Alvik       54 - 45B16:00
+OL,10,C(23-18,22-17,9-10,X-X)
 OL,11,BBasket SBL
-OL,12,GSloga Uppsal - Lule}        X - XB17:04
-OL,13,C(X-X,X-X,X-X,X-X)
+OL,12,GSloga Uppsa - Lule}        2 - 0 B17:04
+OL,13,C(2-0,X-X,X-X,X-X)
 OL,14,BIshockey SDHL
-OL,15,GBryn{s       - F{rjestad    X - XB11:30
-OL,16,C(X-X,X-X,X-X)
-OL,17,GSkellefte}   - Modo         X - XB15:00
-OL,18,C(X-X,X-X,X-X)
+OL,15,FBryn{s       - F{rjestad            4-5
+OL,16,C(1-1,2-1,1-2,0-1)
+OL,17,GSkellefte}   - Modo         1 - 1B15:00
+OL,18,C(0-1,0-0,1-0,0-0)
 OL,19,BInnebandy SSL
-OL,20,GVisby        - Dalen        X - XB17:00
-OL,21,C(X-X,X-X,X-X)
+OL,20,GVisby        - Dalen        0 - 0B17:00
+OL,21,C(0-0,X-X,X-X)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

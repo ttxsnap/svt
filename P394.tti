@@ -1,24 +1,52 @@
 DE,SVT1 HD
-PN,39400
-SC,0000
+PN,39401
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BInnebandy SSL
-OL,4,GLund         - Mullsj|      X - XB13:00
+OL,4,FLund             - Mullsj|          4-9
+OL,5,C(1-4,1-2,2-3)
+OL,6,CJalovy 7.03        Liberg 0.41
+OL,7,CJalovy 30.41       Palmqvist 3.34
+OL,8,CAndersson 40.19    Nilsen 15.37
+OL,9,CNilsson 53.19      Vibring Lind 17.16
+OL,10,C                   H{gglund 24.38
+OL,11,C                   Andersson Ca 30.06
+OL,12,C                   Vibring Lind 42.46
+OL,13,C                   Andersson Ca 46.16
+OL,14,C                   Liberg 56.16
+OL,15,G
+OL,16,GVisby        - Dalen        0 - 0B17:00
+OL,17,C(0-0,X-X,X-X)
+OL,18,G
+OL,19,GAIK          - Storvreta    0 - 0B17:00
+OL,20,C(0-0,X-X,X-X)
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39402
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BInnebandy SSL
+OL,4,GKalmarsund   - J|nk|ping    X - XB17:30
 OL,5,C(X-X,X-X,X-X)
 OL,6,G
-OL,7,GVisby        - Dalen        X - XB17:00
+OL,7,GV{xj|        - Link|ping    X - XB18:00
 OL,8,C(X-X,X-X,X-X)
 OL,9,G
-OL,10,GAIK          - Storvreta    X - XB17:00
-OL,11,C(X-X,X-X,X-X)
+OL,10,G
+OL,11,G
 OL,12,G
-OL,13,GKalmarsund   - J|nk|ping    X - XB17:30
-OL,14,C(X-X,X-X,X-X)
+OL,13,G
+OL,14,G
 OL,15,G
-OL,16,GV{xj|        - Link|ping    X - XB18:00
-OL,17,C(X-X,X-X,X-X)
+OL,16,G
+OL,17,G
 OL,18,G
 OL,19,G
 OL,20,G
