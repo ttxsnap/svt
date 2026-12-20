@@ -3,80 +3,53 @@ PN,60901
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GMSVT1 M}ndag 21/12GGGGGGGGGGGGG1(3)
+OL,1,D]GMSVT1 Tisdag 22/12GGGGGGGGGGGGG1(2)
 OL,2,
-OL,3,G06.00BSverige Live - julspecial
+OL,3,G06.00BP} sp}retCHDFT 199
 OL,4,G07.00BMorgonstudionFT 199
 OL,5,G07.15BJulkalendern 2026: Den
 OL,6,BBBBBBBofrivillige tomtenCHDFT 199
 OL,7,G07.29BMorgonstudionFT 199
-OL,8,G10.00BS{songsstart: Hemmagympa med
-OL,9,BBBBBBBSofiaCHDFT 199
-OL,10,G10.20BJulkalendern 2026: Den
-OL,11,BBBBBBBofrivillige tomten - teckenspr}k
-OL,12,CCCCCCCHDFT 199
-OL,13,G10.35BSportspegelnCHDFT 199
-OL,14,G11.05BS{songsstart: Utan filter -
-OL,15,BBBBBBBl{ngdlandslaget mot VMCHDFT 199
-OL,16,G11.25BLandet runtCHDFT 199
-OL,17,G11.55BKulturfr}gan KontrapunktCHDFT 199
-OL,18,G12.45BTrevlig julhelgCHDFT 199
-OL,19,G13.00BP} sp}retCHDFT 199
-OL,20,G14.00BSverige Live - julspecial
-OL,21,G15.00BDet sitter i v{ggarnaCHDFT 199
-OL,22,G16.00BCarolaCHDFT 199
+OL,8,G10.00BHemmagympa med SofiaCHDFT 199
+OL,9,G10.20BJulkalendern 2026: Den
+OL,10,BBBBBBBofrivillige tomten - teckenspr}k
+OL,11,CCCCCCCHDFT 199
+OL,12,G10.35BHj{lp, vi har k|pt en bondg}rd! -
+OL,13,BBBBBBBandra julenCHDFT 199
+OL,14,G11.35BBj|rnzone 2.0CHDFT 199
+OL,15,G12.35BV}r {lskade l}tskatt: Veronica
+OL,16,BBBBBBBMaggio specialCHDFT 199
+OL,17,G13.25BCarolaCHDFT 199
+OL,18,G14.25BRoxette live in Sydney 1991CHD
+OL,19,FFFFFFFT 199
+OL,20,G15.25BMatin`: PaddingtonCHDFT 199
+OL,21,G17.00BAlan och Amandas spanska juldr|m
+OL,22,CCCCCCCHD
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,60902
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GMSVT1 M}ndag 21/12GGGGGGGGGGGGG2(3)
+OL,1,D]GMSVT1 Tisdag 22/12GGGGGGGGGGGGG2(2)
 OL,2,
-OL,3,G17.00BHj{lp, vi har k|pt en bondg}rd! -
-OL,4,BBBBBBBandra julenCHDFT 199
-OL,5,G18.00BRapportFT 199
-OL,6,G18.14BLokala nyheterFT 199
-OL,7,G18.24BKulturnyheternaFT 199
-OL,8,G18.34BSportnyttCHDFT 199
-OL,9,G18.40BGodare jul med...CHDFT 199
-OL,10,G18.45BJulkalendern 2026: Den
-OL,11,BBBBBBBofrivillige tomtenCHDFT 199
-OL,12,G19.00BTrevlig julhelgCHDFT 199
-OL,13,G19.15BGodare jul med...CHDFT 199
-OL,14,G19.30BRapportFT 199
-OL,15,G19.55BLokala nyheterFT 199
-OL,16,G20.00BAllt f|r SverigeCHDFT 199
-OL,17,G20.45BV}r {lskade l}tskatt: Veronica
-OL,18,BBBBBBBMaggio specialCHDFT 199
-OL,19,G21.35BEllen och Bengts husCHDFT 199
-OL,20,G21.50BLokala nyheterFT 199
-OL,21,G22.00BRapportFT 199
-OL,22,G22.05BDen tiden p} }retCHD
-OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
-PN,60903
-SC,0003
-PS,8100
-CT,8,T
-OL,1,D]GMSVT1 M}ndag 21/12GGGGGGGGGGGGG3(3)
-OL,2,
-OL,3,G23.45-00.30BDNA-sp}ret: Dubbelmordet i
-OL,4,BBBBBBBBratt}sCHDFT 199
-OL,5,G05.00-06.00BDet sitter i v{ggarnaCHD
-OL,6,FFFFFFFT 199
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,3,G18.00BRapportFT 199
+OL,4,G18.14BLokala nyheterFT 199
+OL,5,G18.24BKulturnyheternaFT 199
+OL,6,G18.34BSportnyttCHDFT 199
+OL,7,G18.40BGodare jul med...CHDFT 199
+OL,8,G18.45BJulkalendern 2026: Den
+OL,9,BBBBBBBofrivillige tomtenCHDFT 199
+OL,10,G19.00BTrevlig julhelgCHDFT 199
+OL,11,G19.20BJespers bakskolaCHDFT 199
+OL,12,G19.30BRapportFT 199
+OL,13,G19.55BLokala nyheterFT 199
+OL,14,G20.00B]ret med kungafamiljen 2026CHD
+OL,15,FFFFFFFT 199
+OL,16,G21.00BS{songsstart: Barnmorskan i East
+OL,17,BBBBBBBEnd - julspecialCHD
+OL,18,G22.00BLokala nyheterFT 199
+OL,19,G22.10BRapportFT 199
+OL,20,G22.15-00.20BRed oneCHD
+OL,21,G04.55-06.00BD{r ingen skulle tro att
+OL,22,BBBBBBBn}gon kunde bo - julspecialCHD
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700

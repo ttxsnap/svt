@@ -1,71 +1,16 @@
 DE,SVT1 HD
-PN,39701
-SC,0001
+PN,39700
+SC,0000
 PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 1/3
+OL,1,G
 OL,2,G
-OL,3,BFotboll LaLiga
-OL,4,FSevilla          - Santander        4-0
-OL,5,CUre 14
-OL,6,CVargas 34
-OL,7,CKochorashvili 83
-OL,8,CScuri 90
-OL,9,G
-OL,10,FValencia         - Espanyol         0-2
-OL,11,C                   Fernandez 9
-OL,12,C                   Copete 45+1 sjm
-OL,13,G
-OL,14,FOsasuna          - Villarreal       1-3
-OL,15,COroz 5             Romero 8
-OL,16,AUtv: Boyomo 45+5  CMikautadze 31
-OL,17,C                   Mikautadze 35
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G M}lserviceindex 376 * Resultat 330
-PN,39702
-SC,0002
-PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 2/3
-OL,2,G
-OL,3,BFotboll LaLiga
-OL,4,FBarcelona        - Sociedad         3-0
-OL,5,CRaphinha 1
-OL,6,CRaphinha 5
-OL,7,AUtv: Martin 38
-OL,8,CCancelo 51
-OL,9,G
-OL,10,BFotboll Bundesliga
-OL,11,FAugsburg         - Paderborn        3-2
-OL,12,CGregoritsch 62     Tigges 20
-OL,13,Cter Horst 71 sjm   Pieringer 82
-OL,14,CClaude-Maurice 75 AUtv: Marino 85
-OL,15,G
-OL,16,FLeverkusen       - Frankfurt        4-1
-OL,17,CMoreira 11        AUtv: Baum 63
-OL,18,CSchick 83 str      Pimpong 90
-OL,19,CMoreira 88
-OL,20,CTella 90+2
-OL,21,G
-OL,22,G
-OL,23,T]G M}lserviceindex 376 * Resultat 330
-PN,39703
-SC,0003
-PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 3/3
-OL,2,G
-OL,3,BFotboll Bundesliga
-OL,4,FElversberg       - Hamburg          1-1
-OL,5,COnyeka 52          Gr|nb{k 49
+OL,3,G
+OL,4,G
+OL,5,G
 OL,6,G
-OL,7,FMainz            - K|ln             2-2
-OL,8,CTietz 4            El Mala 21
-OL,9,CPosch 11           Sebulonsen 65
+OL,7,G
+OL,8,G
+OL,9,G
 OL,10,G
 OL,11,G
 OL,12,G

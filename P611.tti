@@ -3,157 +3,130 @@ PN,61101
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG1(6)
+OL,1,D]GMSVT Barn S|ndag 20/12GGGGGGGGG1(5)
 OL,2,
 OL,3,G06.00BGreta GrisCHDFT 199
 OL,4,G06.05BDaniel Tigers kvarterCHDFT 199
 OL,5,G06.20BBiet MayaFT 199
 OL,6,G06.30BCharlie och LolaFT 199
 OL,7,G06.40BOctonauternaCHDFT 199
-OL,8,G06.55BFamiljen RobertssonCHDFT 199
-OL,9,G07.05BF}ret ShaunFT 199
-OL,10,G07.10BBlueyCHDFT 199
-OL,11,G07.20BGreta GrisCHDFT 199
-OL,12,G07.25BIsadora MoonCHDFT 199
-OL,13,G07.35BArielCHDFT 199
-OL,14,G07.55BRubble & CrewCHDFT 199
-OL,15,G08.10BFarmarliganCHDFT 199
-OL,16,G08.20BSmurfarnaCHDFT 199
-OL,17,G08.30BPAW PatrolCHDFT 199
-OL,18,G08.45BJulkalendern 2026: Den
-OL,19,BBBBBBBofrivillige tomtenCHDFT 199
-OL,20,G08.55BJulkalendern 2026: Luck|ppningen
-OL,21,CCCCCCCHDFT 199
+OL,8,G07.00BF}ret ShaunFT 199
+OL,9,G07.05BBlueyCHDFT 199
+OL,10,G07.10BGreta GrisCHDFT 199
+OL,11,G07.15BIsadora MoonCHDFT 199
+OL,12,G07.30BLenas g}rdCHDFT 199
+OL,13,G07.35BPettson och Findus p} nya {ventyr
+OL,14,CCCCCCCHDFT 199
+OL,15,G07.45BMadagaskar: Liten och vildCHD
+OL,16,FFFFFFFT 199
+OL,17,G08.10BBlueyCHDFT 199
+OL,18,G08.15BHeja! Heja! Billy BilssonCHD
+OL,19,FFFFFFFT 199
+OL,20,G08.25BHej JyckeCHDFT 199
+OL,21,G08.30BSmurfarnaCHDFT 199
 OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61102
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG2(6)
+OL,1,D]GMSVT Barn S|ndag 20/12GGGGGGGGG2(5)
 OL,2,
-OL,3,G09.00BSpidey och hans fantastiska
-OL,4,BBBBBBBv{nnerCHDFT 199
-OL,5,G09.25BTrollstopiaCHDFT 199
-OL,6,G09.35BCleo l|ser falletCHDFT 199
-OL,7,G10.00BDjupetCHDFT 199
-OL,8,G10.20BL}narnaCHDFT 199
-OL,9,G10.35BRanchenCHDFT 199
-OL,10,G10.55BM{sterliga monsterbarnCHDFT 199
-OL,11,G11.05BGumballs fantastiska v{rldFT 199
-OL,12,G11.30BZorro - legenden f|dsCHDFT 199
-OL,13,G11.50BH}let i h{ckenCHDFT 199
-OL,14,G12.00BDen ostoppbara gula yetinCHD
-OL,15,FFFFFFFT 199
-OL,16,G12.10BHeidiCHDFT 199
-OL,17,G12.40BMusifanternas julCHDFT 199
-OL,18,G13.05BDjur som f|r{ndrar v{rlden -
-OL,19,BBBBBBBteckenspr}kstolkatCURCHD
-OL,20,G13.15BJulkalendern 2026: Den
-OL,21,BBBBBBBofrivillige tomtenCHDFT 199
-OL,22,G
+OL,3,G08.45BJulkalendern 2026: Den
+OL,4,BBBBBBBofrivillige tomtenCHDFT 199
+OL,5,G08.55BJulkalendern 2026: Luck|ppningen
+OL,6,CCCCCCCHDFT 199
+OL,7,G09.00BSpidey och hans fantastiska
+OL,8,BBBBBBBv{nnerCHDFT 199
+OL,9,G09.25BTrollstopiaCHDFT 199
+OL,10,G09.35BCleo l|ser falletCHDFT 199
+OL,11,G10.00BDjupetCHDFT 199
+OL,12,G10.20BL}narnaCHDFT 199
+OL,13,G10.30BRanchenCHDFT 199
+OL,14,G10.55BM{sterliga monsterbarnCHDFT 199
+OL,15,G11.05BGumballs fantastiska v{rldFT 199
+OL,16,G11.30BZorro - legenden f|dsCHDFT 199
+OL,17,G11.50BH}let i h{ckenCHDFT 199
+OL,18,G11.55BDen ostoppbara gula yetinCHD
+OL,19,FFFFFFFT 199
+OL,20,G12.10B[ppelbergaCHDFT 199
+OL,21,G12.15BSupermuntra magiska skogenCHD
+OL,22,FFFFFFFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61103
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG3(6)
+OL,1,D]GMSVT Barn S|ndag 20/12GGGGGGGGG3(5)
 OL,2,
-OL,3,G13.30BLill-Robbi dr|mmer (jiddisch)CHD
-OL,4,FFFFFFFT 199
-OL,5,G13.35BLill-Robbi dr|mmer (jiddisch)CHD
-OL,6,FFFFFFFT 199
-OL,7,G13.40BLill-Robbi dr|mmer (jiddisch)CHD
-OL,8,FFFFFFFT 199
-OL,9,G13.45BLill-Robbi dr|mmer (samiska)CHD
-OL,10,FFFFFFFT 199
-OL,11,G13.50BLill-Robbi dr|mmer (samiska)CHD
-OL,12,FFFFFFFT 199
-OL,13,G13.55BLill-Robbi dr|mmer (samiska)CHD
-OL,14,FFFFFFFT 199
-OL,15,G14.00BMatte med Mat och TeCURCHD
-OL,16,G14.10BZuff i naturenCURCHD
-OL,17,G14.15BDjuren p} Djuris 1, 2, 3 -
-OL,18,BBBBBBBteckenspr}kstolkatCURCHD
-OL,19,G14.20BHumlan Djojj - teckenspr}kstolkat
-OL,20,CCCCCCCURCHD
-OL,21,G14.25BHumlan Djojj - teckenspr}kstolkat
-OL,22,CCCCCCCURCHD
+OL,3,G12.25BKarlas kalasklassCHDFT 199
+OL,4,G12.35BDe tre musket|rernaCHDFT 199
+OL,5,G12.45BKotteCHDFT 199
+OL,6,G13.15BJulkalendern 2026: Den
+OL,7,BBBBBBBofrivillige tomtenCHDFT 199
+OL,8,G13.30BLill-Robbi dr|mmer (finska)CHD
+OL,9,FFFFFFFT 199
+OL,10,G13.35BLill-Robbi dr|mmer (finska)CHD
+OL,11,FFFFFFFT 199
+OL,12,G13.40BLill-Robbi dr|mmer (finska)CHD
+OL,13,FFFFFFFT 199
+OL,14,G13.45BBandet (me{nkieli)CHDFT 199
+OL,15,G14.00BDock'n'roll - syntolkatCURCHD
+OL,16,G14.10BM} bra-tv - syntolkatCURCHD
+OL,17,G14.20BUtr{knad - syntolkatCURCHD
+OL,18,G14.40BTheodosiaCHDFT 199
+OL,19,G15.05BSoptippen - livet efter Tracy
+OL,20,BBBBBBBBeakerCHDFT 199
+OL,21,G15.30BPinsamheterCHDFT 199
+OL,22,G15.55BF|rstakedjanCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61104
 SC,0004
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG4(6)
+OL,1,D]GMSVT Barn S|ndag 20/12GGGGGGGGG4(5)
 OL,2,
-OL,3,G14.30BLokes hemlighet -
-OL,4,BBBBBBBteckenspr}kstolkatCURCHD
-OL,5,G14.45BTheodosiaCHDFT 199
-OL,6,G15.05BSoptippen - livet efter Tracy
-OL,7,BBBBBBBBeakerCHDFT 199
-OL,8,G15.35BPinsamheterCHDFT 199
-OL,9,G16.00BF|rstakedjanCHDFT 199
-OL,10,G16.20BHotell TransylvanienCHDFT 199
-OL,11,G16.30BRita med WillCHDFT 199
-OL,12,G16.40BEtt fall f|r KLUROCHDFT 199
-OL,13,G16.50BArielCHDFT 199
-OL,14,G17.15BAstronellaCHDFT 199
-OL,15,G17.25BHeja! Heja! Billy BilssonCHD
-OL,16,FFFFFFFT 199
-OL,17,G17.35BSm} stampisarCHDFT 199
-OL,18,G17.40BGreta GrisCHDFT 199
-OL,19,G17.45BF}ret ShaunFT 199
-OL,20,G17.50BBlueyCHDFT 199
-OL,21,G18.00BF|rsta g}ngenCHDFT 199FL{s 643
-OL,22,G18.05B[ventyrslekCHDFT 199
+OL,3,G16.15BHotell TransylvanienCHDFT 199
+OL,4,G16.30BEtt fall f|r KLUROCHDFT 199
+OL,5,G16.40BAstronellaCHDFT 199
+OL,6,G16.55BRubble & CrewCHDFT 199
+OL,7,G17.05BBluey: SkyltenCHDFT 199
+OL,8,G17.35BHeja! Heja! Billy BilssonCHD
+OL,9,FFFFFFFT 199
+OL,10,G17.40BGreta GrisCHDFT 199
+OL,11,G17.45BF}ret ShaunFT 199
+OL,12,G17.55BBlueyCHDFT 199
+OL,13,G18.00BBolibompa: Draken och
+OL,14,BBBBBBBskattmysterietCHDFT 199FL{s 637
+OL,15,G18.05BVegetasaurierCHDFT 199
+OL,16,G18.10BSuperkaninen SimonCHDFT 199
+OL,17,G18.20BMamma Mu hittar hemCHDFT 199
+OL,18,G18.25BPAW PatrolCHDFT 199FL{s 641
+OL,19,G18.40BSupertatisCHDFT 199
+OL,20,G18.45BJulkalendern 2026: Den
+OL,21,BBBBBBBofrivillige tomtenCHDFT 199
+OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61105
 SC,0005
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG5(6)
+OL,1,D]GMSVT Barn S|ndag 20/12GGGGGGGGG5(5)
 OL,2,
-OL,3,G18.15BBlueyCHDFT 199
-OL,4,G18.25BHej JyckeCHDFT 199FL{s 645
-OL,5,G18.30BKarsten och PetraCHDFT 199
-OL,6,G18.45BJulkalendern 2026: Den
-OL,7,BBBBBBBofrivillige tomtenCHDFT 199
-OL,8,G18.55BJulkalendern 2026: Luck|ppningen
-OL,9,CCCCCCCHDFT 199
-OL,10,G19.00BSpidey och hans fantastiska
-OL,11,BBBBBBBv{nnerCHDFT 199FL{s 647
-OL,12,G19.25BGrizzy och l{mlarnaCHD
-OL,13,G19.30BBackstageCHDFT 199
-OL,14,G19.55-20.00BTv} sm} f}glarCHDFL{s 648
-OL,15,G04.00BOtajmatCHDFT 199
-OL,16,G04.10BOtajmatCHDFT 199
-OL,17,G04.20BStrula2CHDFT 199
-OL,18,G04.30BStrula2CHDFT 199
-OL,19,G04.40-04.50BLizettes vloggCHDFT 199
-OL,20,G04.55BBluey kortfilmerCHDFT 199
-OL,21,G05.00BI dr|mmarnas tr{dg}rdFT 199
-OL,22,G05.25BMolnbebbarnaCHDFT 199
-OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
-PN,61106
-SC,0006
-PS,8100
-CT,8,T
-OL,1,D]GMSVT Barn L|rdag 19/12GGGGGGGGG6(6)
-OL,2,
-OL,3,G05.35BSommarkompisarCHDFT 199
-OL,4,G05.45BHej Anders!CHDFT 199
-OL,5,G05.50-06.00BHej JyckeCHDFT 199
-OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
+OL,3,G18.55BJulkalendern 2026: Luck|ppningen
+OL,4,CCCCCCCHDFT 199
+OL,5,G19.00BJultomtens l{rlingFT 199FL{s 644
+OL,6,G19.15BDe tre musket|rernaCHDFT 199
+OL,7,G19.25BSupertatisCHDFT 199
+OL,8,G19.35BBackstageCHDFT 199
+OL,9,G19.55-20.00BSealookCHDFL{s 647
+OL,10,G04.00-04.10BLizettes vloggCHDFT 199
+OL,11,G04.55BBluey kortfilmerCHDFT 199
+OL,12,G05.00BI dr|mmarnas tr{dg}rdFT 199
+OL,13,G05.25BMolnbebbarnaCHDFT 199
+OL,14,G05.35BLu och sm}krypsg{ngetCHDFT 199
+OL,15,G05.45BHej Anders!CHDFT 199
+OL,16,G05.50-06.00BHej JyckeCHDFT 199
 OL,17,G
 OL,18,G
 OL,19,G

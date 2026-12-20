@@ -1,18 +1,46 @@
 DE,SVT1 HD
-PN,64300
-SC,0000
+PN,64301
+SC,0001
 PS,8100
-OL,1,D]GSVT Barn kl 18.00-18.05
-OL,2,G
-OL,3,BMBBBBBBBBBBBBBF|rsta g}ngen
+CT,8,T
+OL,1,D]GSVT1 kl 19.00-19.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBBBBSportspegeln
 OL,4,
 OL,5,G
-OL,6,GGRonja fyller snart sex }r och vill
-OL,7,GGtrolla f|r kompisarna p} sitt kalas.
-OL,8,GGTrollkarlen Christoffer kommer hem
-OL,9,GGtill Ronja och tillsammans g|r de en
-OL,10,GGtrollerishow f|r f|rsta g}ngen.
-OL,11,GGHD. Textat sidan 199
+OL,6,GGAv de nio guldhj{ltarna som {r kvar i
+OL,7,GGJVM-guldtruppen fr}n f|rra vintern {r
+OL,8,GGkanske den viktigaste i kassen. SVT
+OL,9,GGsport har tr{ffat ishockeym}lvakten
+OL,10,GGLove H{renstam som ger en inblick i
+OL,11,GGhur han kan h}lla lugnet n{r pressen
+OL,12,GG{r som st|rst och minns tillbaka p}
+OL,13,GGden klassiska straffdramat mot
+OL,14,GGFinland. Expert John Klingberg g{star
+OL,15,GGstudion och snackar upp stundande JVM
+OL,16,GGi Kanada. Dessutom tr{ffar vi Anita
+OL,17,GG\stlund, som utsattes f|r fysisk och
+OL,18,GGpsykisk misshandel som barn. N}got
+OL,19,GGsom p}gick parallellt med hennes
+OL,20,GGOS-debut i konst}kning. Efter flera
+OL,21,GG}rs paus {r \stlund nu tillbaka p}
+OL,22,GGisen.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,64302
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT1 kl 19.00-19.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBBBBSportspegeln
+OL,4,
+OL,5,G
+OL,6,CC([ven i SVT1 21/12)
+OL,7,GGHD. Textat sidan 199
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
 OL,12,G
 OL,13,G
 OL,14,G

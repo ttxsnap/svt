@@ -3,25 +3,25 @@ PN,37700
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,BIshockey SHL
-OL,3,FBryn{s       - F{rjestad            4-2
-OL,4,C(1-0,1-0,2-2)
-OL,5,FDjurg}rden   - R|gle                4-2
-OL,6,C(1-0,1-1,2-1)
-OL,7,FHV71         - Fr|lunda             1-0
-OL,8,C(0-0,0-0,0-0,1-0)
-OL,9,FLule}        - V{xj|                4-2
-OL,10,C(0-1,3-0,1-1)
-OL,11,FLink|ping    - \rebro               3-4
-OL,12,C(0-1,0-0,3-2,0-1)
-OL,13,FMalm|        - Skellefte}           0-4
-OL,14,C(0-3,0-0,0-1)
-OL,15,FTimr}        - Bj|rkl|ven           3-6
-OL,16,C(2-0,0-3,1-3)
-OL,17,BBandy Elitserien
-OL,18,FV{ster}s     - Vetlanda      10-3C(3-2)
-OL,19,FFrilles}s    - Tillberga      5-3C(3-1)
-OL,20,BBasket SBL damer
-OL,21,FH|gsbo       - AIK                88-56
-OL,22,C(23-9,25-14,18-21,22-12)
+OL,2,G
+OL,3,BHandboll EM damer bronsmatch
+OL,4,GNorge     - Ungern    X - XC(X-X)B15:15
+OL,5,BHandboll EM damer final
+OL,6,GFrankrike - Tyskland  X - XC(X-X)B18:00
+OL,7,G
+OL,8,BHandboll Handbollsligan
+OL,9,GKarlskron - S{vehof   X - XC(X-X)B16:00
+OL,10,GSk|vde    - \nnered   X - XC(X-X)B16:00
+OL,11,GMalm|     - Hallby    X - XC(X-X)B16:15
+OL,12,GSk}nela   - Helsingbo X - XC(X-X)B16:30
+OL,13,GAlings}s  - Amo       X - XC(X-X)B17:00
+OL,14,GLugi      - Hammarby  X - XC(X-X)B17:00
+OL,15,G
+OL,16,BBandy Elitserien damer
+OL,17,GV{ster}s  - V{nersbor X - XC(X-X)B15:00
+OL,18,G
+OL,19,BIshockey SDHL
+OL,20,GHV71         - Lule}        X - XB13:00
+OL,21,C(X-X,X-X,X-X)
+OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330
