@@ -229,7 +229,7 @@ OL,7,G     FVit Guimara - Alverca       2-1
 OL,8,G     FPorto       - Estr Amador   3-2
 OL,9,C14/12FBenfica     - Braga         3-2
 OL,10,C19/12FAlverca     - Gil Vicente   0-1
-OL,11,G     GArouca      - Casa Pia
+OL,11,G     FArouca      - Casa Pia      1-1
 OL,12,C20/12GNacional    - Moreirense
 OL,13,G     GEstr Amador - Maritimo
 OL,14,G     GSanta Clara - Vit Guimara
@@ -253,7 +253,7 @@ OL,4,G 2 Benfica       14 12  1  1  41-12  37
 OL,5,G 3 Sporting      14  9  3  2  31-15  30
 OL,6,G 4 Santa Clara   14  7  4  3  20-12  25
 OL,7,G 5 Gil Vicente   15  7  3  5  15-14  24
-OL,8,G 6 Arouca        14  6  4  4  16-12  22
+OL,8,G 6 Arouca        15  6  5  4  17-13  23
 OL,9,G 7 Braga         14  6  3  5  19-17  21
 OL,10,G 8 Academico V   14  6  3  5  18-19  21
 OL,11,G 9 Alverca       15  5  3  7  21-21  18
@@ -263,7 +263,7 @@ OL,14,G12 Moreirense    14  4  3  7  17-26  15
 OL,15,G13 Vit Guimaraes 14  3  5  6  14-14  14
 OL,16,G14 Estr Amadora  14  3  5  6  21-26  14
 OL,17,G15 Rio Ave       14  3  3  8  13-27  12
-OL,18,C16 Casa Pia      14  2  4  8   9-24  10
+OL,18,C16 Casa Pia      15  2  5  8  10-25  11
 OL,19,F17 Maritimo      13  2  2  9  13-28   8
 OL,20,F18 Estoril       13  1  3  9   8-23   6
 OL,21,G

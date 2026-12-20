@@ -17,9 +17,9 @@ OL,11,G     FMemphis   - Houston   104-131
 OL,12,G     FMinnesota - LA Lakers 116-131
 OL,13,G     FNew Orlea - Sacrament 112-123
 OL,14,G     FMiami     - LA Clippe 117-106
-OL,15,C20/12GCharlotte - Portland
-OL,16,G     GAtlanta   - Orlando
-OL,17,G     GDallas    - Chicago
+OL,15,C20/12FCharlotte - Portland  108-119 CEF
+OL,16,G     FAtlanta   - Orlando    99-91
+OL,17,G     FDallas    - Chicago   128-107
 OL,18,G     GDenver    - LA Lakers
 OL,19,G
 OL,20,G
@@ -36,17 +36,17 @@ OL,3,C            Eastern Conference
 OL,4,B 1 Boston                28 20  8  .714
 OL,5,B 2 Philadelphia          28 19  9  .679
 OL,6,B 3 Miami                 27 18  9  .667
-OL,7,B 4 Atlanta               26 16 10  .615
+OL,7,B 4 Atlanta               27 17 10  .630
 OL,8,B 5 Detroit               27 16 11  .593
-OL,9,B 6 Orlando               26 14 12  .538
-OL,10,C 7 New York              28 15 13  .536
-OL,11,C 8 Chicago               27 12 15  .444
+OL,9,B 6 New York              28 15 13  .536
+OL,10,C 7 Orlando               27 14 13  .519
+OL,11,C 8 Chicago               28 12 16  .429
 OL,12,C 9 Toronto               27 11 16  .407
 OL,13,C10 Indiana               27 11 16  .407
 OL,14,G11 Cleveland             28 11 17  .393
 OL,15,G12 Washington            28 10 18  .357
-OL,16,G13 Charlotte             26  9 17  .346
-OL,17,G14 Brooklyn              27  9 18  .333
+OL,16,G13 Brooklyn              27  9 18  .333
+OL,17,G14 Charlotte             27  9 18  .333
 OL,18,G15 Milwaukee             29  5 24  .172
 OL,19,G
 OL,20,G
@@ -65,8 +65,8 @@ OL,5,B 2 LA Lakers             27 21  6  .778
 OL,6,B 3 Houston               28 21  7  .750
 OL,7,B 4 Minnesota             29 20  9  .690
 OL,8,B 5 Memphis               29 19 10  .655
-OL,9,B 6 Portland              27 16 11  .593
-OL,10,C 7 Dallas                26 15 11  .577
+OL,9,B 6 Portland              28 17 11  .607
+OL,10,C 7 Dallas                27 16 11  .593
 OL,11,C 8 Denver                25 14 11  .560
 OL,12,C 9 Oklahoma              27 14 13  .519
 OL,13,C10 Golden State          27 14 13  .519
