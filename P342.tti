@@ -221,24 +221,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
 OL,2,G
-OL,3,C12/12FMaritimo    - Rio Ave       1-2
-OL,4,G     FGil Vicente - Sporting      0-4
-OL,5,C13/12FMoreirense  - Famalicao     2-2
-OL,6,G     FCasa Pia    - Nacional      0-1
-OL,7,G     FVit Guimara - Alverca       2-1
-OL,8,G     FPorto       - Estr Amador   3-2
-OL,9,C14/12FBenfica     - Braga         3-2
-OL,10,C19/12FAlverca     - Gil Vicente   0-1
-OL,11,G     FArouca      - Casa Pia      1-1
-OL,12,C20/12GNacional    - Moreirense
-OL,13,G     GEstr Amador - Maritimo
-OL,14,G     GSanta Clara - Vit Guimara
-OL,15,C21/12GRio Ave     - Benfica
-OL,16,G     GFamalicao   - Porto
-OL,17,C22/12GBraga       - Academico V
-OL,18,G     GSporting    - Estoril
-OL,19,C27/12GSanta Clara - Estr Amador
-OL,20,C28/12GMaritimo    - Braga
+OL,3,C12/12FGil Vicente - Sporting      0-4
+OL,4,C13/12FCasa Pia    - Nacional      0-1
+OL,5,G     FMoreirense  - Famalicao     2-2
+OL,6,G     FVit Guimara - Alverca       2-1
+OL,7,G     FPorto       - Estr Amador   3-2
+OL,8,C14/12FBenfica     - Braga         3-2
+OL,9,C19/12FAlverca     - Gil Vicente   0-1
+OL,10,G     FArouca      - Casa Pia      1-1
+OL,11,C20/12GNacional    - Moreirense
+OL,12,G     GEstr Amador - Maritimo
+OL,13,G     GSanta Clara - Vit Guimara
+OL,14,C21/12GRio Ave     - Benfica
+OL,15,G     GFamalicao   - Porto
+OL,16,C22/12GBraga       - Academico V
+OL,17,G     GSporting    - Estoril
+OL,18,C27/12GSanta Clara - Estr Amador
+OL,19,C28/12GMaritimo    - Braga
+OL,20,G     GGil Vicente - Arouca
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>

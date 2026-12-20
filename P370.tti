@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GBANDY Elitserien damer         C 1/2
 OL,2,G
-OL,3,C28/11FUppsala     - Skir|         6-2
-OL,4,C5/12 FHammarby    - Villa Lidk|   1-12
+OL,3,C5/12 FHammarby    - Villa Lidk|   1-12
+OL,4,G     FM|lndal     - V{ster}s      2-8
 OL,5,G     FV{nersborg  - Sandviken     3-9
-OL,6,G     FM|lndal     - V{ster}s      2-8
-OL,7,G     FSkir|       - Uppsala       2-5
-OL,8,C19/12FVilla Lidk| - M|lndal      10-3
-OL,9,G     FUppsala     - Sandviken     2-4
-OL,10,G     FHammarby    - Skir|         3-1
-OL,11,C20/12GV{ster}s    - V{nersborg
-OL,12,C26/12GSkir|       - M|lndal
-OL,13,G  G   V{nersborg  - Villa Lidk|
-OL,14,G  G   Uppsala     - Hammarby
-OL,15,G  G   Sandviken   - V{ster}s
-OL,16,C2/1  GHammarby    - V{nersborg
-OL,17,G  G   M|lndal     - Sandviken
-OL,18,G  G   Villa Lidk| - Skir|
-OL,19,C3/1  GV{ster}s    - Uppsala
-OL,20,C6/1  GV{nersborg  - M|lndal
-OL,21,G  G   Sandviken   - Hammarby
-OL,22,G  G   Uppsala     - Villa Lidk|
+OL,6,G     FSkir|       - Uppsala       2-5
+OL,7,C19/12FVilla Lidk| - M|lndal      10-3
+OL,8,G     FUppsala     - Sandviken     2-4
+OL,9,G     FHammarby    - Skir|         3-1
+OL,10,C20/12FV{ster}s    - V{nersborg    4-2
+OL,11,C26/12GSkir|       - M|lndal
+OL,12,G  G   V{nersborg  - Villa Lidk|
+OL,13,G  G   Uppsala     - Hammarby
+OL,14,G  G   Sandviken   - V{ster}s
+OL,15,C2/1  GHammarby    - V{nersborg
+OL,16,G  G   M|lndal     - Sandviken
+OL,17,G  G   Villa Lidk| - Skir|
+OL,18,C3/1  GV{ster}s    - Uppsala
+OL,19,C6/1  GV{nersborg  - M|lndal
+OL,20,G  G   Sandviken   - Hammarby
+OL,21,G  G   Uppsala     - Villa Lidk|
+OL,22,G  G   Skir|       - V{ster}s
 OL,23,T]G          Tabell f|ljer >>>
 PN,37002
 SC,0002
@@ -33,12 +33,12 @@ CT,8,T
 OL,1,T]GBANDY Elitserien damer         C 2/2
 OL,2,G
 OL,3,F                  S  V  O  F  GM-IM   P
-OL,4,B 1 Villa Lidk|pi  9  8  1  0  59-17  17
-OL,5,B 2 V{ster}s       8  7  1  0  79-13  15
+OL,4,B 1 V{ster}s       9  8  1  0  83-15  17
+OL,5,B 2 Villa Lidk|pi  9  8  1  0  59-17  17
 OL,6,B 3 Sandviken      9  7  0  2  60-17  14
 OL,7,B 4 Uppsala        9  4  1  4  29-38   9
 OL,8,B 5 M|lndal        9  3  0  6  37-57   6
-OL,9,B 6 V{nersborg     8  2  1  5  32-37   5
+OL,9,B 6 V{nersborg     9  2  1  6  34-41   5
 OL,10,B 7 Hammarby       9  1  0  8  11-59   2
 OL,11,B 8 Skir|          9  1  0  8   9-78   2
 OL,12,G

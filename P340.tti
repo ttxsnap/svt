@@ -59,24 +59,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Tyska ligan            C 3/6
 OL,2,G
-OL,3,C13/12FMainz       - Freiburg      1-4
-OL,4,G     FHoffenheim  - B M~nchen     3-1
-OL,5,G     FW Bremen    - Leverkusen    0-3
-OL,6,C18/12FB M~nchen   - W Bremen      2-0
-OL,7,C19/12FAugsburg    - Paderborn     3-2
-OL,8,G     FLeverkusen  - Frankfurt     4-1
-OL,9,G     FElversberg  - Hamburg       1-1
-OL,10,G     FMainz       - K|ln          2-2
-OL,11,G     FRB Leipzig  - Dortmund      2-0
-OL,12,C20/12GFreiburg    - Stuttgart
-OL,13,G     GU Berlin    - Hoffenheim
-OL,14,G     GSchalke 04  - M|nchenglad
-OL,15,C8/1  GDortmund    - Mainz
-OL,16,C9/1  GFrankfurt   - Schalke 04
-OL,17,G     GK|ln        - Freiburg
-OL,18,G     GHoffenheim  - Elversberg
-OL,19,G     GPaderborn   - RB Leipzig
-OL,20,G     GStuttgart   - Augsburg
+OL,3,C13/12FHoffenheim  - B M~nchen     3-1
+OL,4,G     FW Bremen    - Leverkusen    0-3
+OL,5,C18/12FB M~nchen   - W Bremen      2-0
+OL,6,C19/12FAugsburg    - Paderborn     3-2
+OL,7,G     FLeverkusen  - Frankfurt     4-1
+OL,8,G     FElversberg  - Hamburg       1-1
+OL,9,G     FMainz       - K|ln          2-2
+OL,10,G     FRB Leipzig  - Dortmund      2-0
+OL,11,C20/12GFreiburg    - Stuttgart
+OL,12,G     GU Berlin    - Hoffenheim
+OL,13,G     GSchalke 04  - M|nchenglad
+OL,14,C8/1  GDortmund    - Mainz
+OL,15,C9/1  GFrankfurt   - Schalke 04
+OL,16,G     GK|ln        - Freiburg
+OL,17,G     GHoffenheim  - Elversberg
+OL,18,G     GPaderborn   - RB Leipzig
+OL,19,G     GStuttgart   - Augsburg
+OL,20,G     GM|nchenglad - B M~nchen
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -113,23 +113,23 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Nederl{ndska ligan     C 5/6
 OL,2,G
-OL,3,C13/12FPSV Eindhov - Telstar       4-1
-OL,4,G     FWillem      - ADO Den Haa   0-0
-OL,5,G     FGroningen   - Feyenoord     6-5
-OL,6,G     FAZ          - NEC           0-1
-OL,7,G     FAjax        - Cambuur       2-1
-OL,8,C18/12FTelstar     - Willem        2-0
-OL,9,C19/12FExcelsior   - AZ            1-3
-OL,10,G     FFor Sittard - Sparta Rott   1-2
-OL,11,G     FUtrecht     - Heerenveen    0-0
-OL,12,C20/12GNEC         - ADO Den Haa
-OL,13,G     GCambuur     - Groningen
-OL,14,G     GFeyenoord   - Twente
-OL,15,G     GGA Eagles   - Ajax
-OL,16,G     GPSV Eindhov - Zwolle
-OL,17,C8/1  GTwente      - For Sittard
-OL,18,C9/1  GSparta Rott - Excelsior
-OL,19,G     GZwolle      - Utrecht
+OL,3,C13/12FAjax        - Cambuur       2-1
+OL,4,C18/12FTelstar     - Willem        2-0
+OL,5,C19/12FExcelsior   - AZ            1-3
+OL,6,G     FFor Sittard - Sparta Rott   1-2
+OL,7,G     FUtrecht     - Heerenveen    0-0
+OL,8,C20/12FNEC         - ADO Den Haa   3-0
+OL,9,G     FCambuur     - Groningen     1-2
+OL,10,G     FFeyenoord   - Twente        1-4
+OL,11,G     GGA Eagles   - Ajax
+OL,12,G     GPSV Eindhov - Zwolle
+OL,13,C8/1  GTwente      - For Sittard
+OL,14,C9/1  GSparta Rott - Excelsior
+OL,15,G     GZwolle      - Utrecht
+OL,16,G     GWillem      - Ajax
+OL,17,G     GAZ          - Heerenveen
+OL,18,C10/1 GNEC         - Cambuur
+OL,19,G     GADO Den Haa - Telstar
 OL,20,G
 OL,21,G
 OL,22,G
@@ -143,20 +143,20 @@ OL,2,G
 OL,3,B 1 PSV Eindhoven 16 12  2  2  54-18  38
 OL,4,G 2 Ajax          16 10  5  1  42-17  35
 OL,5,G 3 Heerenveen    17 10  4  3  34-19  34
-OL,6,G 4 Twente        15  9  3  3  35-16  30
+OL,6,G 4 Twente        16 10  3  3  39-17  33
 OL,7,G 5 AZ            17  9  3  5  34-22  30
-OL,8,G 6 Feyenoord     16  7  5  4  44-28  26
+OL,8,G 6 Feyenoord     17  7  5  5  45-32  26
 OL,9,G 7 For Sittard   17  6  6  5  23-25  24
-OL,10,G 8 Groningen     16  5  5  6  38-38  20
-OL,11,G 9 NEC           16  5  5  6  25-26  20
+OL,10,G 8 NEC           17  6  5  6  28-26  23
+OL,11,G 9 Groningen     17  6  5  6  40-39  23
 OL,12,G10 GA Eagles     16  5  5  6  27-37  20
 OL,13,G11 Excelsior     16  6  2  8  23-34  20
-OL,14,G12 Cambuur       16  5  4  7  32-35  19
+OL,14,G12 Cambuur       17  5  4  8  33-37  19
 OL,15,G13 Utrecht       17  5  4  8  28-44  19
 OL,16,G14 Zwolle        16  4  5  7  17-28  17
 OL,17,G15 Sparta Rotter 16  4  4  8  26-40  16
 OL,18,C16 Telstar       17  3  5  9  23-34  14
-OL,19,F17 ADO Den Haag  15  2  4  9  19-32  10
+OL,19,F17 ADO Den Haag  16  2  4 10  19-35  10
 OL,20,F18 Willem        17  1  5 11  14-45   8
 OL,21,G
 OL,22,G

@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Malm|
 OL,2,                                  G 1/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G4 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.34. Solen ned 15.36.
 OL,6,
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Halmstad
 OL,2,                                  G 2/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G5 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.42. Solen ned 15.29.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Markaryd
 OL,2,                                  G 3/6
-OL,3,FS|ndagGDimma.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G4 grader. Ost 2 m/s.
 OL,5,GSolen upp 08.37. Solen ned 15.28.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kristianstad
 OL,2,                                  G 4/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G4 grader. Ost 2 m/s.
 OL,5,GSolen upp 08.32. Solen ned 15.29.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Karlshamn
 OL,2,                                  G 5/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G5 grader. Ost 4 m/s.
 OL,5,GSolen upp 08.30. Solen ned 15.25.
 OL,6,
@@ -140,7 +140,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kalmar
 OL,2,                                  G 6/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G4 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.28. Solen ned 15.15.
 OL,6,

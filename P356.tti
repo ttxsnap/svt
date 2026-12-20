@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Allsvenskan, herrar   C 1/4
-OL,2,C16/12FTumba      - Varberg    38-30
-OL,3,G     FAran{s     - Kung{lv    35-29
-OL,4,C18/12FIFK Ystad  - V{ster}sIr 33-30
-OL,5,C19/12FTorslanda  - Guif       30-30
-OL,6,G     FVarberg    - Redbergsli 23-23
-OL,7,G     FKung{lv    - Drott      28-25
-OL,8,G     FH43 Lund   - Kroppskult 24-24
-OL,9,C20/12GAran{s     - Tumba
-OL,10,C22/12GRedbergsli - Torslanda
-OL,11,C26/12GGuif       - Aran{s
-OL,12,G     GV{ster}sIr - H43 Lund
-OL,13,C6/1  GKroppskult - Huddinge
-OL,14,G     GDrott      - IFK Ystad
-OL,15,C9/1  GIFK Ystad  - Varberg
-OL,16,G     GHuddinge   - Tumba
-OL,17,G     GKung{lv    - Redbergsli
-OL,18,G     GH43 Lund   - Tyres|
-OL,19,C10/1 GTorslanda  - Kroppskult
-OL,20,G     GDrott      - Guif
-OL,21,C15/1 GKroppskult - Aran{s
-OL,22,C16/1 GVarberg    - Guif
+OL,2,C16/12FAran{s     - Kung{lv    35-29
+OL,3,C18/12FIFK Ystad  - V{ster}sIr 33-30
+OL,4,C19/12FTorslanda  - Guif       30-30
+OL,5,G     FVarberg    - Redbergsli 23-23
+OL,6,G     FKung{lv    - Drott      28-25
+OL,7,G     FH43 Lund   - Kroppskult 24-24
+OL,8,C20/12FAran{s     - Tumba      38-28
+OL,9,C22/12GRedbergsli - Torslanda
+OL,10,C26/12GGuif       - Aran{s
+OL,11,G     GV{ster}sIr - H43 Lund
+OL,12,C6/1  GKroppskult - Huddinge
+OL,13,G     GDrott      - IFK Ystad
+OL,14,C9/1  GIFK Ystad  - Varberg
+OL,15,G     GHuddinge   - Tumba
+OL,16,G     GKung{lv    - Redbergsli
+OL,17,G     GH43 Lund   - Tyres|
+OL,18,C10/1 GTorslanda  - Kroppskult
+OL,19,G     GDrott      - Guif
+OL,20,C15/1 GKroppskult - Aran{s
+OL,21,C16/1 GVarberg    - Guif
+OL,22,G     GRedbergsli - IFK Ystad
 OL,23,T]G          Tabell f|ljer >>>
 PN,35602
 SC,0002
@@ -36,11 +36,11 @@ OL,3,B 1 Guif        14 11  2  1  432-378  24
 OL,4,C 2 IFK Ystad   14 10  1  3  433-378  21
 OL,5,C 3 H43 Lund    14  8  2  4  410-408  18
 OL,6,C 4 Redbergslid 14  7  2  5  375-384  16
-OL,7,G 5 Varberg     15  6  3  6  451-451  15
-OL,8,G 6 Tumba       14  6  2  6  453-433  14
+OL,7,G 5 Aran{s      14  7  1  6  464-446  15
+OL,8,G 6 Varberg     15  6  3  6  451-451  15
 OL,9,G 7 Torslanda   14  6  2  6  448-433  14
-OL,10,G 8 V{ster}sIrs 14  7  0  7  438-434  14
-OL,11,G 9 Aran{s      13  6  1  6  426-418  13
+OL,10,G 8 Tumba       15  6  2  7  481-471  14
+OL,11,G 9 V{ster}sIrs 14  7  0  7  438-434  14
 OL,12,G10 Tyres|      13  6  0  7  397-402  12
 OL,13,C11 Kung{lv     14  5  2  7  410-421  12
 OL,14,C12 Kroppskultu 14  4  4  6  377-395  12
@@ -59,23 +59,23 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Bundesliga, herrar    C 3/4
 OL,2,G
-OL,3,C13/12FWetzlar    - Flensburg  33-37
-OL,4,G     FBergischer - Magdeburg  26-34
-OL,5,G     FF Berlin   - Hamburg    38-31
-OL,6,G     FMelsungen  - Lemgo      32-28
-OL,7,G     FGummersbac - Stuttgart  31-24
-OL,8,C19/12FKiel       - Melsungen  32-29
-OL,9,G     FG|ppingen  - Balingen-W 32-27
-OL,10,G     FR-N L|wen  - F Berlin   32-42
-OL,11,G     FHamburg    - Gummersbac 27-33
-OL,12,C20/12GBietigheim - Flensburg
-OL,13,G     GStuttgart  - Erlangen
-OL,14,G     GHannover   - Magdeburg
-OL,15,G     GLemgo      - Eisenach
-OL,16,G     GWetzlar    - Bergischer
-OL,17,C22/12GHamburg    - Hannover
-OL,18,G     GErlangen   - Magdeburg
-OL,19,G     GEisenach   - Wetzlar
+OL,3,C13/12FGummersbac - Stuttgart  31-24
+OL,4,G     FMelsungen  - Lemgo      32-28
+OL,5,C19/12FG|ppingen  - Balingen-W 32-27
+OL,6,G     FKiel       - Melsungen  32-29
+OL,7,G     FR-N L|wen  - F Berlin   32-42
+OL,8,G     FHamburg    - Gummersbac 27-33
+OL,9,C20/12FBietigheim - Flensburg  29-46
+OL,10,G     GStuttgart  - Erlangen
+OL,11,G     GHannover   - Magdeburg
+OL,12,G     GLemgo      - Eisenach
+OL,13,G     GWetzlar    - Bergischer
+OL,14,C22/12GHamburg    - Hannover
+OL,15,G     GErlangen   - Magdeburg
+OL,16,G     GEisenach   - Wetzlar
+OL,17,G     GKiel       - G|ppingen
+OL,18,G     GGummersbac - F Berlin
+OL,19,C23/12GFlensburg  - Bergischer
 OL,20,G
 OL,21,G
 OL,22,G
@@ -88,7 +88,7 @@ OL,1,T]GHANDBOLL Bundesliga, herrar    C 4/4
 OL,2,G
 OL,3,B 1 Magdeburg   16 15  0  1  535-447  30
 OL,4,G 2 Kiel        17 14  1  2  528-459  29
-OL,5,G 3 Flensburg   16 13  1  2  553-503  27
+OL,5,G 3 Flensburg   17 14  1  2  599-532  29
 OL,6,G 4 F Berlin    16 13  0  3  554-490  26
 OL,7,G 5 Gummersbach 17 12  2  3  539-491  26
 OL,8,G 6 Melsungen   17  9  2  6  521-490  20
@@ -103,7 +103,7 @@ OL,16,G14 Balingen-We 16  4  1 11  443-464   9
 OL,17,G15 Wetzlar     16  3  2 11  473-510   8
 OL,18,G16 Bergischer  16  4  0 12  441-492   8
 OL,19,F17 Hamburg     17  3  1 13  493-531   7
-OL,20,F18 Bietigheim  16  2  1 13  453-508   5
+OL,20,F18 Bietigheim  17  2  1 14  482-554   5
 OL,21,G
 OL,22,G
 OL,23,T]G       Allsvenskan f|ljer >>>

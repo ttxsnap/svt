@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r G{vle
 OL,2,                                  G 1/6
-OL,3,FS|ndagGDimma.
+OL,3,FS|ndagGMulet.
 OL,4,G0 grader. Syd 1 m/s.
 OL,5,GSolen upp 08.59. Solen ned 14.38.
 OL,6,
@@ -32,11 +32,11 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Ljusdal
 OL,2,                                  G 2/6
-OL,3,FS|ndagGDimma.
+OL,3,FS|ndagGMulet.
 OL,4,G1 grader. Sydost 1 m/s.
 OL,5,GSolen upp 09.16. Solen ned 14.29.
 OL,6,
-OL,7,FM}ndagGDimma.
+OL,7,FM}ndagGSn|blandat regn.
 OL,8,G1 grader. Nordv{st 1 m/s.
 OL,9,GSolen upp 09.17. Solen ned 14.30.
 OL,10,
@@ -45,11 +45,11 @@ OL,12,G2 grader. Syd 2 m/s.
 OL,13,GSolen upp 09.17. Solen ned 14.30.
 OL,14,
 OL,15,FOnsdagGMulet.
-OL,16,G2 grader. Syd 3 m/s.
+OL,16,G2 grader. Syd 4 m/s.
 OL,17,GSolen upp 09.18. Solen ned 14.31.
 OL,18,
-OL,19,FTorsdagGMulet.
-OL,20,G1 grader. Nordost 1 m/s.
+OL,19,FTorsdagGSn|blandat regn.
+OL,20,G1 grader. Nordv{st 2 m/s.
 OL,21,GSolen upp 09.18. Solen ned 14.32.
 OL,22,
 OL,23,D]GHede f|ljer automatiskt >>
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Hede
 OL,2,                                  G 3/6
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGSn|blandat regn.
 OL,4,G1 grader. Sydost 2 m/s.
 OL,5,GSolen upp 09.34. Solen ned 14.32.
 OL,6,
@@ -145,19 +145,19 @@ OL,4,G1 grader. Sydost 3 m/s.
 OL,5,GSolen upp 09.52. Solen ned 14.26.
 OL,6,
 OL,7,FM}ndagGMulet.
-OL,8,G-1 grader. Vindstilla.
+OL,8,G-2 grader. Vindstilla.
 OL,9,GSolen upp 09.52. Solen ned 14.26.
 OL,10,
-OL,11,FTisdagGSol.
-OL,12,G-7 grader. Sydost 3 m/s.
+OL,11,FTisdagGL{tt molnighet.
+OL,12,G-5 grader. Syd 4 m/s.
 OL,13,GSolen upp 09.53. Solen ned 14.26.
 OL,14,
 OL,15,FOnsdagGMulet.
-OL,16,G-1 grader. Sydost 4 m/s.
+OL,16,G-2 grader. Syd 4 m/s.
 OL,17,GSolen upp 09.53. Solen ned 14.27.
 OL,18,
-OL,19,FTorsdagGHalvklart.
-OL,20,G0 grader. Sydost 1 m/s.
+OL,19,FTorsdagGSn|.
+OL,20,G-1 grader. Sydv{st 1 m/s.
 OL,21,GSolen upp 09.53. Solen ned 14.28.
 OL,22,
 OL,23,D]GG{vle f|ljer automatiskt >>

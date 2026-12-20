@@ -24,7 +24,7 @@ OL,18,G21.38BKulturnyheternaFT 199
 OL,19,G21.46BSportnyttCHDFT 199
 OL,20,G22.00BKortfilm p} }rets kortaste dagCHD
 OL,21,FFFFFFFT 199
-OL,22,G22.55BAgendaCHDFT 199
+OL,22,G
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,60802
 SC,0002
@@ -32,11 +32,11 @@ PS,8100
 CT,8,T
 OL,1,D]GMSVT2 M}ndag 21/12GGGGGGGGGGGGG2(2)
 OL,2,
-OL,3,G23.40BDet kalla speletCHDFT 199
-OL,4,G00.35-01.25BDokument utifr}n: Vem {r
-OL,5,BBBBBBBRFK Jr?CHDFT 199
-OL,6,G
-OL,7,G
+OL,3,G22.55BDen osannolika statsministernCHD
+OL,4,FFFFFFFT 199
+OL,5,G23.40BDet kalla speletCHDFT 199
+OL,6,G00.35-01.25BDokument utifr}n: Vem {r
+OL,7,BBBBBBBRFK Jr?CHDFT 199
 OL,8,G
 OL,9,G
 OL,10,G

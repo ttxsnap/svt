@@ -1,12 +1,13 @@
 DE,SVT1 HD
-PN,73000
-SC,0000
+PN,73001
+SC,0001
 PS,8100
+CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BAlta Badia (herrar)              B20.12
-OL,4,BStorslalomB-E]k 1 Efter 22 av 70
-OL,5,E
+OL,4,BStorslalomB-B]k 1 Slutst{llning
+OL,5,B
 OL,6,G
 OL,7,F  1.GLucas Pinheiro        GBRAG  53.06
 OL,8,F  2.GLoic Meillard         GSUIG  53.07
@@ -18,10 +19,37 @@ OL,13,F  7.GLeo Anguenot          GFRAG  53.49
 OL,14,F  8.GJoshua Sturm          GAUTG  53.83
 OL,15,F  9.GSam Maes              GBELG  53.92
 OL,16,F 10.GThibaut Favrot        GFRAG  53.97
-OL,17,F   G.G                      G   G
-OL,18,F(27)CWilliam Hansson       CSWEC
-OL,19,F(35)CFabian Ax Swartz      CSWEC
-OL,20,F(70)CLucas Kongsholm       CSWEC
+OL,17,F 45.CFabian Ax Swartz      CSWEC  55.37
+OL,18,F    CWilliam Hansson       CSWEC    DNF
+OL,19,F    CLucas Kongsholm       CSWEC    DNS
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,73002
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GALPINT V{rldscupen
+OL,2,G
+OL,3,BAlta Badia (herrar)              B20.12
+OL,4,BStorslalomB-B]k 2 Slutst{llning
+OL,5,B
+OL,6,G
+OL,7,F  1.GLucas Pinheiro        GBRAG1:48.28
+OL,8,F  2.GLoic Meillard         GSUIG1:48.45
+OL,9,F  3.GStefan Brennsteiner   GAUTG1:48.57
+OL,10,F  4.GLeo Anguenot          GFRAG1:48.58
+OL,11,F  5.GAtle McGrath          GNORG1:48.62
+OL,12,F  6.GMarco Schwarz         GAUTG1:48.65
+OL,13,F  7.GSam Maes              GBELG1:48.74
+OL,14,F  8.GMarco Odermatt        GSUIG1:48.91
+OL,15,F  9.GRiver Radamus         GUSAG1:48.99
+OL,16,F 10.GRaphael Haaser        GAUTG1:49.07
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G

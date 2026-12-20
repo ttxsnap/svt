@@ -6,11 +6,11 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Str|mstad
 OL,2,                                  G 1/5
 OL,3,FS|ndagGL{tt regn.
-OL,4,G5 grader. Ost 3 m/s.
+OL,4,G5 grader. Sydost 3 m/s.
 OL,5,GSolen upp 09.06. Solen ned 15.18.
 OL,6,
 OL,7,FM}ndagGMulet.
-OL,8,G5 grader. Sydost 2 m/s.
+OL,8,G4 grader. Syd 2 m/s.
 OL,9,GSolen upp 09.07. Solen ned 15.19.
 OL,10,
 OL,11,FTisdagGMulet.
@@ -18,11 +18,11 @@ OL,12,G5 grader. Sydost 5 m/s.
 OL,13,GSolen upp 09.08. Solen ned 15.19.
 OL,14,
 OL,15,FOnsdagGL{tt regn.
-OL,16,G5 grader. Sydost 8 m/s.
+OL,16,G6 grader. Sydost 8 m/s.
 OL,17,GSolen upp 09.08. Solen ned 15.20.
 OL,18,
 OL,19,FTorsdagGMulet.
-OL,20,G4 grader. Nordost 2 m/s.
+OL,20,G4 grader. Nordost 3 m/s.
 OL,21,GSolen upp 09.08. Solen ned 15.21.
 OL,22,
 OL,23,D]GV{nersborg f|ljer automatiskt >>
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Sk|vde
 OL,2,                                  G 3/5
-OL,3,FS|ndagGDimma.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G2 grader. Ost 2 m/s.
 OL,5,GSolen upp 08.51. Solen ned 15.12.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Motala
 OL,2,                                  G 4/5
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G2 grader. Ost 4 m/s.
 OL,5,GSolen upp 08.48. Solen ned 15.06.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Norrk|ping
 OL,2,                                  G 5/5
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGL{tt regn.
 OL,4,G4 grader. Ost 4 m/s.
 OL,5,GSolen upp 08.43. Solen ned 15.01.
 OL,6,

@@ -10,19 +10,19 @@ OL,4,G1 grader. Sydost 2 m/s.
 OL,5,GSolen upp 09.20. Solen ned 14.48.
 OL,6,
 OL,7,FM}ndagGMulet.
-OL,8,G0 grader. V{st 1 m/s.
+OL,8,G1 grader. Nordv{st 1 m/s.
 OL,9,GSolen upp 09.20. Solen ned 14.49.
 OL,10,
 OL,11,FTisdagGMulet.
-OL,12,G0 grader. Syd 3 m/s.
+OL,12,G2 grader. Syd 2 m/s.
 OL,13,GSolen upp 09.21. Solen ned 14.49.
 OL,14,
-OL,15,FOnsdagGMulet.
+OL,15,FOnsdagGSn|blandat regn.
 OL,16,G1 grader. Syd 4 m/s.
 OL,17,GSolen upp 09.21. Solen ned 14.50.
 OL,18,
-OL,19,FTorsdagGDimma.
-OL,20,G1 grader. Nordost 1 m/s.
+OL,19,FTorsdagGSn|blandat regn.
+OL,20,G-2 grader. V{st 2 m/s.
 OL,21,GSolen upp 09.21. Solen ned 14.51.
 OL,22,
 OL,23,D]GOrsa f|ljer automatiskt >>
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Borl{nge
 OL,2,                                  G 3/4
-OL,3,FS|ndagGDimma.
+OL,3,FS|ndagGSn|blandat regn.
 OL,4,G0 grader. Ost 2 m/s.
 OL,5,GSolen upp 09.04. Solen ned 14.47.
 OL,6,

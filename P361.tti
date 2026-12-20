@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY SDHL                  C 1/2
 OL,2,G
-OL,3,C13/12FFr|lunda   - SDE         5-1
-OL,4,C15/12FLule}      - Bryn{s      1-4
-OL,5,G     FF{rjestad  - SDE         1-3
-OL,6,G     FDjurg}rden - Link|ping   4-0
-OL,7,C16/12FHV71       - Fr|lunda    5-4C STR
-OL,8,C17/12FModo       - F{rjestad   1-4
-OL,9,C18/12FLink|ping  - Djurg}rden  3-4
-OL,10,G     FSDE        - Lule}       1-2C  SD
-OL,11,C19/12FBryn{s     - F{rjestad   4-5C  SD
-OL,12,G     FSkellefte} - Modo        2-1C STR
-OL,13,C20/12GHV71       - Lule}
-OL,14,GG     Fr|lunda   - Link|ping
-OL,15,C27/12GLule}      - Skellefte}
-OL,16,C28/12GF{rjestad  - SDE
-OL,17,GG     Bryn{s     - Modo
-OL,18,GG     HV71       - Fr|lunda
-OL,19,C29/12GSkellefte} - Lule}
-OL,20,GG     Djurg}rden - Link|ping
-OL,21,C30/12GLink|ping  - F{rjestad
-OL,22,GG     SDE        - Djurg}rden
+OL,3,C15/12FF{rjestad  - SDE         1-3
+OL,4,G     FDjurg}rden - Link|ping   4-0
+OL,5,C16/12FHV71       - Fr|lunda    5-4C STR
+OL,6,C17/12FModo       - F{rjestad   1-4
+OL,7,C18/12FLink|ping  - Djurg}rden  3-4
+OL,8,G     FSDE        - Lule}       1-2C  SD
+OL,9,C19/12FBryn{s     - F{rjestad   4-5C  SD
+OL,10,G     FSkellefte} - Modo        2-1C STR
+OL,11,C20/12FHV71       - Lule}       2-6
+OL,12,GG     Fr|lunda   - Link|ping
+OL,13,C27/12GLule}      - Skellefte}
+OL,14,C28/12GF{rjestad  - SDE
+OL,15,GG     Bryn{s     - Modo
+OL,16,GG     HV71       - Fr|lunda
+OL,17,C29/12GSkellefte} - Lule}
+OL,18,GG     Djurg}rden - Link|ping
+OL,19,C30/12GLink|ping  - F{rjestad
+OL,20,GG     SDE        - Djurg}rden
+OL,21,GG     Fr|lunda   - HV71
+OL,22,GG     Modo       - Bryn{s
 OL,23,T]G          Tabbel f|ljer >>>
 PN,36102
 SC,0002
@@ -35,13 +35,13 @@ OL,2,G
 OL,3,F              S  V  F V\ F\  GM-IM    P
 OL,4,B 1 Bryn{s    19 16  1  1  1  66-22   51
 OL,5,B 2 Fr|lunda  18 12  3  2  1  59-31   41
-OL,6,B 3 Lule}     18  9  5  3  1  45-42   34
+OL,6,B 3 Lule}     19 10  5  3  1  51-44   37
 OL,7,B 4 SDE       19  7  7  4  1  38-35   30
 OL,8,B 5 Skellefte 18  6  8  2  2  39-41   24
 OL,9,B 6 Djurg}rde 18  7  8  0  3  41-50   24
 OL,10,B 7 Modo      19  6  9  1  3  37-47   23
 OL,11,B 8 F{rjestad 19  6 12  1  0  44-58   20
-OL,12,C 9 HV71      18  3  9  3  3  39-51   18
+OL,12,C 9 HV71      19  3 10  3  3  41-57   18
 OL,13,C10 Link|ping 18  1 11  2  4  19-50   11
 OL,14,G
 OL,15,G

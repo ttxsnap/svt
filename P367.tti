@@ -31,23 +31,23 @@ SC,0002
 PS,8100
 CT,8,T
 OL,1,T]GVOLLEYBOLL Elitserien, damer   C 2/2
-OL,2,C13/12FSt|cke      F-F\rebro        F0-3
-OL,3,G     FSollentuna  F-FFalkoeping    F3-0
-OL,4,C19/12FFalkoeping  F-FG|teborg      F3-2
-OL,5,G     FHylte/HalmstF-FLink|ping     F3-1
-OL,6,G     F\rebro      F-FGislaved      F3-0
-OL,7,C20/12GLunds       G-GSollentuna
-OL,8,C6/1  GSollentuna  G-GHylte/Halmst
-OL,9,C8/1  GGislaved    G-GEngelholm
-OL,10,C9/1  G\rebro      G-GSt|cke
-OL,11,G     GHylte/HalmstG-GG|teborg
+OL,2,C13/12FSollentuna  F-FFalkoeping    F3-0
+OL,3,C19/12FHylte/HalmstF-FLink|ping     F3-1
+OL,4,G     FFalkoeping  F-FG|teborg      F3-2
+OL,5,G     F\rebro      F-FGislaved      F3-0
+OL,6,C20/12FLunds       F-FSollentuna    F0-3
+OL,7,C6/1  GSollentuna  G-GHylte/Halmst
+OL,8,C8/1  GGislaved    G-GEngelholm
+OL,9,C9/1  G\rebro      G-GSt|cke
+OL,10,G     GHylte/HalmstG-GG|teborg
+OL,11,C10/1 GLink|ping   G-GSt|cke
 OL,12,G
 OL,13,B 1 Hylte/Halmstad    9  8  1  25-6   24
 OL,14,B 2 Link|ping         9  8  1  25-8   24
-OL,15,B 3 Engelholm         9  6  3  19-12  17
-OL,16,B 4 \rebro            9  5  4  20-13  17
-OL,17,B 5 Sollentuna        8  6  2  20-8   17
-OL,18,B 6 Lunds             8  5  3  15-12  14
+OL,15,B 3 Sollentuna        9  7  2  23-8   20
+OL,16,B 4 Engelholm         9  6  3  19-12  17
+OL,17,B 5 \rebro            9  5  4  20-13  17
+OL,18,B 6 Lunds             9  5  4  15-15  14
 OL,19,B 7 Gislaved          9  3  6  12-18  10
 OL,20,B 8 Falk|ping         9  2  7   8-25   4
 OL,21,G 9 G|teborg          9  1  8   6-24   4

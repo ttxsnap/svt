@@ -1,32 +1,59 @@
 DE,SVT1 HD
 PN,35401
+SC,0000
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Handbollsligan, herrar
+OL,2,G
+OL,3,C16/12F\nnered    - Alings}s   23-32
+OL,4,G     FS{vehof    - Sk|vde     36-30
+OL,5,G     FKristianst - Sk}nela    30-28
+OL,6,G     FHallby     - Ystads IF  24-28
+OL,7,C17/12FHelsingbor - Malm|      32-34
+OL,8,C20/12GKarlskrona - S{vehof
+OL,9,G     GSk|vde     - \nnered
+OL,10,G     GMalm|      - Hallby
+OL,11,G     GSk}nela    - Helsingbor
+OL,12,G     GAlings}s   - Amo
+OL,13,G     GLugi       - Hammarby
+OL,14,C21/12GYstads IF  - Kristianst
+OL,15,C26/12GS{vehof    - Alings}s
+OL,16,G     GLugi       - Malm|
+OL,17,G     GHallby     - Sk}nela
+OL,18,G     GHammarby   - Sk|vde
+OL,19,G     GAmo        - Karlskrona
+OL,20,C27/12G\nnered    - Kristianst
+OL,21,G     GHelsingbor - Ystads IF
+OL,22,C29/12GSk}nela    - Amo
+OL,23,T]G          Tabell f|ljer >>>
+PN,35402
 SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Handbollsligan, herrarC 1/2
 OL,2,G
-OL,3,C13/12FMalm|      - Hammarby   32-40
-OL,4,G     FAmo        - S{vehof    26-30
-OL,5,G     FAlings}s   - Kristianst 25-25
-OL,6,C16/12F\nnered    - Alings}s   23-32
-OL,7,G     FS{vehof    - Sk|vde     36-30
-OL,8,G     FKristianst - Sk}nela    30-28
-OL,9,G     FHallby     - Ystads IF  24-28
-OL,10,G     FAmo        - Lugi       40-28
-OL,11,G     FHammarby   - Karlskrona 25-31
-OL,12,C17/12FHelsingbor - Malm|      32-34
-OL,13,C20/12GKarlskrona - S{vehof
-OL,14,G     GSk|vde     - \nnered
-OL,15,G     GMalm|      - Hallby
-OL,16,G     GSk}nela    - Helsingbor
-OL,17,G     GAlings}s   - Amo
-OL,18,G     GLugi       - Hammarby
-OL,19,C21/12GYstads IF  - Kristianst
-OL,20,C26/12GS{vehof    - Alings}s
-OL,21,G     GLugi       - Malm|
-OL,22,G     GHallby     - Sk}nela
+OL,3,C16/12FS{vehof    - Sk|vde     36-30
+OL,4,G     F\nnered    - Alings}s   23-32
+OL,5,G     FKristianst - Sk}nela    30-28
+OL,6,C17/12FHelsingbor - Malm|      32-34
+OL,7,C20/12GKarlskrona - S{vehof
+OL,8,G     GSk|vde     - \nnered
+OL,9,G     GMalm|      - Hallby
+OL,10,G     GSk}nela    - Helsingbor
+OL,11,G     GAlings}s   - Amo
+OL,12,G     GLugi       - Hammarby
+OL,13,C21/12GYstads IF  - Kristianst
+OL,14,C26/12GS{vehof    - Alings}s
+OL,15,G     GLugi       - Malm|
+OL,16,G     GHallby     - Sk}nela
+OL,17,G     GHammarby   - Sk|vde
+OL,18,G     GAmo        - Karlskrona
+OL,19,C27/12G\nnered    - Kristianst
+OL,20,G     GHelsingbor - Ystads IF
+OL,21,C29/12GSk}nela    - Amo
+OL,22,G     GSk|vde     - Lugi
 OL,23,T]G          Tabell f|ljer >>>
-PN,35402
+PN,35403
 SC,0002
 PS,8100
 CT,8,T
