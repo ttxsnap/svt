@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r G|teborg
 OL,2,
-OL,3,FS|ndagGL{tt regn.
-OL,4,G5 grader. Sydost 2 m/s.
+OL,3,FS|ndagGMulet.
+OL,4,G5 grader. Sydv{st 2 m/s.
 OL,5,GSolen upp 08.53. Solen ned 15.25.
 OL,6,
 OL,7,FM}ndagGMulet.
-OL,8,G5 grader. Syd 2 m/s.
+OL,8,G5 grader. V{st 2 m/s.
 OL,9,GSolen upp 08.54. Solen ned 15.26.
 OL,10,
 OL,11,FTisdagGMulet.
-OL,12,G5 grader. Sydost 3 m/s.
+OL,12,G5 grader. Sydost 2 m/s.
 OL,13,GSolen upp 08.54. Solen ned 15.26.
 OL,14,
 OL,15,FOnsdagGL{tt regn.
 OL,16,G4 grader. Syd 6 m/s.
 OL,17,GSolen upp 08.55. Solen ned 15.27.
 OL,18,
-OL,19,FTorsdagGL{tt regn.
-OL,20,G4 grader. Nord 3 m/s.
+OL,19,FTorsdagGMulet.
+OL,20,G4 grader. Nordost 2 m/s.
 OL,21,GSolen upp 08.55. Solen ned 15.27.
 OL,22,
 OL,23,D]GJ|nk|ping f|ljer automatiskt >>
@@ -33,23 +33,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r J|nk|ping
 OL,2,
 OL,3,FS|ndagGL{tt regn.
-OL,4,G3 grader. Sydost 2 m/s.
+OL,4,G3 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.45. Solen ned 15.16.
 OL,6,
 OL,7,FM}ndagGMulet.
-OL,8,G3 grader. V{st 3 m/s.
+OL,8,G3 grader. V{st 2 m/s.
 OL,9,GSolen upp 08.46. Solen ned 15.16.
 OL,10,
 OL,11,FTisdagGMulet.
 OL,12,G3 grader. Sydost 2 m/s.
 OL,13,GSolen upp 08.46. Solen ned 15.17.
 OL,14,
-OL,15,FOnsdagGL{tt regn.
+OL,15,FOnsdagGMulet.
 OL,16,G2 grader. Syd 5 m/s.
 OL,17,GSolen upp 08.46. Solen ned 15.17.
 OL,18,
-OL,19,FTorsdagGL{tt regn.
-OL,20,G3 grader. Sydost 2 m/s.
+OL,19,FTorsdagGDimma.
+OL,20,G3 grader. Nordost 2 m/s.
 OL,21,GSolen upp 08.47. Solen ned 15.18.
 OL,22,
 OL,23,D]GV{xj| f|ljer automatiskt >>
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{xj|
 OL,2,
 OL,3,FS|ndagGL{tt regn.
-OL,4,G3 grader. Ost 1 m/s.
+OL,4,G3 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.35. Solen ned 15.20.
 OL,6,
-OL,7,FM}ndagGMulet.
-OL,8,G3 grader. V{st 2 m/s.
+OL,7,FM}ndagGL{tt regn.
+OL,8,G3 grader. V{st 3 m/s.
 OL,9,GSolen upp 08.36. Solen ned 15.21.
 OL,10,
 OL,11,FTisdagGMulet.
 OL,12,G3 grader. Sydost 2 m/s.
 OL,13,GSolen upp 08.37. Solen ned 15.21.
 OL,14,
-OL,15,FOnsdagGMulet.
-OL,16,G2 grader. Syd 4 m/s.
+OL,15,FOnsdagGSn|blandat regn.
+OL,16,G3 grader. Syd 3 m/s.
 OL,17,GSolen upp 08.37. Solen ned 15.22.
 OL,18,
 OL,19,FTorsdagGMulet.
-OL,20,G3 grader. Ost 2 m/s.
+OL,20,G3 grader. Nordost 3 m/s.
 OL,21,GSolen upp 08.37. Solen ned 15.22.
 OL,22,
 OL,23,D]GVimmerby f|ljer automatiskt >>
@@ -87,7 +87,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Vimmerby
 OL,2,
 OL,3,FS|ndagGL{tt regn.
-OL,4,G3 grader. Ost 2 m/s.
+OL,4,G4 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.37. Solen ned 15.10.
 OL,6,
 OL,7,FM}ndagGL{tt regn.
@@ -95,15 +95,15 @@ OL,8,G4 grader. V{st 3 m/s.
 OL,9,GSolen upp 08.38. Solen ned 15.10.
 OL,10,
 OL,11,FTisdagGMulet.
-OL,12,G4 grader. Syd 1 m/s.
+OL,12,G3 grader. Syd 2 m/s.
 OL,13,GSolen upp 08.38. Solen ned 15.11.
 OL,14,
 OL,15,FOnsdagGMulet.
-OL,16,G2 grader. Syd 2 m/s.
+OL,16,G4 grader. Sydv{st 2 m/s.
 OL,17,GSolen upp 08.39. Solen ned 15.12.
 OL,18,
-OL,19,FTorsdagGMulet.
-OL,20,G7 grader. V{st 7 m/s.
+OL,19,FTorsdagGL{tt regn.
+OL,20,G6 grader. V{st 6 m/s.
 OL,21,GSolen upp 08.39. Solen ned 15.12.
 OL,22,
 OL,23,D]GVisby f|ljer automatiskt >>
@@ -113,24 +113,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Visby
 OL,2,
-OL,3,FS|ndagGMulet.
-OL,4,G5 grader. Sydost 4 m/s.
+OL,3,FS|ndagGL{tt regn.
+OL,4,G5 grader. V{st 6 m/s.
 OL,5,GSolen upp 08.27. Solen ned 15.00.
 OL,6,
 OL,7,FM}ndagGL{tt regn.
 OL,8,G5 grader. V{st 6 m/s.
 OL,9,GSolen upp 08.28. Solen ned 15.01.
 OL,10,
-OL,11,FTisdagGMulet.
-OL,12,G4 grader. Sydost 2 m/s.
+OL,11,FTisdagGHalvklart.
+OL,12,G4 grader. Nordost 2 m/s.
 OL,13,GSolen upp 08.28. Solen ned 15.01.
 OL,14,
 OL,15,FOnsdagGMulet.
-OL,16,G4 grader. Syd 4 m/s.
+OL,16,G4 grader. Sydv{st 2 m/s.
 OL,17,GSolen upp 08.29. Solen ned 15.02.
 OL,18,
 OL,19,FTorsdagGMulet.
-OL,20,G4 grader. Ost 2 m/s.
+OL,20,G5 grader. Ost 4 m/s.
 OL,21,GSolen upp 08.29. Solen ned 15.03.
 OL,22,
 OL,23,D]GG|teborg f|ljer automatiskt >>

@@ -10,7 +10,7 @@ OL,4,G     FV{xj|      - Pixbo        0-13
 OL,5,G     FThorengrup - Lund         7-3
 OL,6,G     FT{by       - R|nnby       3-2CSTR
 OL,7,C20/12FEndre      - Malm|       13-1
-OL,8,G     GMora       - Karlstad
+OL,8,G     FMora       - Karlstad     1-6
 OL,9,C2/1  GV{xj|      - Storvreta
 OL,10,G     GLockerud   - Kalmarsund
 OL,11,G     GThorengrup - Malm|
@@ -42,10 +42,10 @@ OL,9,B 5 T{by       11  7  1  1  3  65-40  23
 OL,10,B 6 R|nnby     11  5  1  3  3  65-37  19
 OL,11,B 7 Storvreta  11  6  0  1  4  48-60  19
 OL,12,B 8 Lund       11  6  0  0  5  49-41  18
-OL,13,G 9 Warberg    11  4  1  1  6  59-52  14
-OL,14,G10 Karlstad   10  4  0  0  6  41-60  12
+OL,13,G 9 Karlstad   11  5  0  0  6  47-61  15
+OL,14,G10 Warberg    11  4  1  1  6  59-52  14
 OL,15,G11 V{xj|      11  2  1  1  8  32-74   8
-OL,16,G12 Mora       10  2  0  1  7  29-50   7
+OL,16,G12 Mora       11  2  0  1  8  30-56   7
 OL,17,F13 Malm|      11  1  0  0 10   9-92   3
 OL,18,F14 Lockerud   11  0  0  0 11  24-81   0
 OL,19,G

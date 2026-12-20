@@ -14,7 +14,7 @@ OL,8,G     FSDE        - Lule}       1-2C  SD
 OL,9,C19/12FBryn{s     - F{rjestad   4-5C  SD
 OL,10,G     FSkellefte} - Modo        2-1C STR
 OL,11,C20/12FHV71       - Lule}       2-6
-OL,12,GG     Fr|lunda   - Link|ping
+OL,12,G     FFr|lunda   - Link|ping   2-3
 OL,13,C27/12GLule}      - Skellefte}
 OL,14,C28/12GF{rjestad  - SDE
 OL,15,GG     Bryn{s     - Modo
@@ -34,7 +34,7 @@ OL,1,T]GISHOCKEY SDHL, 36 omg.         C 2/2
 OL,2,G
 OL,3,F              S  V  F V\ F\  GM-IM    P
 OL,4,B 1 Bryn{s    19 16  1  1  1  66-22   51
-OL,5,B 2 Fr|lunda  18 12  3  2  1  59-31   41
+OL,5,B 2 Fr|lunda  19 12  4  2  1  61-34   41
 OL,6,B 3 Lule}     19 10  5  3  1  51-44   37
 OL,7,B 4 SDE       19  7  7  4  1  38-35   30
 OL,8,B 5 Skellefte 18  6  8  2  2  39-41   24
@@ -42,7 +42,7 @@ OL,9,B 6 Djurg}rde 18  7  8  0  3  41-50   24
 OL,10,B 7 Modo      19  6  9  1  3  37-47   23
 OL,11,B 8 F{rjestad 19  6 12  1  0  44-58   20
 OL,12,C 9 HV71      19  3 10  3  3  41-57   18
-OL,13,C10 Link|ping 18  1 11  2  4  19-50   11
+OL,13,C10 Link|ping 19  2 11  2  4  22-52   14
 OL,14,G
 OL,15,G
 OL,16,G

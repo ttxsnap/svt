@@ -64,7 +64,7 @@ OL,4,C20/12FCharlton    - Arsenal       0-3
 OL,5,G     FMan City    - Everton       5-1
 OL,6,G     FLiverpool   - Crystal P     1-1
 OL,7,G     FWest Ham    - Birmingham    1-2
-OL,8,G     GMan United  - Tottenham
+OL,8,G     FMan United  - Tottenham     0-1
 OL,9,C9/1  GLondon City - West Ham
 OL,10,C10/1 GAston Villa - Everton
 OL,11,G     GCrystal P   - Man United
@@ -89,8 +89,8 @@ OL,2,G
 OL,3,B 1 Chelsea       13 10  3  0  36-7   33
 OL,4,G 2 Man City      13  9  2  2  35-17  29
 OL,5,G 3 London City   13  8  2  3  33-19  26
-OL,6,G 4 Tottenham     12  7  2  3  29-19  23
-OL,7,G 5 Man United    12  6  4  2  15-13  22
+OL,6,G 4 Tottenham     13  8  2  3  30-19  26
+OL,7,G 5 Man United    13  6  4  3  15-14  22
 OL,8,G 6 Arsenal       13  5  6  2  18-12  21
 OL,9,G 7 Liverpool     13  4  4  5  22-19  16
 OL,10,G 8 West Ham      13  5  1  7  14-22  16
@@ -166,27 +166,27 @@ SC,0007
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Tyska ligan damer      C 7/12
-OL,2,C13/12FStuttgart   - RB Leipzig    1-1
-OL,3,C14/12FLeverkusen  - K|ln          1-1
-OL,4,C18/12FFrankfurt   - Freiburg      3-0
-OL,5,C19/12FK|ln        - Stuttgart     2-0
-OL,6,G     FN~rnberg    - W Bremen      2-1
-OL,7,C20/12FRB Leipzig  - Hoffenheim    1-0
-OL,8,G     GHamburg     - B M~nchen
-OL,9,G     GMainz       - Leverkusen
-OL,10,C21/12GWolfsburg   - U Berlin
-OL,11,C15/1 GLeverkusen  - RB Leipzig
-OL,12,C16/1 GWolfsburg   - N~rnberg
-OL,13,G     GW Bremen    - Mainz
-OL,14,C17/1 GFreiburg    - Hamburg
-OL,15,G     GB M~nchen   - U Berlin
-OL,16,G     GK|ln        - Frankfurt
-OL,17,C18/1 GStuttgart   - Hoffenheim
-OL,18,C22/1 GMainz       - B M~nchen
-OL,19,C23/1 GWolfsburg   - Leverkusen
-OL,20,G     GHoffenheim  - K|ln
-OL,21,C24/1 GU Berlin    - Freiburg
-OL,22,G     GHamburg     - Stuttgart
+OL,2,C14/12FLeverkusen  - K|ln          1-1
+OL,3,C18/12FFrankfurt   - Freiburg      3-0
+OL,4,C19/12FK|ln        - Stuttgart     2-0
+OL,5,G     FN~rnberg    - W Bremen      2-1
+OL,6,C20/12FRB Leipzig  - Hoffenheim    1-0
+OL,7,G     FHamburg     - B M~nchen     1-3
+OL,8,G     FMainz       - Leverkusen    2-1
+OL,9,C21/12GWolfsburg   - U Berlin
+OL,10,C15/1 GLeverkusen  - RB Leipzig
+OL,11,C16/1 GWolfsburg   - N~rnberg
+OL,12,G     GW Bremen    - Mainz
+OL,13,C17/1 GFreiburg    - Hamburg
+OL,14,G     GB M~nchen   - U Berlin
+OL,15,G     GK|ln        - Frankfurt
+OL,16,C18/1 GStuttgart   - Hoffenheim
+OL,17,C22/1 GMainz       - B M~nchen
+OL,18,C23/1 GWolfsburg   - Leverkusen
+OL,19,G     GHoffenheim  - K|ln
+OL,20,C24/1 GU Berlin    - Freiburg
+OL,21,G     GHamburg     - Stuttgart
+OL,22,G     GN~rnberg    - Frankfurt
 OL,23,T]G          Tabell f|ljer >>>
 PN,35008
 SC,0008
@@ -194,10 +194,10 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Tyska ligan damer      C 8/12
 OL,2,G
-OL,3,B 1 B M~nchen     12 12  0  0  42-9   36
+OL,3,B 1 B M~nchen     13 13  0  0  45-10  39
 OL,4,G 2 Wolfsburg     12 10  0  2  34-14  30
 OL,5,G 3 Frankfurt     13  9  2  2  28-12  29
-OL,6,G 4 Leverkusen    12  7  2  3  22-15  23
+OL,6,G 4 Leverkusen    13  7  2  4  23-17  23
 OL,7,G 5 K|ln          13  7  2  4  22-16  23
 OL,8,G 6 W Bremen      13  6  2  5  24-20  20
 OL,9,G 7 Hoffenheim    13  5  1  7  18-18  16
@@ -206,8 +206,8 @@ OL,11,G 9 Freiburg      13  4  1  8  13-24  13
 OL,12,G10 U Berlin      12  3  3  6  15-22  12
 OL,13,G11 Stuttgart     13  3  3  7  14-29  12
 OL,14,G12 N~rnberg      13  3  2  8  18-31  11
-OL,15,F13 Hamburg       12  2  3  7  20-25   9
-OL,16,F14 Mainz         12  1  1 10   7-36   4
+OL,15,F13 Hamburg       13  2  3  8  21-28   9
+OL,16,F14 Mainz         13  2  1 10   9-37   7
 OL,17,G
 OL,18,G
 OL,19,G

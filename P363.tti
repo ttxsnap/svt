@@ -15,7 +15,7 @@ OL,9,G     FMinnesota  - Montreal    3-4C  SD
 OL,10,G     FWinnipeg   - Dallas      4-2
 OL,11,G     FVancouver  - San Jose    1-2
 OL,12,C20/12FChicago    - Ottawa      2-5
-OL,13,GG     Boston     - Philadelph
+OL,13,G     FBoston     - Philadelph  1-4
 OL,14,GG     Detroit    - Tampa Bay
 OL,15,GG     Winnipeg   - Dallas
 OL,16,GG     Buffalo    - Los Angele
@@ -37,8 +37,8 @@ OL,4,B 1 Ottawa       38 23 10  5 122-104  51
 OL,5,B 2 Florida      36 21 10  5 119-102  47
 OL,6,B 3 Tampa Bay    35 20 11  4 113-105  44
 OL,7,G 4 Montreal     37 18 12  7 108-111  43
-OL,8,G 5 Boston       35 19 15  1 120-110  39
-OL,9,G 6 Buffalo      35 17 13  5 112-116  39
+OL,8,G 5 Buffalo      35 17 13  5 112-116  39
+OL,9,G 6 Boston       36 19 16  1 121-114  39
 OL,10,G 7 Toronto      37 12 19  6 105-124  30
 OL,11,G 8 Detroit      35 12 18  5  91-111  29
 OL,12,G
@@ -48,7 +48,7 @@ OL,15,B 2 New Jersey   36 27  9  0 148-100  54
 OL,16,B 3 NY Islanders 35 16 12  7 101-101  39
 OL,17,G 4 NY Rangers   36 18 16  2 100-113  38
 OL,18,G 5 Washington   33 18 15  0 118-112  36
-OL,19,G 6 Philadelphia 37 14 17  6 101-118  34
+OL,19,G 6 Philadelphia 38 15 17  6 105-119  36
 OL,20,G 7 Columbus     34 16 17  1  93-111  33
 OL,21,G 8 Pittsburgh   36 15 18  3 112-123  33
 OL,22,G

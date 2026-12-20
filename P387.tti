@@ -1,19 +1,47 @@
 DE,SVT1 HD
-PN,38700
-SC,0000
+PN,38701
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
-OL,3,BFotboll Serie A                   20:45
-OL,4,GAtalanta        - Napoli          X - X
-OL,5,G
-OL,6,BFotboll Bundesliga
-OL,7,GFreiburg     - Stuttgart    1 - 1B15:30
-OL,8,CSuzuki 16          Mittelst{dt 48
+OL,3,BFotboll Serie A
+OL,4,FAtalanta         - Napoli           2-2
+OL,5,CKessi` 40 str      H|jlund 15
+OL,6,CKrstovic 67        McTominay 45+1
+OL,7,G
+OL,8,BFotboll Bundesliga
+OL,9,FFreiburg         - Stuttgart        2-1
+OL,10,CSuzuki 16          Mittelst{dt 48
+OL,11,CGoto 90+4         AUtv: Stiller 89
+OL,12,G
+OL,13,FU Berlin         - Hoffenheim       1-5
+OL,14,CQuerfeld 79        Daghim 7
+OL,15,C                   Hlozek 14
+OL,16,C                   Daghim 43
+OL,17,C                   Coufal 64
+OL,18,C                   L{ssig 90
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,38702
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BFotboll Bundesliga
+OL,4,FSchalke 04       - M|nchengladbach  2-1
+OL,5,CHwang 30           Kleindienst 50
+OL,6,CAyhan 90+4
+OL,7,G
+OL,8,G
 OL,9,G
-OL,10,GU Berlin     - Hoffenheim   X - XB17:30
+OL,10,G
 OL,11,G
-OL,12,GSchalke 04   - M|nchengladb X - XB19:30
+OL,12,G
 OL,13,G
 OL,14,G
 OL,15,G
