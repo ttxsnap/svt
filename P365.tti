@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Po{ngliga NHL         C 2/3
 OL,2,G
-OL,3,BSenast {ndrad 2026-12-20
+OL,3,BSenast {ndrad 2026-12-21
 OL,4,G                            S- M- A-  P
 OL,5,F 1GConnor McDavid      EDMF38-25-55- 80
 OL,6,F 2GLeon Draisaitl      EDMF38-31-35- 66
@@ -41,15 +41,15 @@ OL,8,F 4GKirill Kaprizov     MINF35-23-31- 54
 OL,9,F 5GMacklin Celebrini   SJSF37-15-37- 52
 OL,10,F 6GJack Hughes         NJDF36-17-32- 49
 OL,11,F 7GSebastian Antero A  CARF35-19-28- 47
-OL,12,F 8GKyle Connor         WPGF37-26-19- 45
-OL,13,F 9GJason Robertson     DALF34-18-25- 43
-OL,14,F10GMatthew Boldy       MINF38-17-26- 43
-OL,15,F11GJack Eichel         VGKF36-13-30- 43
-OL,16,F12GCutter Gauthier     ANAF36-29-13- 42
-OL,17,F13GMikko Rantanen      DALF34-17-25- 42
-OL,18,F14GMatthew Tkachuk     FLAF34- 9-33- 42
-OL,19,F15GTim Stutzle         OTTF37-19-22- 41
-OL,20,F16GMark Scheifele      WPGF37-13-28- 41
+OL,12,F 8GKyle Connor         WPGF38-26-20- 46
+OL,13,F 9GJason Robertson     DALF35-18-26- 44
+OL,14,F10GTim Stutzle         OTTF38-20-23- 43
+OL,15,F11GMatthew Boldy       MINF38-17-26- 43
+OL,16,F12GJack Eichel         VGKF36-13-30- 43
+OL,17,F13GCutter Gauthier     ANAF36-29-13- 42
+OL,18,F14GMikko Rantanen      DALF34-17-25- 42
+OL,19,F15GMark Scheifele      WPGF38-13-29- 42
+OL,20,F16GMatthew Tkachuk     FLAF34- 9-33- 42
 OL,21,F17GQuinn Hughes        MINF32- 8-33- 41
 OL,22,F18GMitchell Marner     VGKF34- 7-34- 41
 OL,23,T]G         Svenskar f|ljer >>>
@@ -59,11 +59,11 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Po{ngliga NHL svenskarC 3/3
 OL,2,G
-OL,3,BSenast {ndrad 2026-12-20
+OL,3,BSenast {ndrad 2026-12-21
 OL,4,G                            S- M- A-  P
 OL,5,F 1CFilip Forsberg      NSHF35-13-27- 40
 OL,6,F 2CLeo Carlsson        ANAF32-10-26- 36
-OL,7,F 3CLucas Raymond       DETF35-13-21- 34
+OL,7,F 3CLucas Raymond       DETF36-13-22- 35
 OL,8,F 4CIvar Stenberg       SJSF39-15-17- 32
 OL,9,F 5CMika Zibanejad      NYRF35-12-20- 32
 OL,10,F 6CErik Karlsson       PITF36- 6-26- 32
@@ -71,7 +71,7 @@ OL,11,F 7CJoel Eriksson Ek    MINF38-14-17- 31
 OL,12,F 8CRasmus Dahlin       BUFF32- 8-22- 30
 OL,13,F 9CWilliam Nylander    TORF37-12-16- 28
 OL,14,F10CAdrian Kempe        LAKF32-10-17- 27
-OL,15,F11CViktor Arvidsson    DETF35-10-15- 25
+OL,15,F11CViktor Arvidsson    DETF36-10-15- 25
 OL,16,F12CPhilip Broberg      STLF37- 8-17- 25
 OL,17,F13CElias Pettersson    VANF27- 7-18- 25
 OL,18,F14CJesper Bratt        NJDF31- 4-20- 24

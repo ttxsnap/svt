@@ -4,26 +4,26 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 1/11
-OL,3,BIshockey NHL
-OL,4,FBoston          - Philadelphia      1-4
-OL,5,C(1-2,0-1,0-1)
-OL,6,G
-OL,7,CF|rsta:G0-1 (7.57) Noah Cates (York/
-OL,8,GMartone), 0-2 (12.36) Noah Cates (
-OL,9,GDrysdale), 1-2 (16.44) Charlie McAvoy (
-OL,10,GIvan/Mittelstadt)
-OL,11,CAndra:G1-3 (34.37) Christian Dvorak (
-OL,12,GSanheim/Zegras)
-OL,13,CTredje:G1-4 (55.54) Michael Bunting (
-OL,14,GCouturier)
-OL,15,G
-OL,16,CSkott:G24-30 (5-13,10-10,9-7)
-OL,17,CUtv,GPHI: 1x2
-OL,18,CDomare:GJordan Samuels-Thomas,Garrett R
-OL,19,CPublik:G
-OL,20,G
-OL,21,G
+OL,2,BIshockey NHL                     G 1/8
+OL,3,FColorado        - Seattle           5-4
+OL,4,C(1-2,2-0,1-2,1-0)
+OL,5,CF|rsta:G1-0 5/4 (10.16) Nathan MacKinno
+OL,6,G(Makar/Hughes), 1-1 (13.43) Matthew Woo
+OL,7,G1-2 (15.06) Brandon Montour (Kakko/
+OL,8,GEberle),
+OL,9,CAndra:G2-2 (28.03) Zachary L'Heureux (
+OL,10,GRoy), 3-2 (30.42) Sam Malinski (Hughes/
+OL,11,GReilly)
+OL,12,CTredje:G3-3 (40.23) Jared McCann (
+OL,13,GStephenson/Gaudreau), 3-4 (46.27)
+OL,14,GMatthew Beniers (Mahura), 4-4 (59.37)
+OL,15,GNathan MacKinnon (Makar/Nelson)
+OL,16,CFj{rde:G5-4 (62.02) Nazem Kadri
+OL,17,G
+OL,18,CSkott:G33-31 (10-9,11-9,10-12,2-1)
+OL,19,CUtv,GSEA: 4x2
+OL,20,CDomare:GTom Chmielewski,Peter MacDougal
+OL,21,CPublik:G
 OL,22,G
 OL,23,T]G
 PN,32802
@@ -31,25 +31,25 @@ SC,0002
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 2/11
-OL,3,BIshockey NHL
-OL,4,FChicago         - Ottawa            2-5
-OL,5,C(0-2,0-1,2-2)
-OL,6,CF|rsta:G0-1 (5.18) Jordan Spence (Chabo
-OL,7,G/Batherson), 0-2 5/4 (7.14) Drake
-OL,8,GBatherson (Stutzle/Sanderson)
-OL,9,CAndra:G0-3 (38.15) Michael Amadio (
-OL,10,GZetterlund/Greig)
-OL,11,CTredje:G0-4 (45.39) Drake Batherson (
-OL,12,GKleven), 1-4 (47.57) Sam Rinzel (Greene
-OL,13,G/Greenway), 2-4 (57.55) Oliver Moore (
-OL,14,GDonato/Ter{v{inen), 2-5 (58.53) Tim
-OL,15,GStutzle (Giroux/Kleven)
-OL,16,G
-OL,17,CSkott:G29-28 (6-9,4-11,19-8)
-OL,18,CUtv,GCHI: 6x2 1x10 OTT: 4x2 1x10
-OL,19,CDomare:GKelly Sutherland,Chris Schlenke
-OL,20,CPublik:G
+OL,2,BIshockey NHL                     G 2/8
+OL,3,FNew Jersey      - Nashville         2-3
+OL,4,C(1-0,1-1,0-2)
+OL,5,G
+OL,6,CF|rsta:G1-0 (4.10) Timo Meier (Chisholm
+OL,7,GHughes)
+OL,8,CAndra:G1-1 (27.23) Adam Wilsby (Josi/
+OL,9,GStamkos), 2-1 (31.06) Timo Meier (
+OL,10,GSilayev)
+OL,11,CTredje:G2-2 (49.17) Nils H|glander (
+OL,12,GForsberg), 2-3 (52.09) Shane Wright (
+OL,13,GJosi)
+OL,14,G
+OL,15,CSkott:G21-29 (5-8,7-13,9-8)
+OL,16,CUtv,GNJD: 6x2 NSH: 2x2
+OL,17,CDomare:GFrederick L'Ecuyer,Mitch Dunnin
+OL,18,CPublik:G
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -58,26 +58,26 @@ SC,0003
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 3/11
-OL,3,BIshockey NHL
-OL,4,FVancouver       - San Jose          1-2
-OL,5,C(0-1,1-1,0-0)
-OL,6,G
-OL,7,CF|rsta:G0-1 (9.59) Ivar Stenberg (
-OL,8,GCelebrini/Smith)
-OL,9,CAndra:G1-1 (26.01) Brendan Gallagher (
-OL,10,GQuillan), 1-2 (39.03) Cameron Lund (
-OL,11,GKesselring/Nurse)
-OL,12,CTredje:G
-OL,13,G
-OL,14,CSkott:G28-21 (8-5,11-9,9-7)
-OL,15,CUtv,GVAN: 3x5 2x2 SJS: 3x5 1x2
-OL,16,CDomare:GGraedy Hamilton,Eric Furlatt
-OL,17,CPublik:G17459
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
+OL,2,BIshockey NHL                     G 3/8
+OL,3,FNY Islanders    - NY Rangers        4-3
+OL,4,C(0-1,2-1,1-1,1-0)
+OL,5,G
+OL,6,CF|rsta:G0-1 (4.11) Gabriel Perreault (
+OL,7,GPettersson/Morrow)
+OL,8,CAndra:G0-2 5/4 (23.53) Alexis Lafrenier
+OL,9,G(Perreault/Fox), 1-2 (26.06) Matthew
+OL,10,GSchaefer (Eklund/Barzal), 2-2 (29.24)
+OL,11,GQuinn Finley (Palat/Barzal)
+OL,12,CTredje:G3-2 4/5 (40.36) Jean-Gabriel
+OL,13,GPageau (Cizikas), 3-3 (58.15) Alexis
+OL,14,GLafreniere (Miller/Cuylle)
+OL,15,CFj{rde:G4-3 (61.47) Matthew Schaefer (
+OL,16,GHolmstr|m)
+OL,17,G
+OL,18,CSkott:G30-27 (10-7,7-12,11-8,2-0)
+OL,19,CUtv,GNYI: 4x2 1x5 NYR: 4x2 1x5 1x10
+OL,20,CDomare:GTJ Luxmore,Mike Sullivan
+OL,21,CPublik:G
 OL,22,G
 OL,23,T]G
 PN,32804
@@ -85,52 +85,52 @@ SC,0004
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 4/11
-OL,3,FColumbus        - Los Angeles       6-5
-OL,4,C(1-2,0-1,4-2,0-0,1-0)
-OL,5,CF|rsta:G0-1 (3.28) Alex Laferriere (
-OL,6,GKempe/Panarin), 0-2 5/4 (10.03) Alex
-OL,7,GLaferriere (Clarke/Panarin), 1-2
-OL,8,G(19.57) Denton Mateychuk
-OL,9,CAndra:G1-3 (36.14) Alex Laferriere (
-OL,10,GGustafsson/Panarin)
-OL,11,CTredje:G2-3 (41.46) Adam Fantilli (
-OL,12,GNichushkin/Monahan), 2-4 (43.05) Alex
-OL,13,GTurcotte 3-4 (43.46) Damon Severson (
-OL,14,GWerenski/Nichushkin), 4-4 (49.08)
-OL,15,GCharlie Coyle (Werenski/Nichushkin),
-OL,16,G4-5 (53.01) Mikey Anderson (Panarin/
-OL,17,GKempe), 5-5 (55.01) Cole Sillinger (
-OL,18,GNichushkin/Mateychuk),
-OL,19,CFj{rde:G
-OL,20,CAvg|rande str:G6-5 (65.01) Kent Johnson
-OL,21,CSkott:G31-37 (10-11,6-14,13-8,2-4)
-OL,22,CUtv,GCBJ: 4x2 2x10 LAK: 3x2
+OL,2,BIshockey NHL                     G 4/8
+OL,3,FEdmonton        - Anaheim           3-2
+OL,4,C(0-0,1-1,2-1)
+OL,5,G
+OL,6,CF|rsta:G
+OL,7,CAndra:G1-0 (29.52) Leon Draisaitl (
+OL,8,GMcDavid/Emberson), 1-1 (34.10) Mikael
+OL,9,GGranlund (Sennecke/Helleson)
+OL,10,CTredje:G2-1 (43.50) Connor McDavid (
+OL,11,GDraisaitl/Bouchard), 3-1 4/5 (51.34)
+OL,12,GKasperi Kapanen (Ekholm/Joseph), 3-2
+OL,13,G(59.18) Judd Caulfield (LaCombe/
+OL,14,GCarlsson)
+OL,15,G
+OL,16,CSkott:G23-36 (5-10,7-10,11-16)
+OL,17,CUtv,GEDM: 6x2 ANA: 3x2
+OL,18,CDomare:GStephen Hiff,Eric Furlatt
+OL,19,CPublik:G
+OL,20,G
+OL,21,G
+OL,22,G
 OL,23,T]G
 PN,32805
 SC,0005
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 5/11
-OL,3,FWashington      - St Louis          2-5
-OL,4,C(0-0,1-1,1-4)
+OL,2,BIshockey NHL                     G 5/8
+OL,3,FBuffalo         - Los Angeles       5-2
+OL,4,C(1-1,1-0,3-1)
 OL,5,G
-OL,6,CF|rsta:G
-OL,7,CAndra:G0-1 (22.29) Connor McMichael (
-OL,8,GBarron/McTavish), 1-1 5/4 (26.59) Dylan
-OL,9,GStrome (Kyrou/Hutson)
-OL,10,CTredje:G1-2 5/4 (40.49) Robert Thomas (
-OL,11,GNeighbours/Broberg), 2-2 (53.08) Ryan
-OL,12,GLeonard (Protas/Roy), 2-3 (56.50) Dylan
-OL,13,GHolloway 2-4 (58.24) Aleksanteri
-OL,14,GKaskim{ki (Stenberg/Thomas), 2-5
-OL,15,G(58.58) Alexey Toropchenko (Suter),
+OL,6,CF|rsta:G1-0 (3.43) Josh Doan (Benson/
+OL,7,GSchneider), 1-1 5/4 (8.17) Mats
+OL,8,GZuccarello (Gustafsson/Haula)
+OL,9,CAndra:G2-1 (32.45) Rasmus Dahlin (Quinn
+OL,10,GPower)
+OL,11,CTredje:G3-1 (45.17) Zach Benson (
+OL,12,GThompson), 3-2 (45.34) Kevin Fiala (
+OL,13,GZuccarello), 4-2 (58.55) Zach Benson (
+OL,14,GNorris/Danforth), 5-2 (59.44) Josh Doan
+OL,15,G(Thompson)
 OL,16,G
-OL,17,CSkott:G30-25 (14-6,13-10,3-9)
-OL,18,CUtv,GWSH: 3x2 1x10 STL: 4x2
-OL,19,CDomare:GJustin Kea,Chris Rooney
-OL,20,CPublik:G18347
+OL,17,CSkott:G31-28 (7-13,14-7,10-8)
+OL,18,CUtv,GBUF: 2x2 LAK: 1x2
+OL,19,CDomare:GMorgan MacPhee,Jon McIsaac
+OL,20,CPublik:G
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -139,24 +139,24 @@ SC,0006
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 6/11
-OL,3,FToronto         - Tampa Bay         1-5
-OL,4,C(0-2,1-1,0-2)
+OL,2,BIshockey NHL                     G 6/8
+OL,3,FDetroit         - Tampa Bay         4-1
+OL,4,C(0-0,2-1,2-0)
 OL,5,G
-OL,6,CF|rsta:G0-1 (14.07) Victor Hedman (
-OL,7,GCernak/Mikheyev), 0-2 5/4 (18.53) Jake
-OL,8,GGuentzel (Carlson/Kucherov)
-OL,9,CAndra:G1-2 (28.10) Darren Raddysh (
-OL,10,GTavares), 1-3 5/4 (38.32) Nikita
-OL,11,GKucherov (Carlson/Point)
-OL,12,CTredje:G1-4 (57.12) Victor Hedman (
-OL,13,GGirgensons/McDonagh), 1-5 (57.57)
-OL,14,GNikita Kucherov
-OL,15,G
-OL,16,CSkott:G34-32 (7-9,15-11,12-12)
-OL,17,CUtv,GTOR: 5x2 1x5 TBL: 2x2 1x5
-OL,18,CDomare:GBrandon Blandina,Jon McIsaac
-OL,19,CPublik:G18838
+OL,6,CF|rsta:G
+OL,7,CAndra:G0-1 (29.41) Nikita Kucherov 1-1
+OL,8,G5/4 (31.42) Justin Faulk (Dach/Copp),
+OL,9,G2-1 (36.37) Simon Edvinsson (Raymond/
+OL,10,GSeider),
+OL,11,CTredje:G3-1 5/4 (53.46) J.T. Compher (
+OL,12,GFaulk/Dach), 4-1 (58.13) Alex DeBrincat
+OL,13,G(Finnie/Copp)
+OL,14,G
+OL,15,CSkott:G28-23 (10-6,14-10,4-7)
+OL,16,CUtv,GDET: 4x2 TBL: 5x2
+OL,17,CDomare:GKyle Rehman,Brandon Schrader
+OL,18,CPublik:G18488
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G
@@ -166,26 +166,26 @@ SC,0007
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 7/11
-OL,3,FMinnesota       - Montreal          3-4
-OL,4,C(0-2,1-0,2-1,0-1)
-OL,5,CF|rsta:G0-1 (5.24) Cole Caufield (
-OL,6,GSlafkovsky/Suzuki), 0-2 (13.06) Nick
-OL,7,GSuzuki (Hutson/Caufield)
-OL,8,CAndra:G1-2 5/4 (36.40) Kirill Kaprizov
-OL,9,GHughes/Boldy)
-OL,10,CTredje:G2-2 (45.11) Bobby Brink (Colema
-OL,11,G), 2-3 (46.33) Alex Newhook (Kapanen/
-OL,12,GCarrier), 3-3 5/4 (48.25) Kirill
-OL,13,GKaprizov (Hughes/Boldy)
-OL,14,CFj{rde:G3-4 (60.36) Dylan Larkin (
-OL,15,GMatheson)
-OL,16,G
-OL,17,CSkott:G45-20 (16-6,17-5,12-8,0-1)
-OL,18,CUtv,GMIN: 1x2 MTL: 6x2
-OL,19,CDomare:GCody Beach,Furman South
-OL,20,CPublik:G19061
-OL,21,G
+OL,2,BIshockey NHL                     G 7/8
+OL,3,FWinnipeg        - Dallas            3-5
+OL,4,C(0-2,1-1,2-2)
+OL,5,G
+OL,6,CF|rsta:G0-1 (9.54) Jamie Benn (
+OL,7,GCapobianco/Harley), 0-2 (14.15) Sam
+OL,8,GSteel (Blackwell/Lundkvist)
+OL,9,CAndra:G0-3 (33.25) Colin Blackwell (
+OL,10,GLundkvist/B{ck), 1-3 5/4 (37.31) Cole
+OL,11,GPerfetti (Scheifele/Connor)
+OL,12,CTredje:G1-4 5/4 (44.46) Jamie Benn (
+OL,13,GRobertson/Johnston), 2-4 (45.47) Viggo
+OL,14,GBj|rk (Barron), 2-5 (58.08) Wyatt
+OL,15,GJohnston (Benn), 3-5 (59.09) Adam Lowry
+OL,16,G(Ferraro)
+OL,17,G
+OL,18,CSkott:G26-38 (5-15,9-16,12-7)
+OL,19,CUtv,GWPG: 4x2 DAL: 3x2
+OL,20,CDomare:GPierre Lambert,Corey Syvret
+OL,21,CPublik:G13163
 OL,22,G
 OL,23,T]G
 PN,32808
@@ -193,106 +193,25 @@ SC,0008
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 8/11
-OL,3,FWinnipeg        - Dallas            4-2
-OL,4,C(1-1,2-0,1-1)
+OL,2,BIshockey NHL                     G 8/8
+OL,3,FBoston          - Philadelphia      1-4
+OL,4,C(1-2,0-1,0-1)
 OL,5,G
-OL,6,CF|rsta:G0-1 5/4 (6.04) Wyatt Johnston (
-OL,7,GHintz), 1-1 (12.17) Morgan Barron (
-OL,8,GFerraro/Iafallo)
-OL,9,CAndra:G2-1 (29.20) Kyle Connor (Bj|rk/
-OL,10,GMorrissey), 3-1 (30.11) Alex Iafallo (
-OL,11,GSamberg/Mercer)
-OL,12,CTredje:G3-2 5/4 (46.41) Wyatt Johnston
-OL,13,GRobertson/Benn), 4-2 (58.26) Gabriel
-OL,14,GVilardi (Samberg)
-OL,15,G
-OL,16,CSkott:G28-32 (6-15,10-5,12-12)
-OL,17,CUtv,GWPG: 5x2 DAL: 5x2
-OL,18,CDomare:GPierre Lambert,Alex Lepkowski
-OL,19,CPublik:G13789
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,32809
-SC,0009
-PS,8100
-CT,8,T
-OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 9/11
-OL,3,FEdmonton        - Utah              3-2
-OL,4,C(1-0,1-0,0-2,1-0)
-OL,5,G
-OL,6,CF|rsta:G1-0 (8.25) Mathieu Joseph (
-OL,7,GDickinson/Formenton)
-OL,8,CAndra:G2-0 5/4 (37.16) Evan Bouchard (
-OL,9,GDraisaitl/McDavid)
-OL,10,CTredje:G2-1 (44.20) John Marino 2-2
-OL,11,G(52.36) John Marino (McBain/Schmidt),
-OL,12,CFj{rde:G3-2 (60.47) Connor McDavid (
-OL,13,GJarry/Draisaitl)
+OL,6,CF|rsta:G0-1 (7.57) Noah Cates (York/
+OL,7,GMartone), 0-2 (12.36) Noah Cates (
+OL,8,GDrysdale), 1-2 (16.44) Charlie McAvoy (
+OL,9,GIvan/Mittelstadt)
+OL,10,CAndra:G1-3 (34.37) Christian Dvorak (
+OL,11,GSanheim/Zegras)
+OL,12,CTredje:G1-4 (55.54) Michael Bunting (
+OL,13,GCouturier)
 OL,14,G
-OL,15,CSkott:G27-20 (9-5,12-5,5-10,1-0)
-OL,16,CUtv,GEDM: 3x2 UTA: 3x2
-OL,17,CDomare:GCorey Syvret,Stephen Hiff
-OL,18,CPublik:G18044
+OL,15,CSkott:G24-30 (5-13,10-10,9-7)
+OL,16,CUtv,GPHI: 1x2
+OL,17,CDomare:GJordan Samuels-Thomas,Garrett R
+OL,18,CPublik:G17850
 OL,19,G
 OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,32810
-SC,0010
-PS,8100
-CT,8,T
-OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G10/11
-OL,3,FFlorida         - Calgary           4-1
-OL,4,C(3-0,1-1,0-0)
-OL,5,G
-OL,6,CF|rsta:G1-0 (4.18) Matthew Tkachuk (
-OL,7,GBennett/Jones), 2-0 (15.21) Carter
-OL,8,GVerhaeghe (Tkachuk), 3-0 (17.13) Sam
-OL,9,GReinhart (Forsling/Tkachuk)
-OL,10,CAndra:G3-1 (21.59) Matvei Gridin (
-OL,11,GPospisil/Huberdeau), 4-1 (33.17) Seth
-OL,12,GJones (Reinhart/Barkov)
-OL,13,CTredje:G
-OL,14,G
-OL,15,CSkott:G29-31 (12-12,9-10,9-9)
-OL,16,CUtv,GFLA: 3x2 1x5 3x10 CGY: 1x5 1x2 2x1
-OL,17,CDomare:GMichael Markovic,Gord Dwyer
-OL,18,CPublik:G18917
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,32811
-SC,0011
-PS,8100
-CT,8,T
-OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G11/11
-OL,3,FNew Jersey      - Boston            5-2
-OL,4,C(2-1,2-0,1-1)
-OL,5,G
-OL,6,CF|rsta:G0-1 5/4 (4.24) John-Jason Peter
-OL,7,G(McAvoy/Geekie), 1-1 (9.20) Arseni
-OL,8,GGritsyuk 2-1 5/4 (12.35) Nico Hischier
-OL,9,G(Hughes),
-OL,10,CAndra:G3-1 5/4 (27.24) Anthony Mantha (
-OL,11,GGritsyuk/Meier), 4-1 (36.42) Luke Hughe
-OL,12,G(Gritsyuk/Siegenthaler)
-OL,13,CTredje:G4-2 (56.39) Jonathan Aspirot (
-OL,14,GPastrnak/Mittelstadt), 5-2 (59.51) Jack
-OL,15,GHughes (Brown/Meier)
-OL,16,G
-OL,17,CSkott:G39-29 (16-10,14-11,9-8)
-OL,18,CUtv,GNJD: 4x2 1x5 BOS: 7x2 1x5
-OL,19,CDomare:GTJ Luxmore,Francois St-Laurent
-OL,20,CPublik:G16514
 OL,21,G
 OL,22,G
 OL,23,T]G

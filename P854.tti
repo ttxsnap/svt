@@ -9,19 +9,19 @@ OL,4,FChicago      - Ottawa               2-5
 OL,5,C(0-2,0-1,2-2)
 OL,6,FBoston       - Philadelphia         1-4
 OL,7,C(1-2,0-1,0-1)
-OL,8,GDetroit      - Tampa Bay    X - XB23:00
-OL,9,C(X-X,X-X,X-X)
-OL,10,GWinnipeg     - Dallas       X - XB23:00
-OL,11,C(X-X,X-X,X-X)
-OL,12,GBuffalo      - Los Angeles  X - XB00:00
-OL,13,C(X-X,X-X,X-X)
-OL,14,GNew Jersey   - Nashville    X - XB01:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GNY Islanders - NY Rangers   X - XB01:00
-OL,17,C(X-X,X-X,X-X)
-OL,18,GEdmonton     - Anaheim      X - XB01:00
-OL,19,C(X-X,X-X,X-X)
-OL,20,GColorado     - Seattle      X - XB02:00
-OL,21,C(X-X,X-X,X-X)
+OL,8,FDetroit      - Tampa Bay            4-1
+OL,9,C(0-0,2-1,2-0)
+OL,10,FWinnipeg     - Dallas               3-5
+OL,11,C(0-2,1-1,2-2)
+OL,12,FBuffalo      - Los Angeles          5-2
+OL,13,C(1-1,1-0,3-1)
+OL,14,FNew Jersey   - Nashville            2-3
+OL,15,C(1-0,1-1,0-2)
+OL,16,FNY Islanders - NY Rangers           4-3
+OL,17,C(0-1,2-1,1-1,1-0)
+OL,18,FEdmonton     - Anaheim              3-2
+OL,19,C(0-0,1-1,2-1)
+OL,20,FColorado     - Seattle              5-4
+OL,21,C(1-2,2-0,1-2,1-0)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330
