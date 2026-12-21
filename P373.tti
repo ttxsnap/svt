@@ -84,52 +84,52 @@ PN,37304
 SC,0004
 PS,8100
 CT,8,T
-OL,1,T]GBASKET VM-kval herrar, grupp L C 4/5
+OL,1,G                                 G 4/5
 OL,2,G
-OL,3,C27/11FEstland   - Frankrike  73-81
-OL,4,G     CSverige  F- Ungern     88-81
-OL,5,G     FSlovenien - Finland    92-107
-OL,6,C30/11FFinland   - Estland    63-88
-OL,7,G     FUngern    - Slovenien  76-88
-OL,8,G     FFrankrike -CSverige  F130-126 CEF
-OL,9,C25/2 GSlovenien - Frankrike
-OL,10,G     CSverige  G- Finland
-OL,11,G     GEstland   - Ungern
-OL,12,C28/2 GFrankrike - Estland
-OL,13,G     GFinland   - Slovenien
-OL,14,G     GUngern    -CSverige
+OL,3,G
+OL,4,G
+OL,5,G
+OL,6,G
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
 OL,15,G
-OL,16,B 1 Frankrike    10  9  1   892-772   19
-OL,17,B 2 Finland      10  6  4   815-814   16
-OL,18,B 3 Slovenien    10  5  5   852-853   15
-OL,19,G 4 Sverige      10  5  5   863-879   15
-OL,20,G 5 Ungern       10  4  6   807-829   14
-OL,21,G 6 Estland      10  4  6   804-808   14
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
 OL,22,G
 OL,23,T]G    EM-kval damer, grupp H >>>
 PN,37305
 SC,0005
 PS,8100
 CT,8,T
-OL,1,T]GBASKET EM-kval damer, grupp H  C 5/5
-OL,2,G
-OL,3,C12/11FLitauen   - Finland    74-76
-OL,4,G     FBelgien   -CSverige  F 93-78
-OL,5,C15/11FFinland   - Litauen    74-69
-OL,6,G     CSverige  F- Belgien    74-81
-OL,7,C11/2 GFinland   - Belgien
-OL,8,G     GLitauen   -CSverige
-OL,9,C14/2 GBelgien   - Litauen
-OL,10,G     CSverige  G- Finland
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
+OL,1,                                  G 5/5
+OL,2,
+OL,3,
+OL,4,
+OL,5,
+OL,6,
+OL,7,
+OL,8,
+OL,9,
+OL,10,
+OL,11,
+OL,12,
+OL,13,
+OL,14,
 OL,15,G
-OL,16,B 1 Belgien       4  3  1   339-297    7
-OL,17,B 2 Finland       4  3  1   308-316    7
-OL,18,B 3 Litauen       4  2  2   303-284    6
-OL,19,B 4 Sverige       4  0  4   294-347    4
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G

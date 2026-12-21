@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      21/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      21/12 14:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -20,9 +20,9 @@ OL,14,HB           IF            C
 OL,15, Temperatur   FSt{ngt f s{sC-4
 OL,16, V{der/Vind   F-/-         CMulet/Svag
 OL,17, Sn| i terr{ngF-/-         C0/-
-OL,18, Sn| nedfarterF-           C30
-OL,19, Nedfarter \/SF-/-         C11/39
-OL,20, Liftar \/S   F-/-         C8/2
+OL,18, Sn| nedfarterF-           C31
+OL,19, Nedfarter \/SF-/-         C14/36
+OL,20, Liftar \/S   F-/-         C9/1
 OL,21, Snowb/L{ngdspF-/-         CS/0 km
 OL,22, Information  F-           C0684-668800
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
@@ -30,15 +30,15 @@ PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      21/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      21/12 14:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
 OL,4, Temperatur   FSt{ngt f s{sCEnd helg|pp
-OL,5, V{der/Vind   F-/-         CDimma/Svag
+OL,5, V{der/Vind   F-/-         CMulet/Svag
 OL,6, Sn| i terr{ngF-/-         C22/1
 OL,7, Sn| nedfarterF-           C80
-OL,8, Nedfarter \/SF-/-         C37/25
-OL,9, Liftar \/S   F-/-         C32/12
+OL,8, Nedfarter \/SF-/-         C38/24
+OL,9, Liftar \/S   F-/-         C33/11
 OL,10, Snowb/L{ngdspF-/-         CS/0 km
 OL,11, Information  F-           C0771-840000
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -57,15 +57,15 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      21/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      21/12 14:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
-OL,4, Temperatur   F1           C-3
+OL,4, Temperatur   F-6          C-3
 OL,5, V{der/Vind   FHalvklart/S.CMulet/M}ttl.
-OL,6, Sn| i terr{ngF19/-        C35/-
+OL,6, Sn| i terr{ngF25/-        C35/-
 OL,7, Sn| nedfarterF55          C35
 OL,8, Nedfarter \/SF23/34       C6/15
-OL,9, Liftar \/S   F13/5        C5/3
+OL,9, Liftar \/S   F14/4        C5/3
 OL,10, Snowb/L{ngdspFS/0 km      CS/2 km
 OL,11, Information  F0684-15500  C0647-36090
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
