@@ -1,27 +1,55 @@
 DE,SVT1 HD
-PN,62200
-SC,0000
+PN,62201
+SC,0001
 PS,8100
-OL,1,A]GMKanal 5 S|ndag 20/12
+CT,8,T
+OL,1,A]GMKanal 5 M}ndag 21/12GGGGGGGGGG1(2)
 OL,2,
-OL,3,G06.00BG{rdsg}rdsserien
-OL,4,G06.15BKompaniet
-OL,5,G07.15BGr{nsbevakarna Sverige
-OL,6,G08.00BA very merry bridesmaid
-OL,7,G09.55BL{ngd}kning: -
-OL,8,G13.15BKompaniet
-OL,9,G14.40BH{r {r ditt kylsk}p
-OL,10,G15.55BHusdr|mmen Norge
-OL,11,G17.30BH{r {r ditt kylsk}p
-OL,12,G18.30BGr{nsbevakarna Sverige
-OL,13,G19.25BKompaniet
-OL,14,G21.00BPan
-OL,15,G23.10BGr{nsbevakarna Sverige
-OL,16,G00.05BKompaniet
-OL,17,G01.35BHusdr|mmen Norge
-OL,18,G03.00BJeopardy! Julspecial!
-OL,19,G03.55BSommaren med sl{kten
-OL,20,G04.30BSommaren med sl{kten
-OL,21,G05.00BSommaren med sl{kten
-OL,22,G05.30-05.58BSommaren med sl{kten
+OL,3,G06.00BHouse hunters international
+OL,4,G06.20BHouse hunters international
+OL,5,G06.45BGrey's anatomy
+OL,6,G07.25BAlla mot alla med Filip och
+OL,7,BBBBBBBFredrik
+OL,8,G08.10BPolisjakt Sverige
+OL,9,G08.55BGr{nsbevakarna Sverige
+OL,10,G09.55BOn the 12th date of Christmas
+OL,11,G11.50BV{lkommen till K|ping
+OL,12,G12.50BH{r {r ditt kylsk}p
+OL,13,G13.55BTunnelbanan
+OL,14,G15.00BSommaren med sl{kten
+OL,15,G15.35BSommaren med sl{kten
+OL,16,G16.05BJeopardy!
+OL,17,G17.10BPolisjakt Sverige
+OL,18,G18.10BGr{nsbevakarna Sverige
+OL,19,G19.00BRenoveringsdr|mmar
+OL,20,G20.00BGr{nsbevakarna Sverige
+OL,21,G21.00BKompaniet
+OL,22,G22.30BHusdr|mmen Norge
+OL,23,A]GReservation f|r {ndringar * TV3 620
+PN,62202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,A]GMKanal 5 M}ndag 21/12GGGGGGGGGG2(2)
+OL,2,
+OL,3,G23.50BGr{nsbevakarna Sverige
+OL,4,G00.50BLaw & order: Special victims unit
+OL,5,G01.55BLaw & order: Special victims unit
+OL,6,G02.55BTyst vittne
+OL,7,G04.05BTyst vittne
+OL,8,G05.20BSommaren med sl{kten
+OL,9,G05.50-05.58BG{rdsg}rdsserien
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
 OL,23,A]GReservation f|r {ndringar * TV3 620

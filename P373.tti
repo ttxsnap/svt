@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C20/12FCharlotte - Portland  108-119 CEF
-OL,4,G     FAtlanta   - Orlando    99-91
-OL,5,G     FDallas    - Chicago   128-107
-OL,6,G     FDenver    - LA Lakers 106-114
-OL,7,G     FBrooklyn  - Washingto 105-102
-OL,8,G     FToronto   - Houston   108-106
-OL,9,G     FMemphis   - Phoenix    96-105
-OL,10,C21/12FMiami     - Sacrament 119-107
-OL,11,G     FCleveland - Utah      119-115
-OL,12,G     FNew Orlea - San Anton  96-109
-OL,13,G     FAtlanta   - Oklahoma  110-120
-OL,14,G     FMilwaukee - Golden St 101-116
-OL,15,G     FBoston    - Detroit   118-115
-OL,16,G     GLA Clippe - Indiana
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,3,C20/12FBrooklyn  - Washingto 105-102
+OL,4,G     FToronto   - Houston   108-106
+OL,5,G     FMemphis   - Phoenix    96-105
+OL,6,C21/12FMiami     - Sacrament 119-107
+OL,7,G     FCleveland - Utah      119-115
+OL,8,G     FNew Orlea - San Anton  96-109
+OL,9,G     FAtlanta   - Oklahoma  110-120
+OL,10,G     FMilwaukee - Golden St 101-116
+OL,11,G     FBoston    - Detroit   118-115
+OL,12,G     FLA Clippe - Indiana   124-132
+OL,13,C22/12GOrlando   - Sacrament
+OL,14,G     GCharlotte - Philadelp
+OL,15,G     GCleveland - New York
+OL,16,G     GBrooklyn  - Portland
+OL,17,G     GMiami     - Chicago
+OL,18,G     GMinnesota - Phoenix
+OL,19,G     GSan Anton - Milwaukee
+OL,20,G     GNew Orlea - Memphis
+OL,21,G     GLA Lakers - Indiana
+OL,22,G     GLA Clippe - Denver
 OL,23,T]GTabell Eastern Conference f|ljer >>>
 PN,37302
 SC,0002
@@ -41,9 +41,9 @@ OL,8,B 5 Detroit               28 16 12  .571
 OL,9,B 6 New York              28 15 13  .536
 OL,10,C 7 Orlando               27 14 13  .519
 OL,11,C 8 Toronto               28 12 16  .429
-OL,12,C 9 Chicago               28 12 16  .429
-OL,13,C10 Cleveland             29 12 17  .414
-OL,14,G11 Indiana               27 11 16  .407
+OL,12,C 9 Indiana               28 12 16  .429
+OL,13,C 9 Chicago               28 12 16  .429
+OL,14,G11 Cleveland             29 12 17  .414
 OL,15,G12 Brooklyn              28 10 18  .357
 OL,16,G13 Washington            29 10 19  .345
 OL,17,G14 Charlotte             27  9 18  .333
@@ -73,7 +73,7 @@ OL,13,C10 Golden State          28 15 13  .536
 OL,14,G11 Phoenix               28 14 14  .500
 OL,15,G12 New Orleans           30  8 22  .267
 OL,16,G13 Utah                  30  7 23  .233
-OL,17,G14 LA Clippers           26  5 21  .192
+OL,17,G14 LA Clippers           27  5 22  .185
 OL,18,G15 Sacramento            27  4 23  .148
 OL,19,G
 OL,20,G

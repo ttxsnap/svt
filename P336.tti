@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Premier League         C 1/2
-OL,2,G
-OL,3,C14/12FHull        - Tottenham     2-0
-OL,4,C19/12FBrentford   - Newcastle     1-4
-OL,5,G     FLeeds       - Fulham        3-0
-OL,6,G     FBournemouth - Coventry      1-1
-OL,7,G     FMan City    - Hull          2-1
-OL,8,G     FLiverpool   - Tottenham     2-1
-OL,9,C20/12FBrighton    - Ipswich       4-0
-OL,10,G     FNottingham  - Everton       2-1
-OL,11,G     FSunderland  - Crystal P     2-2
-OL,12,G     FArsenal     - Man United    3-2
-OL,13,C21/12GChelsea     - Aston Villa
-OL,14,C26/12GAston Villa - Leeds
-OL,15,G     GEverton     - Sunderland
-OL,16,G     GFulham      - Brighton
-OL,17,G     GIpswich     - Brentford
-OL,18,G     GTottenham   - Bournemouth
-OL,19,G     GHull        - Liverpool
-OL,20,G     GNewcastle   - Man City
-OL,21,C27/12GCoventry    - Chelsea
-OL,22,G     GMan United  - Nottingham
+OL,2,C14/12FHull        - Tottenham     2-0
+OL,3,C19/12FBrentford   - Newcastle     1-4
+OL,4,G     FLeeds       - Fulham        3-0
+OL,5,G     FBournemouth - Coventry      1-1
+OL,6,G     FMan City    - Hull          2-1
+OL,7,G     FLiverpool   - Tottenham     2-1
+OL,8,C20/12FBrighton    - Ipswich       4-0
+OL,9,G     FNottingham  - Everton       2-1
+OL,10,G     FSunderland  - Crystal P     2-2
+OL,11,G     FArsenal     - Man United    3-2
+OL,12,C21/12GChelsea     - Aston Villa
+OL,13,C26/12GAston Villa - Leeds
+OL,14,G     GEverton     - Sunderland
+OL,15,G     GFulham      - Brighton
+OL,16,G     GIpswich     - Brentford
+OL,17,G     GTottenham   - Bournemouth
+OL,18,G     GHull        - Liverpool
+OL,19,G     GNewcastle   - Man City
+OL,20,C27/12GCoventry    - Chelsea
+OL,21,G     GMan United  - Nottingham
+OL,22,G      Crystal P   - Arsenal
 OL,23,T]G          Tabell f|ljer >>>
 PN,33602
 SC,0002
