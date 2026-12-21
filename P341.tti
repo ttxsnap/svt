@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Turkiska ligan         C 1/8
 OL,2,G
-OL,3,C14/12FGaziantep   - Besiktas      1-3
-OL,4,C18/12FKasimpasa   - Fenerbahce    0-0
-OL,5,G     FAmedspor    - G|ztepe       3-0
-OL,6,C19/12FKonyaspor   - Ey~pspor      1-0
-OL,7,G     FBasaksehir  - Erzurumspor   1-1
-OL,8,G     FGalatasaray - Alanyaspor    1-1
-OL,9,C20/12FGenclerbirl - Corum FK      2-1
-OL,10,G     FSamsunspor  - Gaziantep     1-1
-OL,11,G     FBesiktas    - Rizespor      3-0
-OL,12,C21/12GTrabzonspor - Kocaelispor
-OL,13,C15/1 GGaziantep   - Galatasaray
-OL,14,C16/1 GRizespor    - Genclerbirl
-OL,15,G     GCorum FK    - Konyaspor
-OL,16,G     GFenerbahce  - Amedspor
-OL,17,C17/1 GKocaelispor - Kasimpasa
-OL,18,G     GAlanyaspor  - Basaksehir
-OL,19,G     GErzurumspor - Trabzonspor
-OL,20,G     GG|ztepe     - Besiktas
+OL,3,C18/12FAmedspor    - G|ztepe       3-0
+OL,4,G     FKasimpasa   - Fenerbahce    0-0
+OL,5,C19/12FKonyaspor   - Ey~pspor      1-0
+OL,6,G     FBasaksehir  - Erzurumspor   1-1
+OL,7,G     FGalatasaray - Alanyaspor    1-1
+OL,8,C20/12FGenclerbirl - Corum FK      2-1
+OL,9,G     FSamsunspor  - Gaziantep     1-1
+OL,10,G     FBesiktas    - Rizespor      3-0
+OL,11,C21/12FTrabzonspor - Kocaelispor   0-1
+OL,12,C15/1 GGaziantep   - Galatasaray
+OL,13,C16/1 GRizespor    - Genclerbirl
+OL,14,G     GCorum FK    - Konyaspor
+OL,15,G     GFenerbahce  - Amedspor
+OL,16,C17/1 GKocaelispor - Kasimpasa
+OL,17,G     GAlanyaspor  - Basaksehir
+OL,18,G     GErzurumspor - Trabzonspor
+OL,19,G     GG|ztepe     - Besiktas
+OL,20,C18/1 GEy~pspor    - Samsunspor
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -34,11 +34,11 @@ OL,1,T]GFOTBOLL Turkiska ligan         C 2/8
 OL,2,G
 OL,3,B 1 Galatasaray   16 12  3  1  38-20  39
 OL,4,G 2 Besiktas      16 11  2  3  40-18  35
-OL,5,G 3 Trabzonspor   15 11  1  3  32-11  34
+OL,5,G 3 Trabzonspor   16 11  1  4  32-12  34
 OL,6,G 4 Amedspor      16 10  3  3  38-19  33
-OL,7,G 5 Fenerbahce    16  8  4  4  39-15  28
-OL,8,G 6 Kasimpasa     16  7  7  2  23-16  28
-OL,9,G 7 Kocaelispor   15  8  3  4  20-14  27
+OL,7,G 5 Kocaelispor   16  9  3  4  21-14  30
+OL,8,G 6 Fenerbahce    16  8  4  4  39-15  28
+OL,9,G 7 Kasimpasa     16  7  7  2  23-16  28
 OL,10,G 8 Basaksehir    16  7  4  5  31-25  25
 OL,11,G 9 Rizespor      16  7  2  7  22-24  23
 OL,12,G10 G|ztepe       16  6  4  6  27-25  22

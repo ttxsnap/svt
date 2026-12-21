@@ -4,17 +4,17 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Premier League         C 1/2
-OL,2,C14/12FHull        - Tottenham     2-0
+OL,2,G
 OL,3,C19/12FBrentford   - Newcastle     1-4
-OL,4,G     FLeeds       - Fulham        3-0
-OL,5,G     FBournemouth - Coventry      1-1
+OL,4,G     FBournemouth - Coventry      1-1
+OL,5,G     FLeeds       - Fulham        3-0
 OL,6,G     FMan City    - Hull          2-1
 OL,7,G     FLiverpool   - Tottenham     2-1
 OL,8,C20/12FBrighton    - Ipswich       4-0
 OL,9,G     FNottingham  - Everton       2-1
 OL,10,G     FSunderland  - Crystal P     2-2
 OL,11,G     FArsenal     - Man United    3-2
-OL,12,C21/12GChelsea     - Aston Villa
+OL,12,C21/12FChelsea     - Aston Villa   0-2
 OL,13,C26/12GAston Villa - Leeds
 OL,14,G     GEverton     - Sunderland
 OL,15,G     GFulham      - Brighton
@@ -24,7 +24,7 @@ OL,18,G     GHull        - Liverpool
 OL,19,G     GNewcastle   - Man City
 OL,20,C27/12GCoventry    - Chelsea
 OL,21,G     GMan United  - Nottingham
-OL,22,G      Crystal P   - Arsenal
+OL,22,G     GCrystal P   - Arsenal
 OL,23,T]G          Tabell f|ljer >>>
 PN,33602
 SC,0002
@@ -38,11 +38,11 @@ OL,5,G 3 Brighton      16  9  3  4  32-11  30
 OL,6,G 4 Liverpool     16  8  5  3  23-16  29
 OL,7,G 5 Leeds         16  7  6  3  22-12  27
 OL,8,G 6 Brentford     16  6  7  3  29-17  25
-OL,9,G 7 Newcastle     16  7  4  5  25-21  25
-OL,10,G 8 Hull          16  6  6  4  22-16  24
-OL,11,G 9 Chelsea       15  7  2  6  30-27  23
-OL,12,G10 Bournemouth   16  6  5  5  22-22  23
-OL,13,G11 Aston Villa   15  5  7  3  27-23  22
+OL,9,G 7 Aston Villa   16  6  7  3  29-23  25
+OL,10,G 8 Newcastle     16  7  4  5  25-21  25
+OL,11,G 9 Hull          16  6  6  4  22-16  24
+OL,12,G10 Chelsea       16  7  2  7  30-29  23
+OL,13,G11 Bournemouth   16  6  5  5  22-22  23
 OL,14,G12 Tottenham     16  5  5  6  17-17  20
 OL,15,G13 Nottingham    16  4  6  6  17-21  18
 OL,16,G14 Everton       16  4  6  6  18-23  18

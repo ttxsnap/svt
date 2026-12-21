@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Spanien, Primera DivisiC 1/2
 OL,2,G
-OL,3,C14/12FEspanyol    - Celta Vigo    1-1
-OL,4,C19/12FSevilla     - Santander     4-0
-OL,5,G     FValencia    - Espanyol      0-2
-OL,6,G     FOsasuna     - Villarreal    1-3
-OL,7,G     FBarcelona   - Sociedad      3-0
-OL,8,C20/12FRayo Vallec - Malaga        3-2
-OL,9,G     FCelta Vigo  - At Madrid     0-2
-OL,10,G     FAlaves      - Elche         2-0
-OL,11,G     FGetafe      - Levante       1-0
-OL,12,G     FLa Coruna   - Real Madrid   0-3
-OL,13,C21/12GBilbao      - Betis
-OL,14,C2/1  GRayo Vallec - At Madrid
-OL,15,G     GLevante     - Valencia
-OL,16,G     GSociedad    - Osasuna
-OL,17,G     GEspanyol    - Barcelona
-OL,18,C3/1  GVillarreal  - Sevilla
-OL,19,G     GReal Madrid - Getafe
-OL,20,G     GMalaga      - Elche
-OL,21,G     GSantander   - Bilbao
-OL,22,G     GCelta Vigo  - La Coruna
+OL,3,C19/12FSevilla     - Santander     4-0
+OL,4,G     FValencia    - Espanyol      0-2
+OL,5,G     FOsasuna     - Villarreal    1-3
+OL,6,G     FBarcelona   - Sociedad      3-0
+OL,7,C20/12FRayo Vallec - Malaga        3-2
+OL,8,G     FCelta Vigo  - At Madrid     0-2
+OL,9,G     FAlaves      - Elche         2-0
+OL,10,G     FGetafe      - Levante       1-0
+OL,11,G     FLa Coruna   - Real Madrid   0-3
+OL,12,C21/12GBilbao      - Betis
+OL,13,C2/1  GRayo Vallec - At Madrid
+OL,14,G     GLevante     - Valencia
+OL,15,G     GSociedad    - Osasuna
+OL,16,G     GEspanyol    - Barcelona
+OL,17,C3/1  GVillarreal  - Sevilla
+OL,18,G     GReal Madrid - Getafe
+OL,19,G     GMalaga      - Elche
+OL,20,G     GSantander   - Bilbao
+OL,21,G     GCelta Vigo  - La Coruna
+OL,22,C4/1  GBetis       - Alaves
 OL,23,T]G          Tabell f|ljer >>>
 PN,33902
 SC,0002

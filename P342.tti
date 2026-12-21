@@ -121,7 +121,7 @@ OL,7,BSemifinal
 OL,8,C6/12 FKongsvin - Stab{k     2-1
 OL,9,BFinal
 OL,10,C17/12FKongsvin - HamKam     1-1
-OL,11,C21/12GHamKam   - Kongsvin
+OL,11,C21/12BHamKam  F- Kongsvin   1-0
 OL,12,G
 OL,13,G
 OL,14,G
@@ -221,24 +221,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
 OL,2,G
-OL,3,C13/12FCasa Pia    - Nacional      0-1
-OL,4,G     FVit Guimara - Alverca       2-1
-OL,5,G     FPorto       - Estr Amador   3-2
-OL,6,C14/12FBenfica     - Braga         3-2
-OL,7,C19/12FAlverca     - Gil Vicente   0-1
-OL,8,G     FArouca      - Casa Pia      1-1
-OL,9,C20/12FNacional    - Moreirense    1-1
-OL,10,G     FEstr Amador - Maritimo      1-1
-OL,11,G     FSanta Clara - Vit Guimara   1-1
-OL,12,C21/12GRio Ave     - Benfica
-OL,13,G     GFamalicao   - Porto
-OL,14,C22/12GBraga       - Academico V
-OL,15,G     GSporting    - Estoril
-OL,16,C27/12GSanta Clara - Estr Amador
-OL,17,C28/12GMaritimo    - Braga
-OL,18,G     GGil Vicente - Arouca
-OL,19,G     GPorto       - Nacional
-OL,20,C29/12GCasa Pia    - Famalicao
+OL,3,C13/12FPorto       - Estr Amador   3-2
+OL,4,C14/12FBenfica     - Braga         3-2
+OL,5,C19/12FAlverca     - Gil Vicente   0-1
+OL,6,G     FArouca      - Casa Pia      1-1
+OL,7,C20/12FNacional    - Moreirense    1-1
+OL,8,G     FEstr Amador - Maritimo      1-1
+OL,9,G     FSanta Clara - Vit Guimara   1-1
+OL,10,C21/12FRio Ave     - Benfica       2-5
+OL,11,G     GFamalicao   - Porto
+OL,12,C22/12GBraga       - Academico V
+OL,13,G     GSporting    - Estoril
+OL,14,C27/12GSanta Clara - Estr Amador
+OL,15,C28/12GMaritimo    - Braga
+OL,16,G     GGil Vicente - Arouca
+OL,17,G     GPorto       - Nacional
+OL,18,C29/12GCasa Pia    - Famalicao
+OL,19,G     GBenfica     - Sporting
+OL,20,C30/12GEstoril     - Alverca
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -249,7 +249,7 @@ CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C10/10
 OL,2,G
 OL,3,B 1 Porto         14 13  1  0  34-9   40
-OL,4,G 2 Benfica       14 12  1  1  41-12  37
+OL,4,G 2 Benfica       15 13  1  1  46-14  40
 OL,5,G 3 Sporting      14  9  3  2  31-15  30
 OL,6,G 4 Santa Clara   15  7  5  3  21-13  26
 OL,7,G 5 Gil Vicente   15  7  3  5  15-14  24
@@ -262,7 +262,7 @@ OL,13,G11 Nacional      15  5  2  8  15-25  17
 OL,14,G12 Moreirense    15  4  4  7  18-27  16
 OL,15,G13 Vit Guimaraes 15  3  6  6  15-15  15
 OL,16,G14 Estr Amadora  15  3  6  6  22-27  15
-OL,17,G15 Rio Ave       14  3  3  8  13-27  12
+OL,17,G15 Rio Ave       15  3  3  9  15-32  12
 OL,18,C16 Casa Pia      15  2  5  8  10-25  11
 OL,19,F17 Maritimo      14  2  3  9  14-29   9
 OL,20,F18 Estoril       13  1  3  9   8-23   6

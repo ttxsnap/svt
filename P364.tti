@@ -118,20 +118,20 @@ OL,4,G     FKooKoo     - Pelicans    3-2C STR
 OL,5,G     FLukko      - Ilves       4-1
 OL,6,G     FSport      - K{rp{t      1-2C STR
 OL,7,G     F[ss{t      - K-Espoo     1-3
-OL,8,G     FKalPa      - Tappara     2-3
-OL,9,C20/12FJokerit    - SaiPa       4-7
-OL,10,C21/12GTPS ]bo    - K{rp{t
-OL,11,GG     Sport      - Tappara
-OL,12,C26/12GKalPa      - IFK Helsin
-OL,13,GG     Jokerit    - HPK
-OL,14,GG     Jukurit    - SaiPa
-OL,15,GG     K-Espoo    - Pelicans
-OL,16,GG     K{rp{t     - JYP Jyv{sk
-OL,17,GG     Sport      - Lukko
-OL,18,GG     Tappara    - KooKoo
-OL,19,GG     TPS ]bo    - [ss{t
-OL,20,C28/12GK-Espoo    - Tappara
-OL,21,GG     JYP Jyv{sk - IFK Helsin
+OL,8,C20/12FJokerit    - SaiPa       4-7
+OL,9,C21/12FTPS ]bo    - K{rp{t      1-3
+OL,10,G     FSport      - Tappara     3-2C  SD
+OL,11,C26/12GKalPa      - IFK Helsin
+OL,12,GG     Jokerit    - HPK
+OL,13,GG     Jukurit    - SaiPa
+OL,14,GG     K-Espoo    - Pelicans
+OL,15,GG     K{rp{t     - JYP Jyv{sk
+OL,16,GG     Sport      - Lukko
+OL,17,GG     Tappara    - KooKoo
+OL,18,GG     TPS ]bo    - [ss{t
+OL,19,C28/12GK-Espoo    - Tappara
+OL,20,GG     JYP Jyv{sk - IFK Helsin
+OL,21,GG     KooKoo     - K{rp{t
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
 PN,36406
@@ -147,15 +147,15 @@ OL,6,B 3 SaiPa     31 17  8  4  2 105-69   61
 OL,7,B 4 JYP Jyv{s 32 16  8  4  4  97-78   60
 OL,8,C 5 Jukurit   35 14 13  6  2  88-82   56
 OL,9,C 6 K-Espoo   35 14 12  3  6 103-88   54
-OL,10,C 7 IFK Helsi 33 14 12  3  4  95-91   52
-OL,11,C 8 TPS ]bo   33 14 13  4  2  91-93   52
-OL,12,C 9 K{rp{t    34 11 11  5  7  91-103  50
-OL,13,C10 [ss{t     35 15 17  1  2  78-92   49
-OL,14,C11 Tappara   32 13 11  2  6  81-79   49
+OL,10,C 7 K{rp{t    35 12 11  5  7  94-104  53
+OL,11,C 8 IFK Helsi 33 14 12  3  4  95-91   52
+OL,12,C 9 TPS ]bo   34 14 14  4  2  92-96   52
+OL,13,C10 Tappara   33 13 11  2  7  83-82   50
+OL,14,C11 [ss{t     35 15 17  1  2  78-92   49
 OL,15,C12 HPK       34 13 17  4  0  80-87   47
 OL,16,G13 Pelicans  33 13 15  1  4  83-82   45
 OL,17,G14 KalPa     34 12 16  2  4  84-91   44
-OL,18,F15 Sport     32  8 14  5  5  63-88   39
+OL,18,F15 Sport     33  8 14  6  5  66-90   41
 OL,19,F16 Jokerit   34  7 17  4  6  87-112  35
 OL,20,F17 KooKoo    34  5 23  3  3  77-130  24
 OL,21,G

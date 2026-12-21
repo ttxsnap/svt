@@ -14,7 +14,7 @@ OL,8,G     FNew Jersey - Nashville   2-3
 OL,9,G     FNY Islande - NY Rangers  4-3C  SD
 OL,10,G     FEdmonton   - Anaheim     3-2
 OL,11,G     FColorado   - Seattle     5-4C  SD
-OL,12,C21/12GToronto    - Washington
+OL,12,C21/12FToronto    - Washington  0-3
 OL,13,GG     Florida    - St Louis
 OL,14,GG     Philadelph - Columbus
 OL,15,GG     Vancouver  - Utah
@@ -40,14 +40,14 @@ OL,7,G 4 Montreal     37 18 12  7 108-111  43
 OL,8,G 5 Buffalo      36 18 13  5 117-118  41
 OL,9,G 6 Boston       36 19 16  1 121-114  39
 OL,10,G 7 Detroit      36 13 18  5  95-112  31
-OL,11,G 8 Toronto      37 12 19  6 105-124  30
+OL,11,G 8 Toronto      38 12 20  6 105-127  30
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     35 27  5  3 142-73   57
 OL,15,B 2 New Jersey   37 27 10  0 150-103  54
 OL,16,B 3 NY Islanders 36 17 12  7 105-104  41
 OL,17,G 4 NY Rangers   37 18 16  3 103-117  39
-OL,18,G 5 Washington   33 18 15  0 118-112  36
+OL,18,G 5 Washington   34 19 15  0 121-112  38
 OL,19,G 6 Philadelphia 38 15 17  6 105-119  36
 OL,20,G 7 Columbus     34 16 17  1  93-111  33
 OL,21,G 8 Pittsburgh   36 15 18  3 112-123  33
