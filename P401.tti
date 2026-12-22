@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r m}ndag
-OL,2,C     ^Tz4     S##################
-OL,3,^     Thu _TjGMolnigt med lokalt
-OL,4,^     Tz     Gsn|. Fr}n kv klarnar
-OL,5,^    T 5    Gdet v{sterifr}n.
-OL,6,^    Tj'     G-8 till +2
+OL,1,        Tp}t      CPrognos f|r i dag
+OL,2,C     ^Tz4     S#################
+OL,3,^     Thu _TjGMest klart och vind-
+OL,4,^     Tz     Gsvagt. 0-10 minus i
+OL,5,^    T 5    G|ster, 10-15 minus i
+OL,6,^    Tj'     Gv{ster.
 OL,7,^   T`5      G
-OL,8,^   Tz5  _WjGMolnigt med sn| i
-OL,9,^  WhT!      G|ster, vid kusten
-OL,10,^ W`~'       Gregn. Fr}n kv{llen
-OL,11,^ Wj?!        Guppeh}ll och
-OL,12,^ Wj          Glokalt klart och
-OL,13,^ Q*W          Ghalt. -8 till +2.
-OL,14,^ Q W          G
-OL,15,^ Qj|0    _QjGRegn i |, bl|tsn|
-OL,16,^ Qz        Gl{ngst i norr. Till
-OL,17,^ Q7        Gkv{llen uppeh}ll m
-OL,18,^SjQ'         Gmycket moln. Lokal
-OL,19,^S"  `       Ghalka. -2 till 5
-OL,20,^ So7         G
-OL,21,^ S*55 !   _SjGRegn som drar |ster
-OL,22,^  S/%!         Gut och f|ljs av
-OL,23,^  Sj5            Gmulet. 1-6 grader.
+OL,8,^   Tz5  _WjGI norr mest klart, i
+OL,9,^  WhT!      Gs|der varierad moln-
+OL,10,^ W`~'       Gighet. 0-10 minusgr.
+OL,11,^ Wj?!        G
+OL,12,^ Wj      _QjGMulet med lokal dis,
+OL,13,^ Q*W          Gdimma och duggregn.
+OL,14,^ Q W          GLuckor i molnt{cket
+OL,15,^ Qj|0        Gi norr. -3 till +3.
+OL,16,^ Qz        GRisk f|r p}frysning
+OL,17,^ Q7        Goch lokal ishalka
+OL,18,^SjQ'         Gtill kv{llen.
+OL,19,^S"  `       G
+OL,20,^ So7     _SjGMulet med dis, dimma
+OL,21,^ S*55 !       Goch duggregn. Ca 1-5
+OL,22,^  S/%!         Gplusgrader.
+OL,23,^  Sj5            G

@@ -3,7 +3,7 @@ PN,42201
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GLappland/V{sterbotten    21/12 14:15
+OL,1,D]GLappland/V{sterbotten    22/12 08:15
 OL,2,HB           IFBj|rkliden  CDundret
 OL,3,HB           IF            CG{llivare
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -17,8 +17,8 @@ OL,11, Information  F-           C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFHemavan     CK}bdalis
 OL,14,HB           IF            CSkidliftar
-OL,15, Temperatur   F0           CSt{ngt f s{s
-OL,16, V{der/Vind   FHalvklart/M.C-/-
+OL,15, Temperatur   F-18         CSt{ngt f s{s
+OL,16, V{der/Vind   FHalvklart/S.C-/-
 OL,17, Sn| i terr{ngF43/-        C-/-
 OL,18, Sn| nedfarterF60          C-
 OL,19, Nedfarter \/SF15/25       C-/-
@@ -30,7 +30,7 @@ PN,42202
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GLappland/V{sterbotten    21/12 14:15
+OL,1,D]GLappland/V{sterbotten    22/12 08:15
 OL,2,HB           IFRiksgr{nsen C
 OL,3,HB           IF            C
 OL,4, Temperatur   FSt{ngt f s{sC

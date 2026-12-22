@@ -3,25 +3,25 @@ PN,41501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 20.49       1(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 1/4
+OL,1,D]GSj|v{der tisdag kl. 04.38       1(4)
+OL,2,D]GUtsikter till onsdag morgon    C 1/4
 OL,3,G
 OL,4,FV{der|versikt
-OL,5,G Ett l}gtryck |ver Bottniska Viken r|r
-OL,6,G sig vidare }t nordost |ver norra
-OL,7,G Finland. Ett annat mer omfattande
-OL,8,G l}gtryck f{rdas }t nordost ute p}
-OL,9,G Norska havet samtidigt som en
-OL,10,G h|gtrycksrygg b|rjar v{xa in |ver
-OL,11,G Skandinavien s|derifr}n.
-OL,12,
-OL,13,FTyska bukten, Fiskebankarna och Syd
-OL,14,FUtsira
-OL,15,G Omkring syd 6-10. I morgon p} Syd
-OL,16,G Utsira upp mot kuling 15. M}ttlig till
-OL,17,G god sikt, tidvis regn.
-OL,18,G
-OL,19,
+OL,5,G Ett l}gtryck |ver norra Finland r|r
+OL,6,G sig vidare }t nordost. Ett annat mer
+OL,7,G omfattande l}gtryck f{rdas }t nordost
+OL,8,G ute p} Norska havet samtidigt som en
+OL,9,G h|gtrycksrygg v{xer in |ver
+OL,10,G Skandinavien s|derifr}n.
+OL,11,
+OL,12,FTyska bukten, Fiskebankarna och Syd
+OL,13,FUtsira
+OL,14,G Omkring syd 6-10, p} Syd Utsira upp
+OL,15,G mot kuling 15. Under kv{llen och
+OL,16,G natten v{sterifr}n sydv{st eller v{st,
+OL,17,G tillf{lligt n}got avtagande. M}ttlig
+OL,18,G till god sikt, tidvis regn.
+OL,19,G
 OL,20,
 OL,21,
 OL,22,
@@ -30,26 +30,26 @@ PN,41502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 20.49       2(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 2/4
+OL,1,D]GSj|v{der tisdag kl. 04.38       2(4)
+OL,2,D]GUtsikter till onsdag morgon    C 2/4
 OL,3,G
 OL,4,FSkagerrak och Kattegatt
 OL,5,G Syd eller sydost 6-10. Tidvis m}ttlig
 OL,6,G sikt i skurar.
 OL,7,
-OL,8,FV{nern
-OL,9,G Syd eller sydost 1-5. Risk f|r dimma.
-OL,10,
-OL,11,F\resund, B{lten och Sydv{stra \stersj|n
-OL,12,G Syd eller sydost 2-6. Risk f|r dimma,
-OL,13,G i morgon eftermiddag mest god sikt.
-OL,14,
-OL,15,FS|dra \stersj|n
-OL,16,G Omkring v{st 2-6. Fr}n i natt omkring
-OL,17,G syd. Risk f|r dimma. I morgon mest god
-OL,18,G sikt.
-OL,19,G
-OL,20,
+OL,8,FV{nern, \resund, B{lten och Sydv{stra
+OL,9,F\stersj|n
+OL,10,G Syd eller sydost 2-6. Risk f|r dimma.
+OL,11,
+OL,12,FS|dra \stersj|n
+OL,13,G Syd eller v{xlande 2-6. M}ttlig till
+OL,14,G god sikt.
+OL,15,
+OL,16,FSyd|stra \stersj|n, Mellersta \stersj|n
+OL,17,Foch Norra \stersj|n
+OL,18,G V{st 1-5, p} dagen v{xlande. I natt
+OL,19,G omkring nord. M}ttlig till god sikt.
+OL,20,G
 OL,21,
 OL,22,
 OL,23,D]G V{derindex 400
@@ -57,24 +57,24 @@ PN,41503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 20.49       3(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 3/4
+OL,1,D]GSj|v{der tisdag kl. 04.38       3(4)
+OL,2,D]GUtsikter till onsdag morgon    C 3/4
 OL,3,G
-OL,4,FSyd|stra \stersj|n, Mellersta \stersj|n
-OL,5,Foch Norra \stersj|n
-OL,6,G Omkring v{st 3-7. I morgon v{xande
-OL,7,G 1-5. M}ttlig till god sikt.
+OL,4,FRigabukten och Finska viken
+OL,5,G V{st eller sydv{st 4-8. P}
+OL,6,G eftermiddagen v{xlande 0-4. I natt ost
+OL,7,G 2-6. Risk f|r dimma.
 OL,8,
-OL,9,FRigabukten
-OL,10,G Omkring syd 4-8, avtagande, i morgon
-OL,11,G v{xlande 1-5. Risk f|r dimma.
+OL,9,F]lands hav och Sk{rg}rdshavet
+OL,10,G V{st 3-7. I eftermiddag v{xlande 1-5.
+OL,11,G M}ttlig till god sikt.
 OL,12,
-OL,13,FFinska viken
-OL,14,G Syd eller sydv{st 6-10. I morgon bitti
-OL,15,G omkring v{st, avtagande. P}
-OL,16,G eftermiddagen v{xlande 0-4. Risk f|r
-OL,17,G dimma.
-OL,18,G
+OL,13,FS|dra Bottenhavet och Norra Bottenhavet
+OL,14,G V{st eller nordv{st 3-7. I eftermiddag
+OL,15,G omkring v{st 1-5. I natt sydv{st eller
+OL,16,G syd 4-8. M}ttlig till god sikt.
+OL,17,G
+OL,18,
 OL,19,
 OL,20,
 OL,21,
@@ -84,23 +84,23 @@ PN,41504
 SC,0004
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 20.49       4(4)
-OL,2,D]GUtsikter g{llande ett dygn     C 4/4
+OL,1,D]GSj|v{der tisdag kl. 04.38       4(4)
+OL,2,D]GUtsikter till onsdag morgon    C 4/4
 OL,3,G
-OL,4,F]lands hav, Sk{rg}rdshavet, S|dra
-OL,5,FBottenhavet och Norra Bottenhavet
-OL,6,G V{st eller nordv{st 4-8, avtagande, i
-OL,7,G morgon bitti 3-7. P} eftermiddagen
-OL,8,G omkring v{st 1-5. Mest god sikt,
-OL,9,G inledningsvis n}got regn.
+OL,4,FNorra Kvarken och Bottenviken
+OL,5,G Nordv{st 5-9, avtagande. I eftermiddag
+OL,6,G v{xlande 0-4. I kv{ll syd, i natt 4-8.
+OL,7,G Mest god sikt.
+OL,8,G
+OL,9,
 OL,10,
-OL,11,FNorra Kvarken och Bottenviken
-OL,12,G V{xlande 0-4. I natt nordv{st |kande
-OL,13,G 5-9. I morgon avtagande. P}
-OL,14,G eftermiddagen v{xlande 0-4. F|rst regn
-OL,15,G eller sn|fall med m}ttlig till d}lig
-OL,16,G sikt, i morgon god sikt.
-OL,17,G
+OL,11,
+OL,12,
+OL,13,
+OL,14,
+OL,15,
+OL,16,
+OL,17,
 OL,18,
 OL,19,
 OL,20,
