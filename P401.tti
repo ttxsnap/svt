@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r i dag
-OL,2,C     ^Tz4     S#################
-OL,3,^     Thu _TjGMest klart och vind-
-OL,4,^     Tz     Gsvagt. 0-10 minus i
-OL,5,^    T 5    G|ster, 10-15 minus i
-OL,6,^    Tj'     Gv{ster.
+OL,1,        Tp}t      CPrognos f|r onsdag
+OL,2,C     ^Tz4     S##################
+OL,3,^     Thu _TjGMycket moln och p}
+OL,4,^     Tz     Gdagen l{tt sn|. I
+OL,5,^    T 5    Gfj{llen tidvis
+OL,6,^    Tj'     Gklart. -20 till +1
 OL,7,^   T`5      G
-OL,8,^   Tz5  _WjGI norr mest klart, i
-OL,9,^  WhT!      Gs|der varierad moln-
-OL,10,^ W`~'       Gighet. 0-10 minusgr.
+OL,8,^   Tz5  _WjGMolnigt, men i
+OL,9,^  WhT!      Gj{mtland tidvis
+OL,10,^ W`~'       Gklart. -10 till +2
 OL,11,^ Wj?!        G
-OL,12,^ Wj      _QjGMulet med lokal dis,
-OL,13,^ Q*W          Gdimma och duggregn.
-OL,14,^ Q W          GLuckor i molnt{cket
-OL,15,^ Qj|0        Gi norr. -3 till +3.
-OL,16,^ Qz        GRisk f|r p}frysning
-OL,17,^ Q7        Goch lokal ishalka
-OL,18,^SjQ'         Gtill kv{llen.
+OL,12,^ Wj      _QjGMest mulet och lokal
+OL,13,^ Q*W          Gdimma. P} dagen regn
+OL,14,^ Q W          Gel bl|tsn| i v{ster.
+OL,15,^ Qj|0        GI Dalarna risk f|r
+OL,16,^ Qz        Glokal ishalka i
+OL,17,^ Q7        Gregn/duggregn.
+OL,18,^SjQ'         G-2 till +4 grader.
 OL,19,^S"  `       G
-OL,20,^ So7     _SjGMulet med dis, dimma
-OL,21,^ S*55 !       Goch duggregn. Ca 1-5
-OL,22,^  S/%!         Gplusgrader.
+OL,20,^ So7     _SjGMulet och fr}n em
+OL,21,^ S*55 !       Gregn v{sterifr}n.
+OL,22,^  S/%!         G2-5 grader.
 OL,23,^  Sj5            G

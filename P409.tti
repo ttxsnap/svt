@@ -9,20 +9,20 @@ OL,3,FTisdagGDimma.
 OL,4,G1 grader. Syd 3 m/s.
 OL,5,GSolen upp 09.21. Solen ned 14.49.
 OL,6,
-OL,7,FOnsdagGDimma.
+OL,7,FOnsdagGSn|blandat regn.
 OL,8,G1 grader. Syd 4 m/s.
 OL,9,GSolen upp 09.21. Solen ned 14.50.
 OL,10,
-OL,11,FTorsdagGSn|blandat regn.
-OL,12,G1 grader. Nord 1 m/s.
+OL,11,FTorsdagGDimma.
+OL,12,G1 grader. Nordost 1 m/s.
 OL,13,GSolen upp 09.21. Solen ned 14.51.
 OL,14,
 OL,15,FFredagGMulet.
-OL,16,G1 grader. Nord 1 m/s.
+OL,16,G2 grader. V{st 1 m/s.
 OL,17,GSolen upp 09.22. Solen ned 14.51.
 OL,18,
-OL,19,FL|rdagGL{tt regn.
-OL,20,G5 grader. Sydv{st 5 m/s.
+OL,19,FL|rdagGDimma.
+OL,20,G5 grader. Sydv{st 6 m/s.
 OL,21,GSolen upp 09.22. Solen ned 14.52.
 OL,22,
 OL,23,D]GOrsa f|ljer automatiskt >>

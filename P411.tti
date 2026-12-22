@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Junsele
 OL,2,                                  G 1/6
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGMulet.
 OL,4,G-12 grader. Ost 1 m/s.
 OL,5,GSolen upp 09.39. Solen ned 14.02.
 OL,6,
@@ -14,15 +14,15 @@ OL,8,G2 grader. Syd 4 m/s.
 OL,9,GSolen upp 09.40. Solen ned 14.02.
 OL,10,
 OL,11,FTorsdagGMulet.
-OL,12,G1 grader. Sydost 1 m/s.
+OL,12,G1 grader. Sydost 2 m/s.
 OL,13,GSolen upp 09.40. Solen ned 14.03.
 OL,14,
 OL,15,FFredagGSn|blandat regn.
-OL,16,G-2 grader. Sydv{st 1 m/s.
+OL,16,G2 grader. Sydv{st 2 m/s.
 OL,17,GSolen upp 09.40. Solen ned 14.04.
 OL,18,
-OL,19,FL|rdagGDimma.
-OL,20,G1 grader. Vindstilla.
+OL,19,FL|rdagGMulet.
+OL,20,G1 grader. Sydost 3 m/s.
 OL,21,GSolen upp 09.40. Solen ned 14.05.
 OL,22,
 OL,23,D]GUme} f|ljer automatiskt >>
@@ -91,19 +91,19 @@ OL,4,G-14 grader. Ost 2 m/s.
 OL,5,GSolen upp 10.29. Solen ned 13.26.
 OL,6,
 OL,7,FOnsdagGMulet.
-OL,8,G-10 grader. Ost 2 m/s.
+OL,8,G-7 grader. Sydost 2 m/s.
 OL,9,GSolen upp 10.30. Solen ned 13.27.
 OL,10,
 OL,11,FTorsdagGMulet.
-OL,12,G-5 grader. Sydost 2 m/s.
+OL,12,G-3 grader. Sydost 2 m/s.
 OL,13,GSolen upp 10.30. Solen ned 13.28.
 OL,14,
 OL,15,FFredagGSn|blandat regn.
-OL,16,G1 grader. Syd 3 m/s.
+OL,16,G0 grader. Sydv{st 2 m/s.
 OL,17,GSolen upp 10.30. Solen ned 13.29.
 OL,18,
 OL,19,FL|rdagGMulet.
-OL,20,G-5 grader. Sydost 2 m/s.
+OL,20,G-2 grader. Sydost 3 m/s.
 OL,21,GSolen upp 10.29. Solen ned 13.30.
 OL,22,
 OL,23,D]GArvidsjaur f|ljer automatiskt >>
@@ -113,24 +113,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Arvidsjaur
 OL,2,                                  G 5/6
-OL,3,FTisdagGSol.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G-13 grader. Sydv{st 1 m/s.
 OL,5,GSolen upp 10.07. Solen ned 13.16.
 OL,6,
-OL,7,FOnsdagGMulet.
-OL,8,G0 grader. Syd 4 m/s.
+OL,7,FOnsdagGDimma.
+OL,8,G0 grader. Syd 3 m/s.
 OL,9,GSolen upp 10.08. Solen ned 13.16.
 OL,10,
-OL,11,FTorsdagGDimma.
+OL,11,FTorsdagGSn|.
 OL,12,G0 grader. Syd 3 m/s.
 OL,13,GSolen upp 10.08. Solen ned 13.17.
 OL,14,
-OL,15,FFredagGEnstaka sn|blandade regnskurar.
-OL,16,G1 grader. Sydv{st 5 m/s.
+OL,15,FFredagGSn|blandat regn.
+OL,16,G0 grader. Sydv{st 6 m/s.
 OL,17,GSolen upp 10.08. Solen ned 13.18.
 OL,18,
 OL,19,FL|rdagGMulet.
-OL,20,G-2 grader. Syd 2 m/s.
+OL,20,G0 grader. Syd 4 m/s.
 OL,21,GSolen upp 10.07. Solen ned 13.20.
 OL,22,
 OL,23,D]GLule} f|ljer automatiskt >>
@@ -140,24 +140,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Lule}
 OL,2,                                  G 6/6
-OL,3,FTisdagGSol.
-OL,4,G-9 grader. Nordv{st 1 m/s.
+OL,3,FTisdagGL{tt molnighet.
+OL,4,G-10 grader. V{st 1 m/s.
 OL,5,GSolen upp 09.55. Solen ned 13.04.
 OL,6,
 OL,7,FOnsdagGMulet.
-OL,8,G1 grader. Syd 6 m/s.
+OL,8,G2 grader. Syd 7 m/s.
 OL,9,GSolen upp 09.55. Solen ned 13.04.
 OL,10,
 OL,11,FTorsdagGMulet.
 OL,12,G1 grader. Syd 4 m/s.
 OL,13,GSolen upp 09.56. Solen ned 13.05.
 OL,14,
-OL,15,FFredagGSn|blandat regn.
-OL,16,G1 grader. Syd 6 m/s.
+OL,15,FFredagGL{tt regn.
+OL,16,G2 grader. Syd 8 m/s.
 OL,17,GSolen upp 09.55. Solen ned 13.07.
 OL,18,
 OL,19,FL|rdagGSn|blandat regn.
-OL,20,G1 grader. Syd 4 m/s.
+OL,20,G1 grader. Sydv{st 4 m/s.
 OL,21,GSolen upp 09.55. Solen ned 13.08.
 OL,22,
 OL,23,D]GJunsele f|ljer automatiskt >>

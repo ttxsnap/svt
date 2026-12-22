@@ -5,21 +5,21 @@ PS,8100
 OL,1,D]GVarmast och kallast i Sverige
 OL,2,
 OL,3,
-OL,4,C  Varmast,Gtisdag kl 10
-OL,5,G     5,8 Skillinge
-OL,6,G     5,7 Malm|
-OL,7,G     5,7 Falsterbo
-OL,8,G     5,2 V{der|arna
-OL,9,G     5,2 M}sesk{r
-OL,10,G     5,1 Malm|-Sturup flygplats
+OL,4,C  Varmast,Gtisdag kl 16
+OL,5,G     5,7 Skillinge
+OL,6,G     5,5 Malm|
+OL,7,G     5,5 V{der|arna
+OL,8,G     5,3 Helsingborg
+OL,9,G     5,3 Falsterbo
+OL,10,G     5,3 M}sesk{r
 OL,11,G
-OL,12,C  Kallast,Gtisdag kl 10
-OL,13,G   -23,0 Gielas
-OL,14,G   -22,0 Kvikkjokk-]rrenjarka
-OL,15,G   -20,3 Buresj|n
-OL,16,G   -20,2 Hemavan flygplats
-OL,17,G   -17,7 Latnivaara
-OL,18,G   -17,6 Vidsel
+OL,12,C  Kallast,Gtisdag kl 16
+OL,13,G   -22,3 Kvikkjokk-]rrenjarka
+OL,14,G   -22,1 Buresj|n
+OL,15,G   -20,9 Nattavaara
+OL,16,G   -20,4 Gunnarn
+OL,17,G   -20,3 Gielas
+OL,18,G   -20,2 Hemavan flygplats
 OL,19,G
 OL,20,G
 OL,21,G  Uppdateras varje timme.

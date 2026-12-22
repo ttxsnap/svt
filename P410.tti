@@ -37,15 +37,15 @@ OL,4,G1 grader. Syd 1 m/s.
 OL,5,GSolen upp 09.17. Solen ned 14.30.
 OL,6,
 OL,7,FOnsdagGMulet.
-OL,8,G2 grader. Syd 4 m/s.
+OL,8,G2 grader. Syd 3 m/s.
 OL,9,GSolen upp 09.18. Solen ned 14.31.
 OL,10,
-OL,11,FTorsdagGDimma.
-OL,12,G1 grader. Nord 1 m/s.
+OL,11,FTorsdagGMulet.
+OL,12,G1 grader. Nordost 1 m/s.
 OL,13,GSolen upp 09.18. Solen ned 14.32.
 OL,14,
 OL,15,FFredagGSn|blandat regn.
-OL,16,G1 grader. Nordv{st 1 m/s.
+OL,16,G2 grader. Syd 2 m/s.
 OL,17,GSolen upp 09.18. Solen ned 14.32.
 OL,18,
 OL,19,FL|rdagGMulet.
@@ -141,23 +141,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Storlien
 OL,2,                                  G 6/6
 OL,3,FTisdagGHalvklart.
-OL,4,G-5 grader. Sydost 4 m/s.
+OL,4,G-4 grader. Sydost 3 m/s.
 OL,5,GSolen upp 09.53. Solen ned 14.26.
 OL,6,
 OL,7,FOnsdagGHalvklart.
-OL,8,G2 grader. Syd 6 m/s.
+OL,8,G0 grader. Syd 4 m/s.
 OL,9,GSolen upp 09.53. Solen ned 14.27.
 OL,10,
 OL,11,FTorsdagGMulet.
-OL,12,G0 grader. Sydv{st 2 m/s.
+OL,12,G0 grader. Sydost 2 m/s.
 OL,13,GSolen upp 09.53. Solen ned 14.28.
 OL,14,
 OL,15,FFredagGSn|blandat regn.
-OL,16,G-4 grader. Syd 4 m/s.
+OL,16,G1 grader. Syd 3 m/s.
 OL,17,GSolen upp 09.54. Solen ned 14.29.
 OL,18,
 OL,19,FL|rdagGMulet.
-OL,20,G1 grader. Ost 1 m/s.
+OL,20,G3 grader. Sydost 4 m/s.
 OL,21,GSolen upp 09.54. Solen ned 14.30.
 OL,22,
 OL,23,D]GG{vle f|ljer automatiskt >>
