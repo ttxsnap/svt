@@ -221,24 +221,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
 OL,2,G
-OL,3,C13/12FPorto       - Estr Amador   3-2
-OL,4,C14/12FBenfica     - Braga         3-2
-OL,5,C19/12FAlverca     - Gil Vicente   0-1
-OL,6,G     FArouca      - Casa Pia      1-1
-OL,7,C20/12FNacional    - Moreirense    1-1
-OL,8,G     FEstr Amador - Maritimo      1-1
-OL,9,G     FSanta Clara - Vit Guimara   1-1
-OL,10,C21/12FRio Ave     - Benfica       2-5
-OL,11,G     FFamalicao   - Porto         3-4
-OL,12,C22/12GBraga       - Academico V
-OL,13,G     GSporting    - Estoril
-OL,14,C27/12GSanta Clara - Estr Amador
-OL,15,C28/12GMaritimo    - Braga
-OL,16,G     GGil Vicente - Arouca
-OL,17,G     GPorto       - Nacional
-OL,18,C29/12GCasa Pia    - Famalicao
-OL,19,G     GBenfica     - Sporting
-OL,20,C30/12GEstoril     - Alverca
+OL,3,C19/12FAlverca     - Gil Vicente   0-1
+OL,4,G     FArouca      - Casa Pia      1-1
+OL,5,C20/12FNacional    - Moreirense    1-1
+OL,6,G     FEstr Amador - Maritimo      1-1
+OL,7,G     FSanta Clara - Vit Guimara   1-1
+OL,8,C21/12FRio Ave     - Benfica       2-5
+OL,9,G     FFamalicao   - Porto         3-4
+OL,10,C22/12FBraga       - Academico V   3-2
+OL,11,G     GSporting    - Estoril
+OL,12,C27/12GSanta Clara - Estr Amador
+OL,13,C28/12GMaritimo    - Braga
+OL,14,G     GGil Vicente - Arouca
+OL,15,G     GPorto       - Nacional
+OL,16,C29/12GCasa Pia    - Famalicao
+OL,17,G     GBenfica     - Sporting
+OL,18,C30/12GEstoril     - Alverca
+OL,19,C2/1  GSporting    - Santa Clara
+OL,20,C3/1  GMoreirense  - Academico V
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -253,9 +253,9 @@ OL,4,G 2 Benfica       15 13  1  1  46-14  40
 OL,5,G 3 Sporting      14  9  3  2  31-15  30
 OL,6,G 4 Santa Clara   15  7  5  3  21-13  26
 OL,7,G 5 Gil Vicente   15  7  3  5  15-14  24
-OL,8,G 6 Arouca        15  6  5  4  17-13  23
-OL,9,G 7 Braga         14  6  3  5  19-17  21
-OL,10,G 8 Academico V   14  6  3  5  18-19  21
+OL,8,G 6 Braga         15  7  3  5  22-19  24
+OL,9,G 7 Arouca        15  6  5  4  17-13  23
+OL,10,G 8 Academico V   15  6  3  6  20-22  21
 OL,11,G 9 Alverca       15  5  3  7  21-21  18
 OL,12,G10 Famalicao     15  4  5  6  23-25  17
 OL,13,G11 Nacional      15  5  2  8  15-25  17
