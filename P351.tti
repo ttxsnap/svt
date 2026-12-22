@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skytteliga Spanska ligaC 4/10
 OL,2,G
-OL,3,BSenast {ndrad 2026-12-20            M}l
+OL,3,BSenast {ndrad 2026-12-21            M}l
 OL,4,F 1GRaphinha          GBarcelona     F24
 OL,5,F 2GKylian Mbapp`     GReal Madrid   F17
 OL,6,F 3GYassir Zabiri     GSantander     F13
@@ -140,21 +140,21 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skytteliga Premier LeagC 6/10
 OL,2,G
-OL,3,BSenast {ndrad 2026-12-20            M}l
+OL,3,BSenast {ndrad 2026-12-21            M}l
 OL,4,F 1GErling Haaland    GMan City      F15
 OL,5,F 2GDominic Calvert-LeGLeeds         F10
 OL,6,F 3GNicolas Jackson   GAston Villa    F9
-OL,7,F 4GHarvey Barnes     GNewcastle      F8
-OL,8,F 5CAlexander Isak    CLiverpool      F7
-OL,9,F 5GBruno Fernandes   GMan United     F7
-OL,10,F 5GOli McBurnie      GHull           F7
-OL,11,F 5GThierno Barry     GEverton        F7
-OL,12,F 9GAlysson Edward    GAston Villa    F6
-OL,13,F 9GEvanilson         GBournemouth    F6
-OL,14,F 9GKai Havertz       GArsenal        F6
-OL,15,F 9GMarcus Tavernier  GBournemouth    F6
-OL,16,F 9GMorgan Rogers     GChelsea        F6
-OL,17,F 9GPascal Gross      GBrighton       F6
+OL,7,F 4GAlysson Edward    GAston Villa    F8
+OL,8,F 4GHarvey Barnes     GNewcastle      F8
+OL,9,F 6CAlexander Isak    CLiverpool      F7
+OL,10,F 6GBruno Fernandes   GMan United     F7
+OL,11,F 6GOli McBurnie      GHull           F7
+OL,12,F 6GThierno Barry     GEverton        F7
+OL,13,F10GEvanilson         GBournemouth    F6
+OL,14,F10GKai Havertz       GArsenal        F6
+OL,15,F10GMarcus Tavernier  GBournemouth    F6
+OL,16,F10GMorgan Rogers     GChelsea        F6
+OL,17,F10GPascal Gross      GBrighton       F6
 OL,18,F15GBryan Mbeumo      GMan United     F5
 OL,19,F15GJean-Philippe MateGCrystal P      F5
 OL,20,F15GJoao Pedro        GChelsea        F5
