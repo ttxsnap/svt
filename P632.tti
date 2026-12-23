@@ -1,23 +1,51 @@
 DE,SVT1 HD
-PN,63200
-SC,0000
+PN,63201
+SC,0001
 PS,8100
-OL,1,D]GSVT2 kl 15.15-15.45
-OL,2,G
-OL,3,BMBBBBBBBBBBBBBBDr|mlandet
+CT,8,T
+OL,1,D]GSVT2 kl 14.50-15.20
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBBBBBBBBBabel
 OL,4,
 OL,5,G
-OL,6,CCS{song 2.
-OL,7,GGCarina Bergfeldt och Farah Abadi {r
-OL,8,GGkvar i the outback i Alice Springs.
-OL,9,GGDe m|ter m{n som via boxning och
-OL,10,GGgamla seder f|rs|ker hj{lpa ungdomar
-OL,11,GGatt hitta r{tt i livet. Sedan har det
-OL,12,GGblivit dags att bege sig ut mot
-OL,13,GGkusten d{r de tr{ffar en ung konstn{r
-OL,14,GGsom gjort ett kontroversiellt
-OL,15,GGlivsval. Del 5 av 6.
-OL,16,GGHD. Textat sidan 199
+OL,6,GGArtisten och producenten Laleh
+OL,7,GGPourkarim intervjuas och upptr{der i
+OL,8,GGstudion. Laleh {r aktuell med
+OL,9,GGsj{lvbiografin Jag s}g hur vi var
+OL,10,GGstj{rnor, d{r hon skriver om flykten
+OL,11,GGfr}n f|delselandet Iran, via livet i
+OL,12,GGMinsk i d}varande Sovjetunionen, om
+OL,13,GGuppv{xten i Hammarkullen och om den
+OL,14,GG20 }r l}nga musikkarri{ren, som tagit
+OL,15,GGhenne b}de till Nobelbanketten och
+OL,16,GGtill musikstudior i Los Angeles.
+OL,17,GGF|rfattarpanelen med G|ran Greider,
+OL,18,GGEmma Hamberg och Ulf Karl Olov
+OL,19,GGNilsson har f}tt i uppdrag att vara
+OL,20,GGsecret santa med bara h}rda
+OL,21,GGbokklappar i julklappss{cken.
+OL,22,GGProgramledare: Jessika Gedin.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,63202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT2 kl 14.50-15.20
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBBBBBBBBBabel
+OL,4,
+OL,5,G
+OL,6,GGHD. Textat sidan 199
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
 OL,17,G
 OL,18,G
 OL,19,G

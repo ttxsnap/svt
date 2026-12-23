@@ -118,10 +118,10 @@ OL,4,C3/2  GBrann    - Torreens
 OL,5,G     GFrankfur - Sociedad
 OL,6,C4/2  CHammarbyG- Ajax
 OL,7,G     GBr|ndby  - Wolfsbur
-OL,8,C10/2 GSociedad - Frankfur
-OL,9,G     GAjax     -CHammarby
-OL,10,G     GTorreens - Brann
-OL,11,C11/2 GWolfsbur - Br|ndby
+OL,8,C10/2 GAjax     -CHammarby
+OL,9,G     GTorreens - Brann
+OL,10,C11/2 GSociedad - Frankfur
+OL,11,G     GWolfsbur - Br|ndby
 OL,12,BSemifinal
 OL,13,C23/3 GSGE/RSO  - BRA/TOR
 OL,14,G     GHIF/AJX  - BIF/WOB

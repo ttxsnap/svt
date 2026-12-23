@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      23/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      23/12 14:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -19,28 +19,28 @@ OL,13,HB           IFLofsdalen   CRamundberget
 OL,14,HB           IF            C
 OL,15, Temperatur   FSt{ngt f s{sC0
 OL,16, V{der/Vind   F-/-         CMulet/M}ttl.
-OL,17, Sn| i terr{ngF-/-         C0/-
-OL,18, Sn| nedfarterF-           C31
-OL,19, Nedfarter \/SF-/-         C14/36
-OL,20, Liftar \/S   F-/-         C9/1
-OL,21, Snowb/L{ngdspF-/-         CS/0 km
+OL,17, Sn| i terr{ngF-/-         C31/-
+OL,18, Sn| nedfarterF-           C50
+OL,19, Nedfarter \/SF-/-         C19/31
+OL,20, Liftar \/S   F-/-         C10/0
+OL,21, Snowb/L{ngdspF-/-         CS/2.5 km
 OL,22, Information  F-           C0684-668800
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
 PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      23/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      23/12 14:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
-OL,4, Temperatur   FSt{ngt f s{sCEnd helg|pp
-OL,5, V{der/Vind   F-/-         CDimma/M}ttl.
-OL,6, Sn| i terr{ngF-/-         C22/1
-OL,7, Sn| nedfarterF-           C80
-OL,8, Nedfarter \/SF-/-         C43/19
-OL,9, Liftar \/S   F-/-         C35/9
-OL,10, Snowb/L{ngdspF-/-         CS/0 km
-OL,11, Information  F-           C0771-840000
+OL,4, Temperatur   F4           CEnd helg|pp
+OL,5, V{der/Vind   FMulet/M}ttl.CDimma/M}ttl.
+OL,6, Sn| i terr{ngF32/1        C22/1
+OL,7, Sn| nedfarterF109         C80
+OL,8, Nedfarter \/SF47/42       C45/17
+OL,9, Liftar \/S   F37/9        C36/8
+OL,10, Snowb/L{ngdspFS/8 km      CS/0 km
+OL,11, Information  F0771-840000 C0771-840000
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFStorlien    CT{nn{skr|ket
 OL,14,HB           IFAlpin       C
@@ -57,7 +57,7 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      23/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      23/12 14:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
 OL,4, Temperatur   F0           C2
