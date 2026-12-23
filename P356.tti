@@ -59,24 +59,24 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Bundesliga, herrar    C 3/4
 OL,2,G
-OL,3,C20/12FHannover   - Magdeburg  34-36
-OL,4,G     FStuttgart  - Erlangen   28-24
-OL,5,G     FWetzlar    - Bergischer 35-33
-OL,6,G     FLemgo      - Eisenach   32-39
-OL,7,C22/12FHamburg    - Hannover   25-25
-OL,8,G     FErlangen   - Magdeburg  29-35
-OL,9,G     FEisenach   - Wetzlar    37-33
-OL,10,G     FKiel       - G|ppingen  43-23
-OL,11,G     FGummersbac - F Berlin   40-37
-OL,12,C23/12GFlensburg  - Bergischer
-OL,13,G     GLemgo      - Bietigheim
-OL,14,G     GMelsungen  - R-N L|wen
-OL,15,G     GStuttgart  - Balingen-W
-OL,16,C11/2 GR-N L|wen  - Hamburg
-OL,17,G     GWetzlar    - Lemgo
-OL,18,C12/2 GBietigheim - Stuttgart
-OL,19,C13/2 GBergischer - Erlangen
-OL,20,G     GGummersbac - Eisenach
+OL,3,C22/12FHamburg    - Hannover   25-25
+OL,4,G     FErlangen   - Magdeburg  29-35
+OL,5,G     FEisenach   - Wetzlar    37-33
+OL,6,G     FKiel       - G|ppingen  43-23
+OL,7,G     FGummersbac - F Berlin   40-37
+OL,8,C23/12FFlensburg  - Bergischer 30-19
+OL,9,G     FLemgo      - Bietigheim 35-30
+OL,10,G     FMelsungen  - R-N L|wen  29-28
+OL,11,G     FStuttgart  - Balingen-W 35-31
+OL,12,C11/2 GR-N L|wen  - Hamburg
+OL,13,G     GWetzlar    - Lemgo
+OL,14,C12/2 GBietigheim - Stuttgart
+OL,15,C13/2 GBergischer - Erlangen
+OL,16,G     GGummersbac - Eisenach
+OL,17,C14/2 GHannover   - Kiel
+OL,18,G     GMagdeburg  - Melsungen
+OL,19,G     GBalingen-W - G|ppingen
+OL,20,G     GF Berlin   - Flensburg
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
@@ -88,22 +88,22 @@ OL,1,T]GHANDBOLL Bundesliga, herrar    C 4/4
 OL,2,G
 OL,3,B 1 Magdeburg   18 17  0  1  606-510  34
 OL,4,G 2 Kiel        18 15  1  2  571-482  31
-OL,5,G 3 Flensburg   17 14  1  2  599-532  29
+OL,5,G 3 Flensburg   18 15  1  2  629-551  31
 OL,6,G 4 Gummersbach 18 13  2  3  579-528  28
 OL,7,G 5 F Berlin    17 13  0  4  591-530  26
-OL,8,G 6 Melsungen   17  9  2  6  521-490  20
-OL,9,G 7 Lemgo       17  9  1  7  528-533  19
-OL,10,G 8 Stuttgart   17  7  2  8  510-513  16
+OL,8,G 6 Melsungen   18 10  2  6  550-518  22
+OL,9,G 7 Lemgo       18 10  1  7  563-563  21
+OL,10,G 8 Stuttgart   18  8  2  8  545-544  18
 OL,11,G 9 Eisenach    18  7  2  9  529-553  16
 OL,12,G10 Erlangen    18  7  1 10  536-567  15
-OL,13,G11 R-N L|wen   17  6  2  9  503-531  14
-OL,14,G12 Hannover    18  5  4  9  527-546  14
+OL,13,G11 Hannover    18  5  4  9  527-546  14
+OL,14,G12 R-N L|wen   18  6  2 10  531-560  14
 OL,15,G13 G|ppingen   18  6  0 12  504-566  12
 OL,16,G14 Wetzlar     18  4  2 12  541-580  10
-OL,17,G15 Balingen-We 16  4  1 11  443-464   9
-OL,18,G16 Bergischer  17  4  0 13  474-527   8
-OL,19,F17 Hamburg     18  3  2 13  518-556   8
-OL,20,F18 Bietigheim  17  2  1 14  482-554   5
+OL,17,G15 Balingen-We 17  4  1 12  474-499   9
+OL,18,G16 Hamburg     18  3  2 13  518-556   8
+OL,19,F17 Bergischer  18  4  0 14  493-557   8
+OL,20,F18 Bietigheim  18  2  1 15  512-589   5
 OL,21,G
 OL,22,G
 OL,23,T]G       Allsvenskan f|ljer >>>

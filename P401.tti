@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r idag
-OL,2,C     ^Tz4     S################
-OL,3,^     Thu _TjGMycket moln och p}
-OL,4,^     Tz     Gdagen l{tt sn|. I
-OL,5,^    T 5    Gfj{llen tidvis
-OL,6,^    Tj'     Gklart. -20 till +1
+OL,1,        Tp}t      CPrognos f|r torsdag
+OL,2,C     ^Tz4     S###################
+OL,3,^     Thu _TjGI v{ster klart och
+OL,4,^     Tz     Gkallt, ju l{ngre
+OL,5,^    T 5    G|ster ut desto mer
+OL,6,^    Tj'     Gmoln. 0-20 minus.
 OL,7,^   T`5      G
 OL,8,^   Tz5  _WjGMolnigt, men i
-OL,9,^  WhT!      Gj{mtland tidvis
-OL,10,^ W`~'       Gklart. -10 till +2
+OL,9,^  WhT!      GJ{mtland tidvis
+OL,10,^ W`~'       Gklart.-5 till +2
 OL,11,^ Wj?!        G
-OL,12,^ Wj      _QjGMest mulet och lokal
-OL,13,^ Q*W          Gdimma. P} dagen regn
-OL,14,^ Q W          Gel bl|tsn| i v{ster.
-OL,15,^ Qj|0        GI Dalarna risk f|r
-OL,16,^ Qz        Glokal ishalka i
-OL,17,^ Q7        Gregn/duggregn.
-OL,18,^SjQ'         G-2 till +4 grader.
+OL,12,^ Wj      _QjGMest mulet med lokal
+OL,13,^ Q*W          Gdimma el duggregn. I
+OL,14,^ Q W          Gnorr ev bl|tsn| och
+OL,15,^ Qj|0        Grisk f|r halka.
+OL,16,^ Qz        GSvaga vindar.
+OL,17,^ Q7        G-2 till +4 grader.
+OL,18,^SjQ'         G
 OL,19,^S"  `       G
-OL,20,^ So7     _SjGMulet och fr}n em
-OL,21,^ S*55 !       Gregn v{sterifr}n.
-OL,22,^  S/%!         G2-5 grader.
+OL,20,^ So7     _SjGMulet med regn som
+OL,21,^ S*55 !       Gupph|r till mitt p}
+OL,22,^  S/%!         Gdagen. 1-6 grader.
 OL,23,^  Sj5            G
