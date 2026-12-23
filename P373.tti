@@ -15,7 +15,7 @@ OL,9,G     FSan Anton - Milwaukee 118-103
 OL,10,G     FNew Orlea - Memphis    90-102
 OL,11,G     FLA Lakers - Indiana   109-108
 OL,12,G     FLA Clippe - Denver     88-126
-OL,13,C23/12GWashingto - Toronto
+OL,13,C23/12FWashingto - Toronto   109-102
 OL,14,G     GOklahoma  - Detroit
 OL,15,G     GGolden St - Dallas
 OL,16,G
@@ -41,12 +41,12 @@ OL,8,B 5 Detroit               28 16 12  .571
 OL,9,B 6 Orlando               28 15 13  .536
 OL,10,C 7 New York              29 15 14  .517
 OL,11,C 8 Cleveland             30 13 17  .433
-OL,12,C 9 Toronto               28 12 16  .429
-OL,13,C10 Chicago               29 12 17  .414
-OL,14,G11 Indiana               29 12 17  .414
+OL,12,C 9 Toronto               29 12 17  .414
+OL,13,C10 Indiana               29 12 17  .414
+OL,14,C10 Chicago               29 12 17  .414
 OL,15,G12 Brooklyn              29 11 18  .379
-OL,16,G13 Charlotte             28 10 18  .357
-OL,17,G14 Washington            29 10 19  .345
+OL,16,G13 Washington            30 11 19  .367
+OL,17,G14 Charlotte             28 10 18  .357
 OL,18,G15 Milwaukee             31  5 26  .161
 OL,19,G
 OL,20,G
