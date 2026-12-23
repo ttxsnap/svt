@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C22/12FOrlando   - Sacrament 136-103
-OL,4,G     FCharlotte - Philadelp 107-96
-OL,5,G     FCleveland - New York  107-100
-OL,6,G     FBrooklyn  - Portland  112-95
-OL,7,G     FMiami     - Chicago   128-122
-OL,8,G     FMinnesota - Phoenix   113-119
-OL,9,G     FSan Anton - Milwaukee 118-103
-OL,10,G     FNew Orlea - Memphis    90-102
-OL,11,G     FLA Lakers - Indiana   109-108
-OL,12,G     FLA Clippe - Denver     88-126
-OL,13,C23/12FWashingto - Toronto   109-102
-OL,14,G     GOklahoma  - Detroit
-OL,15,G     GGolden St - Dallas
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
+OL,3,C23/12FWashingto - Toronto   109-102
+OL,4,G     FOklahoma  - Detroit   117-127
+OL,5,G     FGolden St - Dallas    118-128
+OL,6,C24/12GWashingto - Cleveland
+OL,7,G     GOrlando   - Charlotte
+OL,8,G     GAtlanta   - Detroit
+OL,9,G     GPhiladelp - Houston
+OL,10,G     GNew York  - Utah
+OL,11,G     GBoston    - Portland
+OL,12,G     GMiami     - Chicago
+OL,13,G     GBrooklyn  - San Anton
+OL,14,G     GMilwaukee - Minnesota
+OL,15,G     GMemphis   - Toronto
+OL,16,G     GNew Orlea - Oklahoma
+OL,17,G     GPhoenix   - Indiana
+OL,18,G     GLA Lakers - Denver
+OL,19,G     GSacrament - Dallas
+OL,20,G     GLA Clippe - Golden St
 OL,21,G
 OL,22,G
 OL,23,T]GTabell Eastern Conference f|ljer >>>
@@ -37,7 +37,7 @@ OL,4,B 1 Boston                29 21  8  .724
 OL,5,B 2 Miami                 29 20  9  .690
 OL,6,B 3 Philadelphia          29 19 10  .655
 OL,7,B 4 Atlanta               28 17 11  .607
-OL,8,B 5 Detroit               28 16 12  .571
+OL,8,B 5 Detroit               29 17 12  .586
 OL,9,B 6 Orlando               28 15 13  .536
 OL,10,C 7 New York              29 15 14  .517
 OL,11,C 8 Cleveland             30 13 17  .433
@@ -65,11 +65,11 @@ OL,5,B 2 LA Lakers             29 23  6  .793
 OL,6,B 3 Houston               29 21  8  .724
 OL,7,B 4 Minnesota             30 20 10  .667
 OL,8,B 5 Memphis               31 20 11  .645
-OL,9,B 6 Dallas                27 16 11  .593
+OL,9,B 6 Dallas                28 17 11  .607
 OL,10,C 7 Portland              29 17 12  .586
 OL,11,C 8 Denver                27 15 12  .556
-OL,12,C 9 Oklahoma              28 15 13  .536
-OL,13,C10 Golden State          28 15 13  .536
+OL,12,C 9 Oklahoma              29 15 14  .517
+OL,13,C10 Golden State          29 15 14  .517
 OL,14,G11 Phoenix               29 15 14  .517
 OL,15,G12 New Orleans           31  8 23  .258
 OL,16,G13 Utah                  30  7 23  .233
