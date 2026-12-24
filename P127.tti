@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,D]GEKONOMI I KORTHET 24 DECEMBER
 OL,2,FG
-OL,3,FG
-OL,4,FCTokyoGNikkei-index torsdag:
-OL,5,FG60.615,4 (+0,7 procent)
-OL,6,GF
-OL,7,FCStockholmGOMXSPI-index onsdag:
-OL,8,FG1.181,4 (+1,2 procent)
-OL,9,
+OL,3,FCTokyoGNikkei-index torsdag:
+OL,4,FG60.615,4 (+0,7 procent)
+OL,5,GF
+OL,6,FCStockholmGOMXSPI-index onsdag:
+OL,7,FG1.181,4 (+1,2 procent)
+OL,8, FB|rsen st{ngd p} julafton
+OL,9,F
 OL,10, CFrankfurtGDAX-index onsdag:
 OL,11,FG26.305,6 (+1,4 procent)
-OL,12,FG
-OL,13,FCLondonGFTSE-index onsdag:
-OL,14,FG10.907,4 (+1,0 procent)
-OL,15,FG
-OL,16, CNew YorkGDow Jones-index onsdag:
-OL,17,FG50.106,5 (+0,7 procent)
-OL,18,F
-OL,19,FCNew YorkGNasdaq-index onsdag:
-OL,20, G25.029,0 (+1,1 procent)
-OL,21,F
+OL,12,F B|rsen st{ngd p} julafton
+OL,13,FG
+OL,14,FCLondonGFTSE-index torsdag:
+OL,15,FG10.946,3 (+0,4 procent)
+OL,16,FG
+OL,17, CNew YorkGDow Jones-index onsdag:
+OL,18,FG50.106,5 (+0,7 procent)
+OL,19,F
+OL,20,FCNew YorkGNasdaq-index onsdag:
+OL,21, G25.029,0 (+1,1 procent)
 OL,22,FG
 OL,23,D]GInrikes 101 Utrikes 104 Inneh}ll 700

@@ -3,7 +3,7 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      24/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      24/12 14:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -30,15 +30,15 @@ PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      24/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      24/12 14:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
-OL,4, Temperatur   F0           CEnd helg|pp
-OL,5, V{der/Vind   FDimma/Svag  CMulet/M}ttl.
+OL,4, Temperatur   F1           CEnd helg|pp
+OL,5, V{der/Vind   FHalvklart/S.CDimma/Svag
 OL,6, Sn| i terr{ngF32/1        C22/1
 OL,7, Sn| nedfarterF109         C80
-OL,8, Nedfarter \/SF47/42       C45/17
-OL,9, Liftar \/S   F37/9        C36/8
+OL,8, Nedfarter \/SF50/39       C48/14
+OL,9, Liftar \/S   F39/7        C36/8
 OL,10, Snowb/L{ngdspFS/8 km      CS/3 km
 OL,11, Information  F0771-840000 C0771-840000
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -57,7 +57,7 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      24/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      24/12 14:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
 OL,4, Temperatur   F-1          C-2

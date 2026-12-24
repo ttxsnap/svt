@@ -3,7 +3,7 @@ PN,42201
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GLappland/V{sterbotten    24/12 08:15
+OL,1,D]GLappland/V{sterbotten    24/12 14:15
 OL,2,HB           IFBj|rkliden  CDundret
 OL,3,HB           IF            CG{llivare
 OL,4, Temperatur   FSt{ngt f s{sCSt{ngt f s{s
@@ -21,8 +21,8 @@ OL,15, Temperatur   F-2          C-3
 OL,16, V{der/Vind   FMulet/M}ttl.CDimma/Lugnt
 OL,17, Sn| i terr{ngF41/-        C25/-
 OL,18, Sn| nedfarterF60          C80
-OL,19, Nedfarter \/SF16/24       C3/7
-OL,20, Liftar \/S   F7/3         C2/2
+OL,19, Nedfarter \/SF17/23       C3/7
+OL,20, Liftar \/S   F8/2         C2/2
 OL,21, Snowb/L{ngdspFS/2 km      CS/- km
 OL,22, Information  F0954-30150  C0928-50037
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
@@ -30,7 +30,7 @@ PN,42202
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GLappland/V{sterbotten    24/12 08:15
+OL,1,D]GLappland/V{sterbotten    24/12 14:15
 OL,2,HB           IFRiksgr{nsen C
 OL,3,HB           IF            C
 OL,4, Temperatur   FSt{ngt f s{sC

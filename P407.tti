@@ -5,20 +5,20 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Str|mstad
 OL,2,                                  G 1/5
-OL,3,FTorsdagGL{tt regn.
-OL,4,G6 grader. Ost 2 m/s.
+OL,3,FTorsdagGMulet.
+OL,4,G5 grader. Nordost 3 m/s.
 OL,5,GSolen upp 09.08. Solen ned 15.21.
 OL,6,
-OL,7,FFredagGMulet.
-OL,8,G7 grader. Syd 4 m/s.
+OL,7,FFredagGL{tt regn.
+OL,8,G7 grader. Syd 7 m/s.
 OL,9,GSolen upp 09.09. Solen ned 15.21.
 OL,10,
-OL,11,FL|rdagGL{tt regn.
+OL,11,FL|rdagGMulet.
 OL,12,G8 grader. Syd 12 m/s.
 OL,13,GSolen upp 09.09. Solen ned 15.22.
 OL,14,
 OL,15,FS|ndagGHalvklart.
-OL,16,G7 grader. Sydv{st 10 m/s.
+OL,16,G7 grader. Sydv{st 9 m/s.
 OL,17,GSolen upp 09.09. Solen ned 15.23.
 OL,18,
 OL,19,FM}ndagGHalvklart.
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Motala
 OL,2,                                  G 4/5
-OL,3,FTorsdagGL{tt regn.
+OL,3,FTorsdagGMulet.
 OL,4,G3 grader. Sydost 2 m/s.
 OL,5,GSolen upp 08.49. Solen ned 15.08.
 OL,6,
