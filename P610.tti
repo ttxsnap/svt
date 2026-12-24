@@ -1,26 +1,54 @@
 DE,SVT1 HD
-PN,61000
-SC,0000
+PN,61001
+SC,0001
 PS,8100
-OL,1,D]GMSVT2 Fredag 25/12
+CT,8,T
+OL,1,D]GMSVT2 L|rdag 26/12GGGGGGGGGGGGG1(2)
 OL,2,
-OL,3,G08.50BJulens |nskekonsertCHD
-OL,4,G10.00BJulottaCHDFT 199
-OL,5,G11.00BLise Davidsen - O helga nattCHD
-OL,6,FFFFFFFT 199
-OL,7,G11.55BMonsen och nationalparkernaCHD
-OL,8,G13.05BDr|mlandetCHDFT 199
-OL,9,G13.35BMusik i KautokeinoCHD
-OL,10,G13.55BGudstj{nst (teckenspr}k)CHDFT 199
-OL,11,G14.30BMatin`: Fanny och AlexanderCHD
-OL,12,FFFFFFFT 199
-OL,13,G19.30BHundra procent bondeCHD
-OL,14,G20.00BChristina Schollin - sista
-OL,15,BBBBBBBf|rest{llningen?CHDFT 199
-OL,16,G20.55BKorta tv-historier: Kvarteret
-OL,17,BBBBBBBSkatanCHDFT 199
-OL,18,G21.00BAmelie fr}n MontmartreCHD
-OL,19,G23.00-00.45BEiffelCHD
+OL,3,G09.00BHundra procent bondeCHD
+OL,4,G09.30BFr}ga doktornCHDFT 199
+OL,5,G10.00BGudstj{nstCHDFT 199
+OL,6,G10.45BMatin`:  Tsatsiki, farsan och
+OL,7,BBBBBBBolivkrigetCHDFT 199
+OL,8,G12.20BArctic winter games (samiska)CHD
+OL,9,FFFFFFFT 199
+OL,10,G12.50BKlipp ur Str|ms|CHDFT 199
+OL,11,G13.00BFinsk f|rkv{llCHDFT 199
+OL,12,G13.30BSkate or die! (finska)CHDFT 199
+OL,13,G14.30BJorden runt p} 80 katterCHDFT 199
+OL,14,G15.00BSnussmugglingen (finska)CHDFT 199
+OL,15,G15.30BBabelCHDFT 199
+OL,16,G16.00BRapportFT 199
+OL,17,G16.05BTove och MuminCHDFT 199
+OL,18,G17.05B[lskade stadCHD
+OL,19,G17.35BCall me Kate: Katharine Hepburn
+OL,20,CCCCCCCHD
+OL,21,G19.00BEngelska AntikrundanCHD
+OL,22,G20.00BKlassiska hitsCHDFT 199
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,61002
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GMSVT2 L|rdag 26/12GGGGGGGGGGGGG2(2)
+OL,2,
+OL,3,G20.15BH{ndels MessiasCHD
+OL,4,G22.05BRapportFT 199
+OL,5,G22.10BCivil WarCHD
+OL,6,G00.00-01.10BMonsen och nationalparkerna
+OL,7,CCCCCCCHD
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G

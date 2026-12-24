@@ -1,23 +1,51 @@
 DE,SVT1 HD
-PN,62100
-SC,0000
+PN,62101
+SC,0001
 PS,8100
-OL,1,A]GMTV4 Onsdag 23/12
+CT,8,T
+OL,1,A]GMTV4 Torsdag 24/12GGGGGGGGGGGGG1(2)
 OL,2,
-OL,3,G12.00BNyhetsdagen
-OL,4,G17.00BEfter fem
-OL,5,G19.00BNyheterna
-OL,6,G19.20BV{dret
-OL,7,G19.30BBingolotto
-OL,8,G22.00BNyheterna och sporten
-OL,9,G22.10BV{dret
-OL,10,G22.15BBingolotto
-OL,11,G00.20BHalv }tta hos mig
-OL,12,G00.50BMorden i Helsing|r
-OL,13,G01.50BThe rookie
-OL,14,G02.45BTrigger point
-OL,15,G03.50BMorden i Helsing|r
-OL,16,G05.05-06.00BHusj{garna - Danmark
+OL,3,G06.00BJulens alla bak
+OL,4,G06.50BJulens alla bak
+OL,5,G07.55BNyhetsmorgon
+OL,6,G12.00BJul med Ernst
+OL,7,G13.00BSilvia - mitt liv som drottning
+OL,8,G14.00BSilvia - mitt liv som drottning
+OL,9,G15.00BHusj{garna - Danmark
+OL,10,G15.55BMord i paradiset - special
+OL,11,G17.00BJulens alla bak
+OL,12,G18.00BJulens alla bak
+OL,13,G19.00BNyheterna
+OL,14,G19.20BV{dret
+OL,15,G19.30BHalv }tta hos mig
+OL,16,G20.00BB{st i test - julspecial
+OL,17,G21.30BTomten {r far till alla barnen
+OL,18,G22.00BNyheterna
+OL,19,G22.05BV{dret
+OL,20,G22.15BTomten {r far till alla barnen
+OL,21,G23.50BThe rookie
+OL,22,G00.45BMorden i Helsing|r
+OL,23,A]GReservation f|r {ndr. * Kanal 5 622
+PN,62102
+SC,0002
+PS,8100
+CT,8,T
+OL,1,A]GMTV4 Torsdag 24/12GGGGGGGGGGGGG2(2)
+OL,2,
+OL,3,G01.45BThe rookie
+OL,4,G02.40BTrigger point
+OL,5,G03.45BMorden i Helsing|r
+OL,6,G04.45BDragan
+OL,7,G05.00-06.00BEn plats i solen
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
 OL,17,G
 OL,18,G
 OL,19,G

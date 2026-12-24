@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,60000
 SC,0000
 PS,8100
-OL,1,D]GMGGGSVT1 601-603 * SVT2 604-606
+OL,1,D]MGTV-Tabl}er
 OL,2,
-OL,3,D]GGGGGSVT Barn 611 * SVT24 617
-OL,4,D]GKunskapskanalen 614 * SVT World 695
+OL,3,G
+OL,4,    SVT 1            601-603, 607 & 609
 OL,5,G
-OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
+OL,6,G   SVT 2            604-606, 608 & 610
+OL,7,
+OL,8,G   SVT Barn         611-613
+OL,9,
+OL,10,G   Kunskapskanalen  614-616
+OL,11,
+OL,12,G   SVT 24           617-619
 OL,13,G
 OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
+OL,15,G   TV3              620
+OL,16,
+OL,17,G   TV4              621
 OL,18,G
-OL,19,G
-OL,20,G
-OL,21,D]GGGGGGTv-meny 623 * Programguide 650
-OL,22,GGI morg. 607f 608f * 2 dagar 609f 610f
-OL,23,D]GG* TV3 620 * TV4 621 * Kanal 5 622 *
+OL,19,G   Kanal 5          622
+OL,20,
+OL,21,G
+OL,22,    TV-Meny          623
+OL,23,
