@@ -5,21 +5,21 @@ PS,8100
 OL,1,D]GVarmast och kallast i Sverige
 OL,2,
 OL,3,
-OL,4,C  Varmast,Gfredag kl 16
-OL,5,G    6,6 V{der|arna
-OL,6,G    6,2 Nordkoster
-OL,7,G    6,2 G|teborg
-OL,8,G    6,1 M}sesk{r
-OL,9,G    5,7 Falsterbo
-OL,10,G    5,7 S}ten{s
+OL,4,C  Varmast,Gfredag kl 22
+OL,5,G     7,5 M}sesk{r
+OL,6,G     6,9 G|teborg
+OL,7,G     6,9 S}ten{s
+OL,8,G     6,9 Malm|
+OL,9,G     6,8 Falsterbo
+OL,10,G     6,8 V{der|arna
 OL,11,G
-OL,12,C  Kallast,Gfredag kl 16
-OL,13,G   -6,4 Tarfala
-OL,14,G   -4,5 B|rtnan
-OL,15,G   -3,5 Mierkenis
-OL,16,G   -2,8 Kvikkjokk-]rrenjarka
-OL,17,G   -2,6 Stekenjokk
-OL,18,G   -2,4 Bl}hammaren
+OL,12,C  Kallast,Gfredag kl 22
+OL,13,G   -12,5 Nikkaluokta
+OL,14,G   -11,5 Kvikkjokk-]rrenjarka
+OL,15,G   -10,9 B|rtnan
+OL,16,G   -10,8 Rensj|n
+OL,17,G    -7,0 G{llivare
+OL,18,G    -6,0 T{nn{s
 OL,19,G
 OL,20,G
 OL,21,G  Uppdateras varje timme.

@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Torsby
 OL,2,                                  G 1/5
-OL,3,FFredagGL{tt regn.
-OL,4,G4 grader. Syd 3 m/s.
+OL,3,FFredagGDimma.
+OL,4,G8 grader. Syd 6 m/s.
 OL,5,GSolen upp 09.12. Solen ned 15.03.
 OL,6,
 OL,7,FL|rdagGL{tt regn.
-OL,8,G8 grader. Syd 6 m/s.
+OL,8,G8 grader. Syd 5 m/s.
 OL,9,GSolen upp 09.12. Solen ned 15.04.
 OL,10,
 OL,11,FS|ndagGHalvklart.
-OL,12,G2 grader. Sydv{st 2 m/s.
+OL,12,G0 grader. Syd 2 m/s.
 OL,13,GSolen upp 09.12. Solen ned 15.05.
 OL,14,
-OL,15,FM}ndagGMulet.
-OL,16,G4 grader. V{st 5 m/s.
+OL,15,FM}ndagGHalvklart.
+OL,16,G2 grader. V{st 4 m/s.
 OL,17,GSolen upp 09.12. Solen ned 15.06.
 OL,18,
-OL,19,FTisdagGHalvklart.
-OL,20,G2 grader. Sydv{st 5 m/s.
+OL,19,FTisdagGL{tt molnighet.
+OL,20,G0 grader. Sydv{st 3 m/s.
 OL,21,GSolen upp 09.12. Solen ned 15.07.
 OL,22,
 OL,23,D]GKarlstad f|ljer automatiskt >>
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Karlstad
 OL,2,                                  G 2/5
 OL,3,FFredagGL{tt regn.
-OL,4,G3 grader. Syd 7 m/s.
+OL,4,G5 grader. Syd 10 m/s.
 OL,5,GSolen upp 09.03. Solen ned 15.08.
 OL,6,
 OL,7,FL|rdagGDimma.
@@ -45,11 +45,11 @@ OL,12,G3 grader. Sydv{st 6 m/s.
 OL,13,GSolen upp 09.03. Solen ned 15.10.
 OL,14,
 OL,15,FM}ndagGHalvklart.
-OL,16,G4 grader. V{st 9 m/s.
+OL,16,G4 grader. V{st 8 m/s.
 OL,17,GSolen upp 09.03. Solen ned 15.11.
 OL,18,
 OL,19,FTisdagGL{tt molnighet.
-OL,20,G4 grader. Sydv{st 8 m/s.
+OL,20,G3 grader. Sydv{st 6 m/s.
 OL,21,GSolen upp 09.03. Solen ned 15.12.
 OL,22,
 OL,23,D]G\rebro f|ljer automatiskt >>
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r \rebro
 OL,2,                                  G 3/5
 OL,3,FFredagGL{tt regn.
-OL,4,G4 grader. Syd 4 m/s.
+OL,4,G9 grader. Sydv{st 6 m/s.
 OL,5,GSolen upp 08.55. Solen ned 15.02.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G10 grader. Sydv{st 6 m/s.
+OL,8,G9 grader. Sydv{st 5 m/s.
 OL,9,GSolen upp 08.55. Solen ned 15.03.
 OL,10,
-OL,11,FS|ndagGMulet.
+OL,11,FS|ndagGEnstaka regnskurar.
 OL,12,G4 grader. Sydv{st 5 m/s.
 OL,13,GSolen upp 08.56. Solen ned 15.04.
 OL,14,
 OL,15,FM}ndagGHalvklart.
-OL,16,G5 grader. V{st 6 m/s.
+OL,16,G4 grader. V{st 4 m/s.
 OL,17,GSolen upp 08.56. Solen ned 15.05.
 OL,18,
-OL,19,FTisdagGL{tt molnighet.
-OL,20,G4 grader. Sydv{st 6 m/s.
+OL,19,FTisdagGSol.
+OL,20,G3 grader. Sydv{st 5 m/s.
 OL,21,GSolen upp 08.55. Solen ned 15.06.
 OL,22,
 OL,23,D]GV{ster}s f|ljer automatiskt >>
@@ -86,24 +86,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{ster}s
 OL,2,                                  G 4/5
-OL,3,FFredagGSn|blandat regn.
-OL,4,G3 grader. Syd 5 m/s.
+OL,3,FFredagGL{tt regn.
+OL,4,G7 grader. Sydv{st 6 m/s.
 OL,5,GSolen upp 08.53. Solen ned 14.54.
 OL,6,
-OL,7,FL|rdagGMulet.
-OL,8,G8 grader. Sydv{st 6 m/s.
+OL,7,FL|rdagGL{tt regn.
+OL,8,G8 grader. Sydv{st 5 m/s.
 OL,9,GSolen upp 08.53. Solen ned 14.55.
 OL,10,
-OL,11,FS|ndagGMulet.
-OL,12,G5 grader. Sydv{st 6 m/s.
+OL,11,FS|ndagGHalvklart.
+OL,12,G4 grader. Sydv{st 5 m/s.
 OL,13,GSolen upp 08.53. Solen ned 14.56.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G4 grader. V{st 5 m/s.
+OL,15,FM}ndagGMulet.
+OL,16,G2 grader. Sydv{st 4 m/s.
 OL,17,GSolen upp 08.53. Solen ned 14.57.
 OL,18,
-OL,19,FTisdagGL{tt molnighet.
-OL,20,G3 grader. Sydv{st 5 m/s.
+OL,19,FTisdagGSol.
+OL,20,G1 grader. Sydv{st 4 m/s.
 OL,21,GSolen upp 08.53. Solen ned 14.58.
 OL,22,
 OL,23,D]GStockholm f|ljer automatiskt >>
@@ -114,7 +114,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Stockholm
 OL,2,                                  G 5/5
 OL,3,FFredagGL{tt regn.
-OL,4,G4 grader. Syd 4 m/s.
+OL,4,G8 grader. Sydv{st 5 m/s.
 OL,5,GSolen upp 08.44. Solen ned 14.50.
 OL,6,
 OL,7,FL|rdagGMulet.
@@ -122,15 +122,15 @@ OL,8,G8 grader. Sydv{st 5 m/s.
 OL,9,GSolen upp 08.45. Solen ned 14.51.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G6 grader. Sydv{st 5 m/s.
+OL,12,G5 grader. Sydv{st 5 m/s.
 OL,13,GSolen upp 08.45. Solen ned 14.52.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G4 grader. V{st 5 m/s.
+OL,15,FM}ndagGL{tt regn.
+OL,16,G3 grader. V{st 4 m/s.
 OL,17,GSolen upp 08.45. Solen ned 14.53.
 OL,18,
 OL,19,FTisdagGL{tt molnighet.
-OL,20,G3 grader. V{st 5 m/s.
+OL,20,G2 grader. V{st 4 m/s.
 OL,21,GSolen upp 08.44. Solen ned 14.54.
 OL,22,
 OL,23,D]GTorsby f|ljer automatiskt >>

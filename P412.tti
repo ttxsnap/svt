@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Jokkmokk
 OL,2,                                  G 1/6
-OL,3,FFredagGEnstaka sn|blandade regnskurar.
-OL,4,G1 grader. Syd 3 m/s.
+OL,3,FFredagGL{tt molnighet.
+OL,4,G-6 grader. Sydost 2 m/s.
 OL,5,GSolen upp 10.35. Solen ned 12.45.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-6 grader. Sydost 1 m/s.
+OL,8,G-5 grader. Sydost 1 m/s.
 OL,9,GSolen upp 10.34. Solen ned 12.47.
 OL,10,
-OL,11,FS|ndagGL{tt molnighet.
-OL,12,G-4 grader. V{st 4 m/s.
+OL,11,FS|ndagGSn|.
+OL,12,G-4 grader. Syd 2 m/s.
 OL,13,GSolen upp 10.33. Solen ned 12.49.
 OL,14,
 OL,15,FM}ndagGMulet.
-OL,16,G-7 grader. Ost 1 m/s.
+OL,16,G-9 grader. Vindstilla.
 OL,17,GSolen upp 10.32. Solen ned 12.51.
 OL,18,
-OL,19,FTisdagGMulet.
-OL,20,G-13 grader. V{st 1 m/s.
+OL,19,FTisdagGSn|.
+OL,20,G-8 grader. V{st 2 m/s.
 OL,21,GSolen upp 10.31. Solen ned 12.54.
 OL,22,
 OL,23,D]GKvikkjokk f|ljer automatiskt >>
@@ -32,24 +32,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kvikkjokk
 OL,2,                                  G 2/6
-OL,3,FFredagGSn|blandat regn.
-OL,4,G0 grader. Vindstilla.
+OL,3,FFredagGMulet.
+OL,4,G-4 grader. Vindstilla.
 OL,5,GSolen upp 10.58. Solen ned 12.39.
 OL,6,
 OL,7,FL|rdagGSn|.
-OL,8,G-4 grader. Nordv{st 1 m/s.
+OL,8,G-3 grader. Vindstilla.
 OL,9,GSolen upp 10.57. Solen ned 12.41.
 OL,10,
 OL,11,FS|ndagGSn|.
-OL,12,G-10 grader. V{st 1 m/s.
+OL,12,G-4 grader. V{st 1 m/s.
 OL,13,GSolen upp 10.56. Solen ned 12.44.
 OL,14,
 OL,15,FM}ndagGMulet.
-OL,16,G-6 grader. Ost 1 m/s.
+OL,16,G-8 grader. Nordv{st 1 m/s.
 OL,17,GSolen upp 10.54. Solen ned 12.46.
 OL,18,
-OL,19,FTisdagGMulet.
-OL,20,G-8 grader. Nordv{st 1 m/s.
+OL,19,FTisdagGHalvklart.
+OL,20,G-12 grader. Nordv{st 1 m/s.
 OL,21,GSolen upp 10.52. Solen ned 12.49.
 OL,22,
 OL,23,D]GKiruna f|ljer automatiskt >>
@@ -59,24 +59,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kiruna
 OL,2,                                  G 3/6
-OL,3,FFredagGSn|.
-OL,4,G-1 grader. Syd 6 m/s.
+OL,3,FFredagGMulet.
+OL,4,G-8 grader. Sydv{st 4 m/s.
 OL,5,GPolarnatt.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-8 grader. Syd 3 m/s.
+OL,8,G-7 grader. Sydv{st 4 m/s.
 OL,9,GPolarnatt.
 OL,10,
-OL,11,FS|ndagGEnstaka sn|byar.
-OL,12,G-7 grader. Sydv{st 4 m/s.
+OL,11,FS|ndagGSn|.
+OL,12,G-5 grader. Syd 3 m/s.
 OL,13,GPolarnatt.
 OL,14,
 OL,15,FM}ndagGMulet.
-OL,16,G-8 grader. Nordost 1 m/s.
+OL,16,G-12 grader. V{st 1 m/s.
 OL,17,GPolarnatt.
 OL,18,
 OL,19,FTisdagGMulet.
-OL,20,G-14 grader. V{st 2 m/s.
+OL,20,G-13 grader. Nordv{st 1 m/s.
 OL,21,GPolarnatt.
 OL,22,
 OL,23,D]GRiksgr{nsen f|ljer automatiskt >>
@@ -86,8 +86,8 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Riksgr{nsen
 OL,2,                                  G 4/6
-OL,3,FFredagGMulet.
-OL,4,G-2 grader. Ost 3 m/s.
+OL,3,FFredagGSn|blandat regn.
+OL,4,G-2 grader. Ost 2 m/s.
 OL,5,GPolarnatt.
 OL,6,
 OL,7,FL|rdagGSn|.
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Pajala
 OL,2,                                  G 5/6
 OL,3,FFredagGSn|blandat regn.
-OL,4,G1 grader. Syd 6 m/s.
+OL,4,G-2 grader. Syd 2 m/s.
 OL,5,GSolen upp 10.51. Solen ned 12.01.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-4 grader. Syd 3 m/s.
+OL,8,G-4 grader. Syd 2 m/s.
 OL,9,GSolen upp 10.50. Solen ned 12.04.
 OL,10,
 OL,11,FS|ndagGSn|blandat regn.
-OL,12,G1 grader. Syd 3 m/s.
+OL,12,G2 grader. Syd 5 m/s.
 OL,13,GSolen upp 10.47. Solen ned 12.07.
 OL,14,
-OL,15,FM}ndagGMulet.
-OL,16,G-4 grader. Syd 4 m/s.
+OL,15,FM}ndagGHalvklart.
+OL,16,G-3 grader. Syd 5 m/s.
 OL,17,GSolen upp 10.45. Solen ned 12.10.
 OL,18,
 OL,19,FTisdagGMulet.
-OL,20,G-1 grader. Syd 2 m/s.
+OL,20,G-2 grader. Sydv{st 1 m/s.
 OL,21,GSolen upp 10.42. Solen ned 12.14.
 OL,22,
 OL,23,D]GHaparanda f|ljer automatiskt >>
@@ -140,8 +140,8 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Haparanda
 OL,2,                                  G 6/6
-OL,3,FFredagGSn|blandat regn.
-OL,4,G2 grader. Syd 8 m/s.
+OL,3,FFredagGEnstaka sn|blandade regnskurar.
+OL,4,G1 grader. Syd 5 m/s.
 OL,5,GSolen upp 09.54. Solen ned 12.52.
 OL,6,
 OL,7,FL|rdagGMulet.

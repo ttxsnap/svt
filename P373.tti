@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C25/12GNew York  - San Anton
+OL,3,C25/12FNew York  - San Anton  91-93
 OL,4,G     GBoston    - Miami
 OL,5,G     GLA Lakers - Philadelp
 OL,6,C26/12GMinnesota - Oklahoma
@@ -39,7 +39,7 @@ OL,6,B 3 Philadelphia          30 19 11  .633
 OL,7,B 4 Atlanta               29 18 11  .621
 OL,8,B 5 Detroit               30 17 13  .567
 OL,9,B 6 Orlando               29 15 14  .517
-OL,10,C 7 New York              30 15 15  .500
+OL,10,C 7 New York              31 15 16  .484
 OL,11,C 8 Cleveland             31 14 17  .452
 OL,12,C 9 Chicago               30 13 17  .433
 OL,13,C10 Indiana               30 13 17  .433
@@ -60,7 +60,7 @@ CT,8,T
 OL,1,T]GBASKET NBA, Western Conference C 3/5
 OL,2,G
 OL,3,C            Western Conference
-OL,4,B 1 San Antonio           32 26  6  .813
+OL,4,B 1 San Antonio           33 27  6  .818
 OL,5,B 2 LA Lakers             30 23  7  .767
 OL,6,B 3 Houston               30 22  8  .733
 OL,7,B 4 Minnesota             31 21 10  .677
