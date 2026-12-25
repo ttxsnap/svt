@@ -5,21 +5,21 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C24/12FWashingto - Cleveland 112-125
-OL,4,G     FOrlando   - Charlotte 114-129
-OL,5,G     FAtlanta   - Detroit   129-102
-OL,6,G     FPhiladelp - Houston    97-124
-OL,7,G     FNew York  - Utah      114-127
-OL,8,G     FBoston    - Portland  107-104 CEF
-OL,9,G     FMiami     - Chicago   110-143
-OL,10,G     FBrooklyn  - San Anton  90-94
-OL,11,G     FMilwaukee - Minnesota  96-104
-OL,12,G     FMemphis   - Toronto   141-104
-OL,13,G     FNew Orlea - Oklahoma   98-108
-OL,14,G     FPhoenix   - Indiana    82-111
-OL,15,G     FLA Lakers - Denver    110-132
-OL,16,G     FSacrament - Dallas    111-117
-OL,17,G     FLA Clippe - Golden St 114-109
+OL,3,C25/12GNew York  - San Anton
+OL,4,G     GBoston    - Miami
+OL,5,G     GLA Lakers - Philadelp
+OL,6,C26/12GMinnesota - Oklahoma
+OL,7,G     GGolden St - Denver
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
 OL,18,G
 OL,19,G
 OL,20,G

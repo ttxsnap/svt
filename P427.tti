@@ -3,14 +3,14 @@ PN,42701
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GG|taland                 24/12 14:15
+OL,1,D]GG|taland                 25/12 08:15
 OL,2,HB           IFIsaberg     CMullsj|
 OL,3,HB           IF            CAlpin
 OL,4, Temperatur   F3           CSt{ngt f s{s
 OL,5, V{der/Vind   FMulet/Lugnt C-/-
 OL,6, Sn| i terr{ngF0/-         C-/-
-OL,7, Sn| nedfarterF50          C-
-OL,8, Nedfarter \/SF5/7         C-/-
+OL,7, Sn| nedfarterF45          C-
+OL,8, Nedfarter \/SF4/8         C-/-
 OL,9, Liftar \/S   F7/1         C-/-
 OL,10, Snowb/L{ngdspFS/- km      C-/-
 OL,11, Information  F0370-339300 C-
