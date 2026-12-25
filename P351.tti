@@ -3,88 +3,7 @@ PN,35101
 SC,0001
 PS,8100
 CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Allsvenskan C 1/10
-OL,2,G
-OL,3,BSenast {ndrad 2026-11-29            M}l
-OL,4,F 1GPaulos Abraham    GHammarby      F18
-OL,5,F 2GKristian Lien     GDjurg}rden    F17
-OL,6,F 3GIsak Bjerkebo     GSirius        F15
-OL,7,F 3GRobbie Ure        GSirius        F15
-OL,8,F 5GGustav Lindgren   GH{cken        F14
-OL,9,F 6GAxel Taonsa       GV{ster}s      F11
-OL,10,F 6GBo ]sulv Hegland  GDjurg}rden    F11
-OL,11,F 6GJohan Hove        GAIK           F11
-OL,12,F 6GLeo \stman        GElfsborg      F11
-OL,13,F 6GVictor Lind       GHammarby      F11
-OL,14,F11GErik Botheim      GMalm|         F10
-OL,15,F11GJacob Bergstr|m   GMj{llby       F10
-OL,16,F11GMikkel Ladefoged  GV{ster}s      F10
-OL,17,F14GJulius Lindberg   GH{cken         F9
-OL,18,F14GMads Kristian HansGBP             F9
-OL,19,F14GMontader Madjed   GHammarby       F9
-OL,20,F17GAdrian Svanb{ck   GH{cken         F8
-OL,21,F17GCharlie RosenqvistGDjurg}rden     F8
-OL,22,F17GNoah ChristofferssG\rgryte        F8
-OL,23,T]G      Damallsvenskan f|ljer >>>
-PN,35102
-SC,0002
-PS,8100
-CT,8,T
-OL,1,T]GFOTBOLL Skytteliga DamallsvenskC 2/10
-OL,2,G
-OL,3,BSenast {ndrad 2026-11-15            M}l
-OL,4,F 1GMaja Bodin        GH{cken        F16
-OL,5,F 2GTabby Tindell     GH{cken        F15
-OL,6,F 3GEmma Engstr|m     GNorrk|ping    F11
-OL,7,F 3GFrida Th|rnqvist  GBP            F11
-OL,8,F 5G[lvali Lindstr|m  GMalm|         F10
-OL,9,F 6GAnna Anveg}rd     GH{cken         F9
-OL,10,F 7GAlexandra HellekanGPite}          F8
-OL,11,F 7GAsdis HalldorsdottGAIK            F8
-OL,12,F 7GDaniela Galic     GVittsj|        F8
-OL,13,F 7GDaniella Famili   GAIK            F8
-OL,14,F 7GElin ]hgren S|rum GHammarby       F8
-OL,15,F 7GIzzy D'Aquila     GMalm|          F8
-OL,16,F 7GUrara Watanabe    GDjurg}rden     F8
-OL,17,F14GAlice Egn`r       GKristianstad   F7
-OL,18,F14GFanny Peterson    GHammarby       F7
-OL,19,F14GFelicia Schr|der  GH{cken         F7
-OL,20,F14GHlin Eiriksdottir GMalm|          F7
-OL,21,F14GMari Rosendal NyhaGHammarby       F7
-OL,22,F14GOlivia Garcia     GAIK            F7
-OL,23,T]G        Superettan f|ljer >>>
-PN,35103
-SC,0003
-PS,8100
-CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Superettan  C 3/10
-OL,2,G
-OL,3,BSenast {ndrad 2026-11-07            M}l
-OL,4,F 1GAlbin Andersson   GFalkenberg    F19
-OL,5,F 1GChristian Wagner  GSandviken     F19
-OL,6,F 1GChristoffer Nyman GNorrk|ping    F19
-OL,7,F 4GLeonardo Shahin   GOddevold      F18
-OL,8,F 5GKalipha Jawla     G\ster         F14
-OL,9,F 6GHampus K{llstr|m  GFalkenberg    F12
-OL,10,F 7GAlexander JohanssoGHelsingborg   F10
-OL,11,F 7GElias Jemal       GNorrk|ping    F10
-OL,12,F 7GLinus Carlstrand  G\ster         F10
-OL,13,F 7GRyan Nelson       GNorrk|ping    F10
-OL,14,F11GAhmed Yasin       G\rebro         F9
-OL,15,F12GConstantino CapotoGLandskrona     F8
-OL,16,F12GEdi Sylisufaj     GLandskrona     F8
-OL,17,F12GIsak Vidjeskog    GVarberg        F8
-OL,18,F12GKai Meriluoto     GV{rnamo        F8
-OL,19,F12GWilhelm [rlig     GVarberg        F8
-OL,20,F17GAntonio Yakoub    G\rebro         F7
-OL,21,F17GGustav Nordh      GBrage          F7
-OL,22,F17GMarcus Antonsson  GV{rnamo        F7
-OL,23,T]G      Spanska ligan f|ljer >>>
-PN,35104
-SC,0004
-PS,8100
-CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Spanska ligaC 4/10
+OL,1,T]GFOTBOLL Skytteliga Spanska ligaC 1/7
 OL,2,G
 OL,3,BSenast {ndrad 2026-12-21            M}l
 OL,4,F 1GRaphinha          GBarcelona     F24
@@ -107,11 +26,11 @@ OL,20,F15GFer Nino          GElche          F6
 OL,21,F15GJude Bellingham   GReal Madrid    F6
 OL,22,F15GLuka Sucic        GSociedad       F6
 OL,23,T]G         Serie A f|ljer >>>
-PN,35105
-SC,0005
+PN,35102
+SC,0002
 PS,8100
 CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Serie A     C 5/10
+OL,1,T]GFOTBOLL Skytteliga Serie A     C 2/7
 OL,2,G
 OL,3,BSenast {ndrad 2026-12-20            M}l
 OL,4,F 1GDonyell Malen     GRoma          F14
@@ -134,11 +53,11 @@ OL,20,F12GMilutin Osmajic   GGenoa          F6
 OL,21,F18GDaniel Maldini    GCagliari       F5
 OL,22,F18GGiacomo Calo      GFrosinone      F5
 OL,23,T]G      Premier League f|ljer >>>
-PN,35106
-SC,0006
+PN,35103
+SC,0003
 PS,8100
 CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Premier LeagC 6/10
+OL,1,T]GFOTBOLL Skytteliga Premier LeagC 3/7
 OL,2,G
 OL,3,BSenast {ndrad 2026-12-21            M}l
 OL,4,F 1GErling Haaland    GMan City      F15
@@ -161,6 +80,87 @@ OL,20,F15GJoao Pedro        GChelsea        F5
 OL,21,F15GKeane Lewis-PotterGBrentford      F5
 OL,22,F15GLiam Delap        GNottingham     F5
 OL,23,T]G       Tyska ligan f|ljer >>>
+PN,35104
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Skytteliga Bundesliga  C 4/7
+OL,2,G
+OL,3,BSenast {ndrad 2026-12-20            M}l
+OL,4,F 1GPatrik Schick     GLeverkusen    F14
+OL,5,F 2GNiclas F~llkrug   GW Bremen      F11
+OL,6,F 3GPhillip Tietz     GMainz          F9
+OL,7,F 4GChristopher NkunkuGRB Leipzig     F8
+OL,8,F 4GIgor Matanovic    GFreiburg       F8
+OL,9,F 4GMichael GregoritscGAugsburg       F8
+OL,10,F 4GYounes Ebnoutalib GFrankfurt      F8
+OL,11,F 8GFelix Nmecha      GDortmund       F7
+OL,12,F 8GMichael Olise     GB M~nchen      F7
+OL,13,F 8GSaid El Mala      GK|ln           F7
+OL,14,F 8GYuito Suzuki      GFreiburg       F7
+OL,15,F12GJonathan Burkardt GFrankfurt      F6
+OL,16,F12GRomulo Cruz       GRB Leipzig     F6
+OL,17,F14GAdam Daghim       GHoffenheim     F5
+OL,18,F14GAdam Hlozek       GHoffenheim     F5
+OL,19,F14GAfonso Moreira    GLeverkusen     F5
+OL,20,F14GAntonio Nusa      GRB Leipzig     F5
+OL,21,F14GErmedin Demirovic GStuttgart      F5
+OL,22,F14GFrancis Onyeka    GElversberg     F5
+OL,23,T]G      Franska ligan f|ljer >>>
+PN,35105
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Skytteliga Franska ligaC 5/7
+OL,2,G
+OL,3,BSenast {ndrad 2026-12-13            M}l
+OL,4,F 1GEsteban Lepaul    GRennes        F12
+OL,5,F 2GAmine Gouiri      GMarseille     F11
+OL,6,F 3GElye Wahi         GNice           F9
+OL,7,F 3GLassine Sinayoko  GParis FC       F9
+OL,8,F 5GBoulaye Dia       GRennes         F7
+OL,9,F 5GCameron Archer    GAuxerre        F7
+OL,10,F 7GAbdallah Sima     GLens           F6
+OL,11,F 7GAmine El Ouazzani GAngers         F6
+OL,12,F 7GCasper Tengstedt  GToulouse       F6
+OL,13,F 7GFerran Torres     GParis SG       F6
+OL,14,F 7GJosh Maja         GLe Havre       F6
+OL,15,F 7GLouis Mafouta     GLe Mans        F6
+OL,16,F 7GLudovic Ajorque   GBrest          F6
+OL,17,F14GFlorian Thauvin   GLens           F5
+OL,18,F15GAyase Ueda        GLille          F4
+OL,19,F15GErnest Nuamah     GLyon           F4
+OL,20,F15GFolarin Balogun   GMonaco         F4
+OL,21,F15GGessime Yassine   GStrasbourg     F4
+OL,22,F15GIgor Paixao       GMarseille      F4
+OL,23,T]G   Nederl{ndska ligan f|ljer >>>
+PN,35106
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]GFOTBOLL Skytteliga Nederl{ndskaC 6/7
+OL,2,G
+OL,3,BSenast {ndrad 2026-12-20            M}l
+OL,4,F 1GThom van Bergen   GGroningen     F13
+OL,5,F 2GBrynjolfur AnderseGGroningen     F12
+OL,6,F 3GSven Mijnans      GPSV Eindhoven F10
+OL,7,F 4GJulian Brandt     GAjax           F9
+OL,8,F 4GMilan Zonneveld   GSparta RotterdaF9
+OL,9,F 4GS|ren Tengstedt   GGA Eagles      F9
+OL,10,F 4GTolu Arokodare    GAjax           F9
+OL,11,F 4GWout Weghorst     GTwente         F9
+OL,12,F 9GAnis Hadj Moussa  GFeyenoord      F8
+OL,13,F 9GArtem Stepanov    GUtrecht        F8
+OL,14,F 9GGuus Til          GPSV Eindhoven  F8
+OL,15,F 9GMexx Meerdink     GAZ             F8
+OL,16,F 9GRafik El Arguioui GCambuur        F8
+OL,17,F 9GRicardo Pepi      GPSV Eindhoven  F8
+OL,18,F15GGjivai Zechiel    GFeyenoord      F7
+OL,19,F15GIlyes Hamache     GCambuur        F7
+OL,20,F15GJacob Trenskow    GHeerenveen     F7
+OL,21,F15GNacho Ferri       GFeyenoord      F7
+OL,22,F15GRuben van Bommel  GPSV Eindhoven  F7
+OL,23,T]G    Champions League f|ljer >>>
 PN,35107
 SC,0007
 PS,8100
@@ -219,29 +219,29 @@ PN,35109
 SC,0009
 PS,8100
 CT,8,T
-OL,1,T]GFOTBOLL Skytteliga Nederl{ndskaC 9/10
+OL,1,T]GFOTBOLL Skytteliga Spanska ligaC 1/7
 OL,2,G
-OL,3,BSenast {ndrad 2026-12-20            M}l
-OL,4,F 1GThom van Bergen   GGroningen     F13
-OL,5,F 2GBrynjolfur AnderseGGroningen     F12
-OL,6,F 3GSven Mijnans      GPSV Eindhoven F10
-OL,7,F 4GJulian Brandt     GAjax           F9
-OL,8,F 4GMilan Zonneveld   GSparta RotterdaF9
-OL,9,F 4GS|ren Tengstedt   GGA Eagles      F9
-OL,10,F 4GTolu Arokodare    GAjax           F9
-OL,11,F 4GWout Weghorst     GTwente         F9
-OL,12,F 9GAnis Hadj Moussa  GFeyenoord      F8
-OL,13,F 9GArtem Stepanov    GUtrecht        F8
-OL,14,F 9GGuus Til          GPSV Eindhoven  F8
-OL,15,F 9GMexx Meerdink     GAZ             F8
-OL,16,F 9GRafik El Arguioui GCambuur        F8
-OL,17,F 9GRicardo Pepi      GPSV Eindhoven  F8
-OL,18,F15GGjivai Zechiel    GFeyenoord      F7
-OL,19,F15GIlyes Hamache     GCambuur        F7
-OL,20,F15GJacob Trenskow    GHeerenveen     F7
-OL,21,F15GNacho Ferri       GFeyenoord      F7
-OL,22,F15GRuben van Bommel  GPSV Eindhoven  F7
-OL,23,T]G    Champions League f|ljer >>>
+OL,3,BSenast {ndrad 2026-12-21            M}l
+OL,4,F 1GRaphinha          GBarcelona     F24
+OL,5,F 2GKylian Mbapp`     GReal Madrid   F17
+OL,6,F 3GYassir Zabiri     GSantander     F13
+OL,7,F 4GLamine Yamal      GBarcelona     F12
+OL,8,F 5GAnte Budimir      GOsasuna       F10
+OL,9,F 5GFermin Lopez      GBarcelona     F10
+OL,10,F 7GAdrian Nino       GMalaga         F9
+OL,11,F 7GRoberto Fernandez GEspanyol       F9
+OL,12,F 9GAlejandro GrimaldoGAt Madrid      F8
+OL,13,F 9GGeorges MikautadzeGVillarreal     F8
+OL,14,F 9GLucas Boye        GAlaves         F8
+OL,15,F12GAlejandro Baena   GAt Madrid      F7
+OL,16,F12GPierre-Emerick AubGLa Coruna      F7
+OL,17,F12GSergio Camello    GRayo Vallecano F7
+OL,18,F15GAlex Berenguer    GBilbao         F6
+OL,19,F15GAntonio Martinez  GAlaves         F6
+OL,20,F15GFer Nino          GElche          F6
+OL,21,F15GJude Bellingham   GReal Madrid    F6
+OL,22,F15GLuka Sucic        GSociedad       F6
+OL,23,T]G         Serie A f|ljer >>>
 PN,35110
 SC,0010
 PS,8100
