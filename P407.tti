@@ -6,7 +6,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Str|mstad
 OL,2,                                  G 1/5
 OL,3,FFredagGL{tt regn.
-OL,4,G7 grader. Syd 7 m/s.
+OL,4,G7 grader. Syd 8 m/s.
 OL,5,GSolen upp 09.09. Solen ned 15.21.
 OL,6,
 OL,7,FL|rdagGL{tt regn.
@@ -14,15 +14,15 @@ OL,8,G8 grader. Syd 12 m/s.
 OL,9,GSolen upp 09.09. Solen ned 15.22.
 OL,10,
 OL,11,FS|ndagGHalvklart.
-OL,12,G6 grader. Sydv{st 9 m/s.
+OL,12,G5 grader. Sydv{st 9 m/s.
 OL,13,GSolen upp 09.09. Solen ned 15.23.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G7 grader. V{st 11 m/s.
+OL,15,FM}ndagGMulet.
+OL,16,G6 grader. V{st 10 m/s.
 OL,17,GSolen upp 09.09. Solen ned 15.24.
 OL,18,
-OL,19,FTisdagGL{tt molnighet.
-OL,20,G6 grader. Sydv{st 11 m/s.
+OL,19,FTisdagGEnstaka regnskurar.
+OL,20,G6 grader. Sydv{st 10 m/s.
 OL,21,GSolen upp 09.09. Solen ned 15.25.
 OL,22,
 OL,23,D]GV{nersborg f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{nersborg
 OL,2,                                  G 2/5
-OL,3,FFredagGMulet.
+OL,3,FFredagGL{tt regn.
 OL,4,G6 grader. Sydv{st 6 m/s.
 OL,5,GSolen upp 08.59. Solen ned 15.21.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Norrk|ping
 OL,2,                                  G 5/5
-OL,3,FFredagGMulet.
+OL,3,FFredagGL{tt regn.
 OL,4,G3 grader. Syd 3 m/s.
 OL,5,GSolen upp 08.46. Solen ned 15.04.
 OL,6,

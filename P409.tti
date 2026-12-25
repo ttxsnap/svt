@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r S{len
 OL,2,                                  G 1/4
-OL,3,FFredagGSn|blandat regn.
+OL,3,FFredagGDimma.
 OL,4,G3 grader. Sydv{st 2 m/s.
 OL,5,GSolen upp 09.22. Solen ned 14.51.
 OL,6,
-OL,7,FL|rdagGL{tt regn.
-OL,8,G4 grader. Syd 4 m/s.
+OL,7,FL|rdagGDimma.
+OL,8,G5 grader. Syd 5 m/s.
 OL,9,GSolen upp 09.22. Solen ned 14.52.
 OL,10,
 OL,11,FS|ndagGSn|blandat regn.
-OL,12,G2 grader. V{st 1 m/s.
+OL,12,G1 grader. Nord 3 m/s.
 OL,13,GSolen upp 09.22. Solen ned 14.53.
 OL,14,
 OL,15,FM}ndagGMulet.
-OL,16,G-2 grader. V{st 1 m/s.
+OL,16,G-2 grader. Sydv{st 1 m/s.
 OL,17,GSolen upp 09.22. Solen ned 14.55.
 OL,18,
-OL,19,FTisdagGHalvklart.
-OL,20,G-1 grader. Sydv{st 3 m/s.
+OL,19,FTisdagGMulet.
+OL,20,G0 grader. V{st 5 m/s.
 OL,21,GSolen upp 09.21. Solen ned 14.56.
 OL,22,
 OL,23,D]GOrsa f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Orsa
 OL,2,                                  G 2/4
-OL,3,FFredagGSn|blandat regn.
+OL,3,FFredagGL{tt regn.
 OL,4,G2 grader. Sydost 2 m/s.
 OL,5,GSolen upp 09.16. Solen ned 14.46.
 OL,6,
