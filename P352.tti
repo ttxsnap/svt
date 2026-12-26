@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY SSL, herrar          C 1/2
-OL,2,C22/11FLund       - Visby        8-5
-OL,3,G     FDalen      - V{xj|        3-10
-OL,4,G     FJ|nk|ping  - Falun        7-8CSTR
-OL,5,C18/12FFalun      - Nykvarn      8-5
-OL,6,G     FPixbo      - Warberg      3-4 CSD
-OL,7,C19/12FLund       - Mullsj|      4-9
-OL,8,G     FVisby      - Dalen        5-11
-OL,9,G     FAIK        - Storvreta    4-9
-OL,10,G     FKalmarsund - J|nk|ping    7-6CSTR
-OL,11,G     FV{xj|      - Link|ping    4-3 CSD
-OL,12,C26/12GMullsj|    - Kalmarsund
-OL,13,G     GV{xj|      - Storvreta
-OL,14,G     GVisby      - Warberg
-OL,15,C27/12GDalen      - Pixbo
-OL,16,G     GJ|nk|ping  - AIK
-OL,17,G     GLink|ping  - Nykvarn
-OL,18,G     GFalun      - Lund
-OL,19,C2/1  GAIK        - Falun
-OL,20,G     GWarberg    - Mullsj|
-OL,21,G     GKalmarsund - Visby
-OL,22,G     GNykvarn    - V{xj|
+OL,2,C18/12FFalun      - Nykvarn      8-5
+OL,3,G     FPixbo      - Warberg      3-4 CSD
+OL,4,C19/12FLund       - Mullsj|      4-9
+OL,5,G     FAIK        - Storvreta    4-9
+OL,6,G     FVisby      - Dalen        5-11
+OL,7,G     FKalmarsund - J|nk|ping    7-6CSTR
+OL,8,G     FV{xj|      - Link|ping    4-3 CSD
+OL,9,C26/12GMullsj|    - Kalmarsund
+OL,10,G     FV{xj|      - Storvreta    4-3
+OL,11,G     GVisby      - Warberg
+OL,12,C27/12GDalen      - Pixbo
+OL,13,G     GJ|nk|ping  - AIK
+OL,14,G     GLink|ping  - Nykvarn
+OL,15,G     GFalun      - Lund
+OL,16,C2/1  GAIK        - Falun
+OL,17,G     GWarberg    - Mullsj|
+OL,18,G     GKalmarsund - Visby
+OL,19,G     GNykvarn    - V{xj|
+OL,20,C3/1  GStorvreta  - J|nk|ping
+OL,21,G     GDalen      - Lund
+OL,22,G     GPixbo      - Link|ping
 OL,23,T]G          Tabell f|ljer >>>
 PN,35202
 SC,0002
@@ -34,10 +34,10 @@ OL,1,T]GINNEBANDY SSL, herrar          C 2/2
 OL,2,G
 OL,3,G
 OL,4,F               S  V V\  O  F  GM-IM   P
-OL,5,B 1 Storvreta  11  8  3  3  0  82-46  30
+OL,5,B 1 Storvreta  12  8  3  3  1  85-50  30
 OL,6,B 2 Falun      11  6  3  5  0  88-61  26
-OL,7,B 3 Link|ping  11  6  1  3  2  65-46  22
-OL,8,B 4 V{xj|      11  6  1  2  3  77-65  21
+OL,7,B 3 V{xj|      12  7  1  2  3  81-68  24
+OL,8,B 4 Link|ping  11  6  1  3  2  65-46  22
 OL,9,B 5 J|nk|ping  11  6  0  2  3  70-60  20
 OL,10,B 6 Kalmarsund 11  4  2  3  4  68-56  17
 OL,11,B 7 Mullsj|    11  4  1  3  4  63-66  16

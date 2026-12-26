@@ -5,12 +5,12 @@ PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,G
 OL,3,BIshockey SHL
-OL,4,GBryn{s       - Timr}        X - XB15:15
-OL,5,C(X-X,X-X,X-X)
-OL,6,GMalm|        - Link|ping    X - XB15:15
-OL,7,C(X-X,X-X,X-X)
-OL,8,GSkellefte}   - Lule}        X - XB15:15
-OL,9,C(X-X,X-X,X-X)
+OL,4,GBryn{s       - Timr}        4 - 1B15:15
+OL,5,C(2-1,2-0,0-0)
+OL,6,GMalm|        - Link|ping    2 - 0B15:15
+OL,7,C(2-0,0-0,0-0)
+OL,8,GSkellefte}   - Lule}        1 - 1B15:15
+OL,9,C(0-0,0-1,1-0)
 OL,10,GF{rjestad    - Bj|rkl|ven   X - XB18:00
 OL,11,C(X-X,X-X,X-X)
 OL,12,GHV71         - R|gle        X - XB18:00
@@ -19,9 +19,9 @@ OL,14,G\rebro       - V{xj|        X - XB18:00
 OL,15,C(X-X,X-X,X-X)
 OL,16,G
 OL,17,BBandy Elitserien damer
-OL,18,GSkir|     - M|lndal   X - XC(X-X)B13:00
-OL,19,GV{nersbor - Villa Lid X - XC(X-X)B13:15
-OL,20,GUppsala   - Hammarby  X - XC(X-X)B16:00
+OL,18,FSkir|        - M|lndal       0-10C(0-9)
+OL,19,FV{nersborg   - Villa Lidk|p   1-4C(0-2)
+OL,20,GUppsala   - Hammarby  3 - 0C(3-0)B16:00
 OL,21,GSandviken - V{ster}s  X - XC(X-X)B19:00
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

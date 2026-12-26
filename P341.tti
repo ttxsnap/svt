@@ -166,27 +166,27 @@ SC,0007
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 7/8
-OL,2,C13/12FHearts      - Motherwell    3-0
-OL,3,C19/12FDundee U    - Kilmarnock    1-0
-OL,4,G     FHibernian   - St. Johnsto   2-2
-OL,5,G     FMotherwell  - Dundee FC     2-0
-OL,6,G     FSt Mirren   - Falkirk       2-2
-OL,7,C20/12FAberdeen    - Celtic        0-3
-OL,8,G     FRangers     - Hearts        4-1
-OL,9,C26/12GCeltic      - Motherwell
-OL,10,G     GDundee FC   - St Mirren
-OL,11,G     GFalkirk     - Dundee U
-OL,12,G     GSt. Johnsto - Aberdeen
-OL,13,G     GKilmarnock  - Rangers
-OL,14,C27/12GHearts      - Hibernian
-OL,15,C30/12GAberdeen    - Motherwell
-OL,16,G     GDundee U    - Celtic
-OL,17,G     GHibernian   - St Mirren
-OL,18,G     GKilmarnock  - Falkirk
-OL,19,G     GRangers     - Dundee FC
-OL,20,G     GSt. Johnsto - Hearts
-OL,21,C2/1  GDundee FC   - Dundee U
-OL,22,G     GFalkirk     - Hibernian
+OL,2,C19/12FDundee U    - Kilmarnock    1-0
+OL,3,C20/12FAberdeen    - Celtic        0-3
+OL,4,G     FRangers     - Hearts        4-1
+OL,5,C26/12GCeltic      - Motherwell
+OL,6,G     GDundee FC   - St Mirren
+OL,7,G     GFalkirk     - Dundee U
+OL,8,G     GSt. Johnsto - Aberdeen
+OL,9,G     GKilmarnock  - Rangers
+OL,10,C27/12GHearts      - Hibernian
+OL,11,C30/12GAberdeen    - Motherwell
+OL,12,G     GDundee U    - Celtic
+OL,13,G     GHibernian   - St Mirren
+OL,14,G     GKilmarnock  - Falkirk
+OL,15,G     GRangers     - Dundee FC
+OL,16,G     GSt. Johnsto - Hearts
+OL,17,C2/1  GDundee FC   - Dundee U
+OL,18,G     GFalkirk     - Hibernian
+OL,19,G     GHearts      - Kilmarnock
+OL,20,G     GMotherwell  - St. Johnsto
+OL,21,C3/1  GRangers     - Celtic
+OL,22,G     GSt Mirren   - Aberdeen
 OL,23,T]G          Tabell f|ljer >>>
 PN,34108
 SC,0008

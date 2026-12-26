@@ -4,25 +4,25 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
-OL,2,D]Gfredag 25 december 13.50 svenskC 1/2
+OL,2,D]Gl|rdag 26 december 13.50 svenskC 1/2
 OL,3,
-OL,4,GAten      G11 (13) BeijingFkv  G-8  (1)
-OL,5,GBerlin     G7  (8) Budapest     G6 (-1)
+OL,4,GAten      G11 (11) BeijingFkv  G-6 (-8)
+OL,5,GBerlin    G10  (7) Budapest    G 4  (6)
 OL,6,G
-OL,7,GBiarritz  G13 (11) Bukarest     G8  (7)
-OL,8,GCatania   G17  (9) ChicagoFmo   G8 (10)
+OL,7,GBiarritz  G10 (13) Bukarest    G 9  (8)
+OL,8,GCatania   G17 (17) ChicagoFmo G-11  (8)
 OL,9,G
-OL,10,GEilat     G27 (17) Frankfurt   G12  (9)
-OL,11,GGeneve    G12  (1) Helsingfors  G4  (1)
+OL,10,GEilat     G23 (27) Frankfurt   G 8 (12)
+OL,11,GGeneve     G6 (12) Helsingfors G 5  (4)
 OL,12,G
-OL,13,GJerusalem G25 (18) Kapstaden   G34 (23)
-OL,14,GKairo     G23 (21) K|penhamn    G6  (6)
+OL,13,GJerusalem G20 (25) Kapstaden   G24 (34)
+OL,14,GKairo     G20 (23) K|penhamn   G 8  (6)
 OL,15,G
-OL,16,GKreta     G15 (16) Las Palmas  G21 (20)
-OL,17,GLarnaca   G22 (19) Lissabon    G14  (8)
+OL,16,GKreta     G15 (15) Las Palmas  G21 (21)
+OL,17,GLarnaca   G21 (22) Lissabon    G14 (14)
 OL,18,G
-OL,19,GLondon    G14 (11) Madeira     G22 (18)
-OL,20,GMalaga    G16  (5) Mallorca    G21  (2)
+OL,19,GLondon    G13 (14) Madeira     G22 (22)
+OL,20,GMalaga    G17 (16) Mallorca    G21 (21)
 OL,21,G
 OL,22,D]GTemperatur dagen f|re inom parentes
 OL,23,D]GTemperaturer i Sverige 402
@@ -31,16 +31,16 @@ SC,0002
 PS,8100
 CT,8,T
 OL,1,D]GTemperaturer i utlandet
-OL,2,D]Gfredag 25 december 13.50 svenskC 2/2
+OL,2,D]Gl|rdag 26 december 13.50 svenskC 2/2
 OL,3,
-OL,4,GRom     G11  (4) San FranFmo   G11  (6)
-OL,5,GSofia    G5  (5) SingaporeFkv  G25 (33)
+OL,4,GRom     G15 (11) San FranFmo   G12 (11)
+OL,5,GSofia    G5  (5) SingaporeFkv  G27 (25)
 OL,6,G
-OL,7,GTokyoFkv G8 (14) Sunny Beach    G7  (9)
-OL,8,GTunis   G18 (13) SydneyFkv     G17 (17)
+OL,7,GTokyoFkv G4  (8) Sunny Beach    G7  (7)
+OL,8,GTunis   G18 (18) SydneyFkv     G21 (17)
 OL,9,G
-OL,10,GValenciaG19  (4) Warszawa       G5  (3)
-OL,11,GWien     G9  (6)
+OL,10,GValenciaG21 (19) Warszawa       G4  (5)
+OL,11,GWien     G7  (9)
 OL,12,G
 OL,13,G
 OL,14,G

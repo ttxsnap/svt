@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Premier League         C 1/2
 OL,2,G
-OL,3,C19/12FBrentford   - Newcastle     1-4
-OL,4,G     FBournemouth - Coventry      1-1
-OL,5,G     FLeeds       - Fulham        3-0
-OL,6,G     FMan City    - Hull          2-1
-OL,7,G     FLiverpool   - Tottenham     2-1
-OL,8,C20/12FBrighton    - Ipswich       4-0
-OL,9,G     FNottingham  - Everton       2-1
-OL,10,G     FSunderland  - Crystal P     2-2
-OL,11,G     FArsenal     - Man United    3-2
-OL,12,C21/12FChelsea     - Aston Villa   0-2
-OL,13,C26/12GAston Villa - Leeds
-OL,14,G     GEverton     - Sunderland
-OL,15,G     GFulham      - Brighton
-OL,16,G     GIpswich     - Brentford
-OL,17,G     GTottenham   - Bournemouth
-OL,18,G     GHull        - Liverpool
-OL,19,G     GNewcastle   - Man City
-OL,20,C27/12GCoventry    - Chelsea
-OL,21,G     GMan United  - Nottingham
-OL,22,G     GCrystal P   - Arsenal
+OL,3,C20/12FNottingham  - Everton       2-1
+OL,4,G     FBrighton    - Ipswich       4-0
+OL,5,G     FSunderland  - Crystal P     2-2
+OL,6,G     FArsenal     - Man United    3-2
+OL,7,C21/12FChelsea     - Aston Villa   0-2
+OL,8,C26/12FAston Villa - Leeds         2-0
+OL,9,G     GEverton     - Sunderland
+OL,10,G     GFulham      - Brighton
+OL,11,G     GIpswich     - Brentford
+OL,12,G     GTottenham   - Bournemouth
+OL,13,G     GHull        - Liverpool
+OL,14,G     GNewcastle   - Man City
+OL,15,C27/12GCoventry    - Chelsea
+OL,16,G     GMan United  - Nottingham
+OL,17,G     GCrystal P   - Arsenal
+OL,18,C29/12GHull        - Leeds
+OL,19,G     GTottenham   - Brighton
+OL,20,G     GEverton     - Man City
+OL,21,C30/12GCoventry    - Brentford
+OL,22,G     GCrystal P   - Bournemouth
 OL,23,T]G          Tabell f|ljer >>>
 PN,33602
 SC,0002
@@ -36,9 +36,9 @@ OL,3,B 1 Arsenal       16 11  4  1  28-14  37
 OL,4,G 2 Man City      16  9  4  3  32-21  31
 OL,5,G 3 Brighton      16  9  3  4  32-11  30
 OL,6,G 4 Liverpool     16  8  5  3  23-16  29
-OL,7,G 5 Leeds         16  7  6  3  22-12  27
-OL,8,G 6 Brentford     16  6  7  3  29-17  25
-OL,9,G 7 Aston Villa   16  6  7  3  29-23  25
+OL,7,G 5 Aston Villa   17  7  7  3  31-23  28
+OL,8,G 6 Leeds         17  7  6  4  22-14  27
+OL,9,G 7 Brentford     16  6  7  3  29-17  25
 OL,10,G 8 Newcastle     16  7  4  5  25-21  25
 OL,11,G 9 Hull          16  6  6  4  22-16  24
 OL,12,G10 Chelsea       16  7  2  7  30-29  23
