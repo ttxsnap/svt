@@ -5,14 +5,14 @@ PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,G
 OL,3,BIshockey VM U-20 grupp B
-OL,4,GTjeckien     - Norge        X - XB19:00
-OL,5,C(X-X,X-X,X-X)
+OL,4,FTjeckien     - Norge                8-3
+OL,5,C(3-1,1-1,4-1)
 OL,6,GKanada       - Schweiz      X - XB00:00
 OL,7,C(X-X,X-X,X-X)
 OL,8,G
 OL,9,BIshockey VM U-20 grupp A
-OL,10,GSverige      - Finland      X - XB21:30
-OL,11,C(X-X,X-X,X-X)
+OL,10,GSverige      - Finland      0 - 3B21:30
+OL,11,C(0-2,0-1,X-X)
 OL,12,GUSA          - Tyskland     X - XB02:30
 OL,13,C(X-X,X-X,X-X)
 OL,14,G
@@ -20,8 +20,8 @@ OL,15,BBandy Elitserien
 OL,16,FSirius       - Hammarby       2-2C(0-0)
 OL,17,FV{ster}s     - Tillberga     12-4C(6-1)
 OL,18,FBroberg      - Sandviken      3-7C(2-2)
-OL,19,GV{nersbor - Gripen    X - XC(X-X)B17:00
-OL,20,GVetlanda  - ]by/Tjure 0 - 0C(X-X)B17:00
-OL,21,GBolln{s   - Edsbyn    X - XC(X-X)B17:15
-OL,22,GVilla Lid - Frilles}s X - XC(X-X)B19:00
+OL,19,FV{nersborg   - Gripen         2-4C(1-1)
+OL,20,FVetlanda     - ]by/Tjureda    6-1C(2-0)
+OL,21,FBolln{s      - Edsbyn         4-4C(3-2)
+OL,22,FVilla Lidk|p - Frilles}s      6-2C(3-1)
 OL,23,T]G M}lserviceindex 376 * Resultat 330

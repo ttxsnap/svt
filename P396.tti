@@ -6,33 +6,6 @@ CT,8,T
 OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BBandy Elitserien damer
-OL,4,FV{nersborg    - Villa Lidk|pi 1-4C(0-2)
-OL,5,CI.Friman 47        Storvik 18
-OL,6,C                   Gustafsson 38
-OL,7,C                   Oskarsson 61
-OL,8,C                   Gustafsson 71
-OL,9,G
-OL,10,GUppsala   - Hammarby  3 - 0C(3-0)B16:00
-OL,11,CPersson 1
-OL,12,CTh|rnkvist 39
-OL,13,CGoransson 42
-OL,14,G
-OL,15,GSandviken - V{ster}s  X - XC(X-X)B19:00
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G M}lserviceindex 376 * Resultat 330
-PN,39602
-SC,0002
-PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 2/2
-OL,2,G
-OL,3,BBandy Elitserien damer
 OL,4,FSkir|         - M|lndal      0-10C(0-9)
 OL,5,C                   Nilsson 2
 OL,6,C                   Ejderfalk 8
@@ -45,6 +18,33 @@ OL,12,C                   Nilsson 45
 OL,13,C                   Fischer 45+3
 OL,14,C                   Nilsson 83
 OL,15,G
+OL,16,FV{nersborg    - Villa Lidk|pi 1-4C(0-2)
+OL,17,CI.Friman 47        Storvik 18
+OL,18,C                   Gustafsson 38
+OL,19,C                   Oskarsson 61
+OL,20,C                   Gustafsson 71
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39602
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BBandy Elitserien damer
+OL,4,FUppsala       - Hammarby      5-2C(3-0)
+OL,5,CPersson 1          Hedberg 82 str
+OL,6,CTh|rnkvist 39      Norstr8
+OL,7,CGoransson 42
+OL,8,CNiring 70
+OL,9,CUebel 76
+OL,10,G
+OL,11,FSandviken     - V{ster}s      4-4C(2-3)
+OL,12,CEklund 35          Thuresson 2
+OL,13,C]kerlund 40        E.Palm 19
+OL,14,CStr|m 65           Ericsson 30
+OL,15,CStr|m 74           H?sson 66
 OL,16,G
 OL,17,G
 OL,18,G

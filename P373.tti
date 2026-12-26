@@ -10,7 +10,7 @@ OL,4,G     FBoston    - Miami     131-85
 OL,5,G     FLA Lakers - Philadelp 104-126
 OL,6,C26/12FMinnesota - Oklahoma  107-114
 OL,7,G     FGolden St - Denver    108-116
-OL,8,G     GWashingto - Portland
+OL,8,G     FWashingto - Portland  123-113
 OL,9,G     GAtlanta   - Charlotte
 OL,10,G     GUtah      - Indiana
 OL,11,C27/12GBrooklyn  - New Orlea
@@ -45,8 +45,8 @@ OL,12,C 9 Chicago               30 13 17  .433
 OL,13,C10 Indiana               30 13 17  .433
 OL,14,G11 Toronto               30 12 18  .400
 OL,15,G12 Charlotte             29 11 18  .379
-OL,16,G13 Brooklyn              30 11 19  .367
-OL,17,G14 Washington            31 11 20  .355
+OL,16,G13 Washington            32 12 20  .375
+OL,17,G14 Brooklyn              30 11 19  .367
 OL,18,G15 Milwaukee             32  5 27  .156
 OL,19,G
 OL,20,G
@@ -67,7 +67,7 @@ OL,7,B 4 Minnesota             32 21 11  .656
 OL,8,B 5 Memphis               32 21 11  .656
 OL,9,B 6 Dallas                29 18 11  .621
 OL,10,C 7 Denver                29 17 12  .586
-OL,11,C 8 Portland              30 17 13  .567
+OL,11,C 8 Portland              31 17 14  .548
 OL,12,C 9 Oklahoma              31 17 14  .548
 OL,13,C10 Phoenix               30 15 15  .500
 OL,14,G11 Golden State          31 15 16  .484

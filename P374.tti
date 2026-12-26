@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY VM U-20 herrar grupp B
 OL,2,G                                 G 2/3
-OL,3,C26/12GTjeckien   - Norge
+OL,3,C26/12FTjeckien   - Norge       8-3
 OL,4,C27/12GKanada     - Schweiz
 OL,5,GG     Lettland   - Tjeckien
 OL,6,C28/12GSchweiz    - Norge
@@ -46,11 +46,11 @@ OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Kanada     0  0  0  0  0   0-0     0
-OL,18,B 2 Tjeckien   0  0  0  0  0   0-0     0
+OL,17,B 1 Tjeckien   1  1  0  0  0   8-3     3
+OL,18,B 2 Kanada     0  0  0  0  0   0-0     0
 OL,19,B 3 Lettland   0  0  0  0  0   0-0     0
-OL,20,B 4 Norge      0  0  0  0  0   0-0     0
-OL,21,C 5 Schweiz    0  0  0  0  0   0-0     0
+OL,20,B 4 Schweiz    0  0  0  0  0   0-0     0
+OL,21,C 5 Norge      1  0  1  0  0   3-8     0
 OL,22,G
 OL,23,T]G        Slutspel f|ljer >>>
 PN,37403

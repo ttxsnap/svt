@@ -1,27 +1,55 @@
 DE,SVT1 HD
-PN,39800
-SC,0000
+PN,39801
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BFotboll Premier League
-OL,4,GTottenham    - Bournemouth  1 - 0B16:00
-OL,5,CMaddison 12
-OL,6,G
-OL,7,GHull         - Liverpool    X - XB18:30
-OL,8,G
-OL,9,GNewcastle    - Man City     X - XB21:00
-OL,10,G
-OL,11,FAston Villa      - Leeds            2-0
-OL,12,CJackson 16
-OL,13,CGruev 28 sjm
-OL,14,G
-OL,15,GEverton      - Sunderland   0 - 1B16:00
-OL,16,C                   Angulo 41
+OL,4,FAston Villa      - Leeds            2-0
+OL,5,CJackson 16
+OL,6,CGruev 28 sjm
+OL,7,G
+OL,8,FEverton          - Sunderland       0-2
+OL,9,C                   Angulo 41
+OL,10,C                   Sadiki 70
+OL,11,G
+OL,12,FFulham           - Brighton         0-4
+OL,13,C                   Hinshelwood 6
+OL,14,C                   Hinshelwood 50
+OL,15,C                   Kostoulas 57
+OL,16,C                   Ayari 90
 OL,17,G
-OL,18,GFulham       - Brighton     0 - 1B16:00
-OL,19,C                   Hinshelwood 6
+OL,18,FIpswich          - Brentford        0-0
+OL,19,G
+OL,20,FTottenham        - Bournemouth      1-0
+OL,21,CMaddison 12
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39802
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BFotboll Premier League
+OL,4,FHull             - Liverpool        1-1
+OL,5,CEgan 60            Mac Allister 45+1
+OL,6,G
+OL,7,FNewcastle        - Man City         1-2
+OL,8,CMurphy 41          Haaland 17
+OL,9,C                   Doku 44
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
 OL,20,G
-OL,21,GIpswich      - Brentford    0 - 0B16:00
+OL,21,G
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

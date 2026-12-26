@@ -166,27 +166,27 @@ SC,0007
 PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 7/8
-OL,2,C19/12FDundee U    - Kilmarnock    1-0
-OL,3,C20/12FAberdeen    - Celtic        0-3
-OL,4,G     FRangers     - Hearts        4-1
-OL,5,C26/12GCeltic      - Motherwell
-OL,6,G     GDundee FC   - St Mirren
-OL,7,G     GFalkirk     - Dundee U
-OL,8,G     GSt. Johnsto - Aberdeen
-OL,9,G     GKilmarnock  - Rangers
-OL,10,C27/12GHearts      - Hibernian
-OL,11,C30/12GAberdeen    - Motherwell
-OL,12,G     GDundee U    - Celtic
-OL,13,G     GHibernian   - St Mirren
-OL,14,G     GKilmarnock  - Falkirk
-OL,15,G     GRangers     - Dundee FC
-OL,16,G     GSt. Johnsto - Hearts
-OL,17,C2/1  GDundee FC   - Dundee U
-OL,18,G     GFalkirk     - Hibernian
-OL,19,G     GHearts      - Kilmarnock
-OL,20,G     GMotherwell  - St. Johnsto
-OL,21,C3/1  GRangers     - Celtic
-OL,22,G     GSt Mirren   - Aberdeen
+OL,2,C20/12FAberdeen    - Celtic        0-3
+OL,3,G     FRangers     - Hearts        4-1
+OL,4,C26/12FCeltic      - Motherwell    1-1
+OL,5,G     FDundee FC   - St Mirren     3-2
+OL,6,G     FFalkirk     - Dundee U      0-1
+OL,7,G     FSt. Johnsto - Aberdeen      2-3
+OL,8,G     FKilmarnock  - Rangers       1-4
+OL,9,C27/12GHearts      - Hibernian
+OL,10,C30/12GAberdeen    - Motherwell
+OL,11,G     GDundee U    - Celtic
+OL,12,G     GHibernian   - St Mirren
+OL,13,G     GKilmarnock  - Falkirk
+OL,14,G     GRangers     - Dundee FC
+OL,15,G     GSt. Johnsto - Hearts
+OL,16,C2/1  GDundee FC   - Dundee U
+OL,17,G     GFalkirk     - Hibernian
+OL,18,G     GHearts      - Kilmarnock
+OL,19,G     GMotherwell  - St. Johnsto
+OL,20,C3/1  GRangers     - Celtic
+OL,21,G     GSt Mirren   - Aberdeen
+OL,22,C9/1  GAberdeen    - Hearts
 OL,23,T]G          Tabell f|ljer >>>
 PN,34108
 SC,0008
@@ -194,18 +194,18 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Skotska ligan          C 8/8
 OL,2,G
-OL,3,B 1 Rangers       18 14  3  1  37-15  45
-OL,4,B 2 Celtic        18 14  1  3  44-16  43
+OL,3,B 1 Rangers       19 15  3  1  41-16  48
+OL,4,B 2 Celtic        19 14  2  3  45-17  44
 OL,5,B 3 Hearts        18 11  2  5  50-28  35
-OL,6,B 4 Falkirk       19  7  6  6  26-21  27
-OL,7,B 5 Dundee U      18  7  5  6  26-30  26
-OL,8,B 6 St. Johnstone 18  5  6  7  29-35  21
-OL,9,C 7 St Mirren     19  6  3 10  22-38  21
-OL,10,C 8 Motherwell    19  5  5  9  22-28  20
-OL,11,C 9 Dundee FC     19  6  2 11  22-35  20
-OL,12,C10 Hibernian     18  5  3 10  22-30  18
-OL,13,C11 Aberdeen      19  5  3 11  22-32  18
-OL,14,C12 Kilmarnock    19  5  3 11  24-38  18
+OL,6,B 4 Dundee U      19  8  5  6  27-30  29
+OL,7,B 5 Falkirk       20  7  6  7  26-22  27
+OL,8,B 6 Dundee FC     20  7  2 11  25-37  23
+OL,9,C 7 Motherwell    20  5  6  9  23-29  21
+OL,10,C 8 St. Johnstone 19  5  6  8  31-38  21
+OL,11,C 9 Aberdeen      20  6  3 11  25-34  21
+OL,12,C10 St Mirren     20  6  3 11  24-41  21
+OL,13,C11 Hibernian     18  5  3 10  22-30  18
+OL,14,C12 Kilmarnock    20  5  3 12  25-42  18
 OL,15,G
 OL,16,G
 OL,17,G

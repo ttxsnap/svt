@@ -11,9 +11,9 @@ OL,5,G     FAIK        - Storvreta    4-9
 OL,6,G     FVisby      - Dalen        5-11
 OL,7,G     FKalmarsund - J|nk|ping    7-6CSTR
 OL,8,G     FV{xj|      - Link|ping    4-3 CSD
-OL,9,C26/12GMullsj|    - Kalmarsund
+OL,9,C26/12FMullsj|    - Kalmarsund   4-3CSTR
 OL,10,G     FV{xj|      - Storvreta    4-3
-OL,11,G     GVisby      - Warberg
+OL,11,G     FVisby      - Warberg      2-9
 OL,12,C27/12GDalen      - Pixbo
 OL,13,G     GJ|nk|ping  - AIK
 OL,14,G     GLink|ping  - Nykvarn
@@ -39,14 +39,14 @@ OL,6,B 2 Falun      11  6  3  5  0  88-61  26
 OL,7,B 3 V{xj|      12  7  1  2  3  81-68  24
 OL,8,B 4 Link|ping  11  6  1  3  2  65-46  22
 OL,9,B 5 J|nk|ping  11  6  0  2  3  70-60  20
-OL,10,B 6 Kalmarsund 11  4  2  3  4  68-56  17
-OL,11,B 7 Mullsj|    11  4  1  3  4  63-66  16
+OL,10,B 6 Kalmarsund 12  4  2  4  4  71-60  18
+OL,11,B 7 Mullsj|    12  4  2  4  4  67-69  18
 OL,12,B 8 Dalen      11  4  1  3  4  73-78  16
-OL,13,G 9 Nykvarn    11  2  2  5  4  54-56  13
-OL,14,G10 Pixbo      11  3  0  3  5  63-71  12
-OL,15,G11 Lund       11  3  1  2  6  58-70  12
-OL,16,G12 Warberg    11  2  3  3  6  49-61  12
-OL,17,F13 Visby      11  2  1  1  8  49-89   8
+OL,13,G 9 Warberg    12  3  3  3  6  58-63  15
+OL,14,G10 Nykvarn    11  2  2  5  4  54-56  13
+OL,15,G11 Pixbo      11  3  0  3  5  63-71  12
+OL,16,G12 Lund       11  3  1  2  6  58-70  12
+OL,17,F13 Visby      12  2  1  1  9  51-98   8
 OL,18,F14 AIK        11  2  0  0  9  48-82   6
 OL,19,G
 OL,20,G
