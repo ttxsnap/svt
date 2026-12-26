@@ -60,14 +60,14 @@ CT,8,T
 OL,1,T]GFOTBOLL Champions League (d) slC 3/14
 OL,2,G
 OL,3,B]ttondelsfinal
-OL,4,C3/2  GRoma     - Real Mad
-OL,5,G     GParis SG - Arsenal
-OL,6,G     GBenfica  - Man City
-OL,7,G     GParis FC - Juventus
-OL,8,C10/2 GReal Mad - Roma
-OL,9,G     GArsenal  - Paris SG
-OL,10,G     GMan City - Benfica
-OL,11,G     GJuventus - Paris FC
+OL,4,C3/2  GParis FC - Juventus
+OL,5,G     GBenfica  - Man City
+OL,6,C4/2  GRoma     - Real Mad
+OL,7,G     GParis SG - Arsenal
+OL,8,C10/2 GMan City - Benfica
+OL,9,G     GJuventus - Paris FC
+OL,10,C11/2 GReal Mad - Roma
+OL,11,G     GArsenal  - Paris SG
 OL,12,BKvartsfinal
 OL,13,C23/3 GROM/RMA  - Chelsea
 OL,14,G     GPSG/ARS  - B M~nche

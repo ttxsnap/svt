@@ -1,11 +1,39 @@
 DE,SVT1 HD
-PN,37900
-SC,0000
+PN,37901
+SC,0001
 PS,8100
-OL,1,G
-OL,2,G
-OL,3,G
-OL,4,G
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
+OL,2,BHandboll Handbollsligan
+OL,3,GS{vehof   - Alings}s  X - XC(X-X)B13:15
+OL,4,GLugi      - Malm|     X - XC(X-X)B15:00
+OL,5,GHallby    - Sk}nela   X - XC(X-X)B17:00
+OL,6,GHammarby  - Sk|vde    X - XC(X-X)B17:00
+OL,7,GAmo       - Karlskron X - XC(X-X)B17:00
+OL,8,BHandboll Handbollsligan damer
+OL,9,GS{vehof   - \nnered   X - XC(X-X)B15:00
+OL,10,BInnebandy SSL
+OL,11,GMullsj|      - Kalmarsund   X - XB15:00
+OL,12,C(X-X,X-X,X-X)
+OL,13,GV{xj|        - Storvreta    X - XB15:00
+OL,14,C(X-X,X-X,X-X)
+OL,15,GVisby        - Warberg      X - XB17:00
+OL,16,C(X-X,X-X,X-X)
+OL,17,BIshockey Liiga
+OL,18,GKalPa        - IFK Helsingf X - XB16:00
+OL,19,C(X-X,X-X,X-X)
+OL,20,GJukurit      - SaiPa        X - XB16:00
+OL,21,C(X-X,X-X,X-X)
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,37902
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,BIshockey Liiga
+OL,3,GJokerit      - HPK          X - XB16:00
+OL,4,C(X-X,X-X,X-X)
 OL,5,G
 OL,6,G
 OL,7,G

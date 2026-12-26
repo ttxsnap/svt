@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,85400
 SC,0000
 PS,8100
-OL,1,G
-OL,2,G
-OL,3,G
-OL,4,G
-OL,5,G
-OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,1,T]G           M]LSERVICE test
+OL,2,BIshockey NHL
+OL,3,GFlorida      - Tampa Bay    X - XB00:00
+OL,4,C(X-X,X-X,X-X)
+OL,5,GCarolina     - Pittsburgh   X - XB01:00
+OL,6,C(X-X,X-X,X-X)
+OL,7,GMinnesota    - Winnipeg     X - XB01:00
+OL,8,C(X-X,X-X,X-X)
+OL,9,GMontreal     - Toronto      X - XB01:00
+OL,10,C(X-X,X-X,X-X)
+OL,11,GBuffalo      - New Jersey   X - XB01:00
+OL,12,C(X-X,X-X,X-X)
+OL,13,GBoston       - NY Islanders X - XB01:00
+OL,14,C(X-X,X-X,X-X)
+OL,15,GNashville    - Detroit      X - XB01:00
+OL,16,C(X-X,X-X,X-X)
+OL,17,GWashington   - Columbus     X - XB02:00
+OL,18,C(X-X,X-X,X-X)
+OL,19,GLos Angeles  - Utah         X - XB04:00
+OL,20,C(X-X,X-X,X-X)
+OL,21,GSan Jose     - Vegas        X - XB04:00
+OL,22,C(X-X,X-X,X-X)
 OL,23,T]G M}lserviceindex 376 * Resultat 330

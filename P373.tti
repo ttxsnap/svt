@@ -9,15 +9,15 @@ OL,3,C25/12FNew York  - San Anton  91-93
 OL,4,G     FBoston    - Miami     131-85
 OL,5,G     FLA Lakers - Philadelp 104-126
 OL,6,C26/12FMinnesota - Oklahoma  107-114
-OL,7,G     GGolden St - Denver
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
+OL,7,G     FGolden St - Denver    108-116
+OL,8,G     GWashingto - Portland
+OL,9,G     GAtlanta   - Charlotte
+OL,10,G     GUtah      - Indiana
+OL,11,C27/12GBrooklyn  - New Orlea
+OL,12,G     GOrlando   - Toronto
+OL,13,G     GDallas    - Phoenix
+OL,14,G     GChicago   - Detroit
+OL,15,G     GLA Clippe - Memphis
 OL,16,G
 OL,17,G
 OL,18,G
@@ -63,14 +63,14 @@ OL,3,C            Western Conference
 OL,4,B 1 San Antonio           33 27  6  .818
 OL,5,B 2 LA Lakers             31 23  8  .742
 OL,6,B 3 Houston               30 22  8  .733
-OL,7,B 4 Memphis               32 21 11  .656
-OL,8,B 5 Minnesota             32 21 11  .656
+OL,7,B 4 Minnesota             32 21 11  .656
+OL,8,B 5 Memphis               32 21 11  .656
 OL,9,B 6 Dallas                29 18 11  .621
-OL,10,C 7 Denver                28 16 12  .571
+OL,10,C 7 Denver                29 17 12  .586
 OL,11,C 8 Portland              30 17 13  .567
 OL,12,C 9 Oklahoma              31 17 14  .548
-OL,13,C10 Golden State          30 15 15  .500
-OL,14,G11 Phoenix               30 15 15  .500
+OL,13,C10 Phoenix               30 15 15  .500
+OL,14,G11 Golden State          31 15 16  .484
 OL,15,G12 Utah                  31  8 23  .258
 OL,16,G13 New Orleans           32  8 24  .250
 OL,17,G14 LA Clippers           29  6 23  .207

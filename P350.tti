@@ -227,18 +227,18 @@ OL,5,G     FJuventus    - Como          2-1
 OL,6,C13/12FSassuolo    - Lazio         0-0
 OL,7,G     FComo 1907   - Parma         1-1
 OL,8,G     FNapoli      - Ternana       2-2
-OL,9,C16/1 GComo        - Sassuolo
-OL,10,G     GFiorentina  - Napoli
-OL,11,G     GInter       - Como 1907
-OL,12,G     GLazio       - Milan
-OL,13,G     GParma       - Juventus
-OL,14,G     GTernana     - Roma
-OL,15,C23/1 GMilan       - Parma
-OL,16,G     GRoma        - Fiorentina
-OL,17,G     GComo 1907   - Lazio
+OL,9,C16/1 GLazio       - Milan
+OL,10,G     GComo        - Sassuolo
+OL,11,G     GParma       - Juventus
+OL,12,G     GInter       - Como 1907
+OL,13,C17/1 GTernana     - Roma
+OL,14,G     GFiorentina  - Napoli
+OL,15,C23/1 GNapoli      - Como
+OL,16,G     GMilan       - Parma
+OL,17,C24/1 GComo 1907   - Lazio
 OL,18,G     GJuventus    - Ternana
-OL,19,G     GNapoli      - Como
-OL,20,G     GSassuolo    - Inter
+OL,19,G     GSassuolo    - Inter
+OL,20,G     GRoma        - Fiorentina
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>

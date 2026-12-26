@@ -72,13 +72,13 @@ OL,12,G     GIraklis     - Volos
 OL,13,C10/1 GAsteras     - Panathinaik
 OL,14,G     GAris        - PAOK
 OL,15,G     GPanetolikos - Kifisia
-OL,16,C16/1 GAEK Athen   - Kalamata
-OL,17,G     GAtromitos   - Panetolikos
-OL,18,G     GKifisia     - Asteras
-OL,19,G     GLevadiakos  - Iraklis
-OL,20,G     GOFI Kreta   - Panathinaik
-OL,21,G     GPAOK        - Olympiakos
-OL,22,G     GVolos       - Aris
+OL,16,C16/1 GLevadiakos  - Iraklis
+OL,17,G     GAEK Athen   - Kalamata
+OL,18,C17/1 GAtromitos   - Panetolikos
+OL,19,G     GOFI Kreta   - Panathinaik
+OL,20,G     GPAOK        - Olympiakos
+OL,21,G     GKifisia     - Asteras
+OL,22,C18/1 GVolos       - Aris
 OL,23,T]G          Tabell f|ljer >>>
 PN,34104
 SC,0004
