@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Premier League         C 1/2
 OL,2,G
-OL,3,C20/12FBrighton    - Ipswich       4-0
-OL,4,G     FArsenal     - Man United    3-2
-OL,5,C21/12FChelsea     - Aston Villa   0-2
-OL,6,C26/12FAston Villa - Leeds         2-0
-OL,7,G     FEverton     - Sunderland    0-2
-OL,8,G     FFulham      - Brighton      0-4
-OL,9,G     FIpswich     - Brentford     0-0
-OL,10,G     FTottenham   - Bournemouth   1-0
-OL,11,G     FHull        - Liverpool     1-1
-OL,12,G     FNewcastle   - Man City      1-2
-OL,13,C27/12GCoventry    - Chelsea
-OL,14,G     GMan United  - Nottingham
-OL,15,G     GCrystal P   - Arsenal
-OL,16,C29/12GHull        - Leeds
-OL,17,G     GTottenham   - Brighton
-OL,18,G     GEverton     - Man City
-OL,19,C30/12GCoventry    - Brentford
-OL,20,G     GCrystal P   - Bournemouth
-OL,21,G     GFulham      - Arsenal
-OL,22,G     GMan United  - Sunderland
+OL,3,C20/12FArsenal     - Man United    3-2
+OL,4,C21/12FChelsea     - Aston Villa   0-2
+OL,5,C26/12FAston Villa - Leeds         2-0
+OL,6,G     FEverton     - Sunderland    0-2
+OL,7,G     FFulham      - Brighton      0-4
+OL,8,G     FIpswich     - Brentford     0-0
+OL,9,G     FTottenham   - Bournemouth   1-0
+OL,10,G     FHull        - Liverpool     1-1
+OL,11,G     FNewcastle   - Man City      1-2
+OL,12,C27/12FCoventry    - Chelsea       1-3
+OL,13,G     GMan United  - Nottingham
+OL,14,G     GCrystal P   - Arsenal
+OL,15,C29/12GHull        - Leeds
+OL,16,G     GTottenham   - Brighton
+OL,17,G     GEverton     - Man City
+OL,18,C30/12GCoventry    - Brentford
+OL,19,G     GCrystal P   - Bournemouth
+OL,20,G     GFulham      - Arsenal
+OL,21,G     GMan United  - Sunderland
+OL,22,G     GNewcastle   - Nottingham
 OL,23,T]G          Tabell f|ljer >>>
 PN,33602
 SC,0002

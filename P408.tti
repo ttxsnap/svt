@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Torsby
 OL,2,                                  G 1/5
-OL,3,FS|ndagGL{tt regn.
+OL,3,FS|ndagGHalvklart.
 OL,4,G0 grader. Sydv{st 2 m/s.
 OL,5,GSolen upp 09.12. Solen ned 15.05.
 OL,6,
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Karlstad
 OL,2,                                  G 2/5
-OL,3,FS|ndagGEnstaka regnskurar.
+OL,3,FS|ndagGHalvklart.
 OL,4,G3 grader. Sydv{st 6 m/s.
 OL,5,GSolen upp 09.03. Solen ned 15.10.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r \rebro
 OL,2,                                  G 3/5
-OL,3,FS|ndagGMulet.
+OL,3,FS|ndagGHalvklart.
 OL,4,G3 grader. Sydv{st 5 m/s.
 OL,5,GSolen upp 08.56. Solen ned 15.04.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{ster}s
 OL,2,                                  G 4/5
-OL,3,FS|ndagGL{tt regn.
+OL,3,FS|ndagGEnstaka regnskurar.
 OL,4,G3 grader. V{st 6 m/s.
 OL,5,GSolen upp 08.53. Solen ned 14.56.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Stockholm
 OL,2,                                  G 5/5
-OL,3,FS|ndagGL{tt regn.
+OL,3,FS|ndagGEnstaka regnskurar.
 OL,4,G4 grader. Sydv{st 7 m/s.
 OL,5,GSolen upp 08.45. Solen ned 14.52.
 OL,6,

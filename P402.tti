@@ -3,25 +3,25 @@ PN,40200
 SC,0000
 PS,8100
 OL,1,D]GTemperaturer i Sverige
-OL,2,D]Gl|rdag 26 december 13.00
+OL,2,D]Gs|ndag 27 december 13.00
 OL,3,
-OL,4,GBorl{nge    G7  (3) Gunnarn    G-5  (0)
-OL,5,GG{vle       G5  (3) G|teborg    G8  (5)
+OL,4,GBorl{nge     G4  (7) Gunnarn   G-2 (-5)
+OL,5,GG{vle        G6  (5) G|teborg   G6  (8)
 OL,6,G
-OL,7,GHaparanda   G0  (1) Hemavan     G0 (-3)
-OL,8,GJokkmokk    G0  (0) J|nk|ping   G7  (3)
+OL,7,GHaparanda    G3  (0) Hemavan   G-2  (0)
+OL,8,GJokkmokk     G0  (0) J|nk|ping  G4  (7)
 OL,9,G
-OL,10,GKalmar      G6  (5) Karlstad    G7  (4)
-OL,11,GKatterj}kk G-5 (-2) Kiruna     G-4 (-1)
+OL,10,GKalmar       G6  (6) Karlstad   G4  (7)
+OL,11,GKatterj}kk  G-3 (-5) Kiruna    G-6 (-4)
 OL,12,G
-OL,13,GLule}       G0  (2) Malm|       G7  (6)
-OL,14,GNorrk|ping  G9  (3) Ronneby     G7  (5)
+OL,13,GLule}        G2  (0) Malm|      G6  (7)
+OL,14,GNorrk|ping   G6  (9) Ronneby    G5  (7)
 OL,15,G
-OL,16,GStockholm   G6  (5) Storlien    G2  (1)
-OL,17,GSundsvall  G-2  (1) Ume}        G1  (2)
+OL,16,GStockholm    G7  (6) Storlien   G0  (2)
+OL,17,GSundsvall    G2 (-2) Ume}       G3  (1)
 OL,18,G
-OL,19,GUppsala     G6  (4) Visby       G6  (4)
-OL,20,GV{xj|       G7  (3) \stersund  G-3  (0)
+OL,19,GUppsala      G6  (6) Visby      G6  (6)
+OL,20,GV{xj|        G4  (7) \stersund  G0 (-3)
 OL,21,G
 OL,22,D]GTemperatur dagen f|re inom parentes
 OL,23,D]GTemperaturer i utlandet 403

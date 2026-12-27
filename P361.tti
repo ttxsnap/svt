@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY SDHL                  C 1/2
 OL,2,G
-OL,3,C15/12FF{rjestad  - SDE         1-3
-OL,4,G     FDjurg}rden - Link|ping   4-0
-OL,5,C16/12FHV71       - Fr|lunda    5-4C STR
-OL,6,C17/12FModo       - F{rjestad   1-4
-OL,7,C18/12FLink|ping  - Djurg}rden  3-4
-OL,8,G     FSDE        - Lule}       1-2C  SD
-OL,9,C19/12FBryn{s     - F{rjestad   4-5C  SD
-OL,10,G     FSkellefte} - Modo        2-1C STR
-OL,11,C20/12FHV71       - Lule}       2-6
-OL,12,G     FFr|lunda   - Link|ping   2-3
-OL,13,C27/12GLule}      - Skellefte}
-OL,14,C28/12GF{rjestad  - SDE
-OL,15,GG     Bryn{s     - Modo
-OL,16,GG     HV71       - Fr|lunda
-OL,17,C29/12GSkellefte} - Lule}
-OL,18,GG     Djurg}rden - Link|ping
-OL,19,C30/12GLink|ping  - F{rjestad
-OL,20,GG     SDE        - Djurg}rden
-OL,21,GG     Fr|lunda   - HV71
-OL,22,GG     Modo       - Bryn{s
+OL,3,C15/12FDjurg}rden - Link|ping   4-0
+OL,4,C16/12FHV71       - Fr|lunda    5-4C STR
+OL,5,C17/12FModo       - F{rjestad   1-4
+OL,6,C18/12FLink|ping  - Djurg}rden  3-4
+OL,7,G     FSDE        - Lule}       1-2C  SD
+OL,8,C19/12FBryn{s     - F{rjestad   4-5C  SD
+OL,9,G     FSkellefte} - Modo        2-1C STR
+OL,10,C20/12FHV71       - Lule}       2-6
+OL,11,G     FFr|lunda   - Link|ping   2-3
+OL,12,C27/12GLule}      - Skellefte}
+OL,13,C28/12GF{rjestad  - SDE
+OL,14,GG     Bryn{s     - Modo
+OL,15,GG     HV71       - Fr|lunda
+OL,16,C29/12GSkellefte} - Lule}
+OL,17,GG     Djurg}rden - Link|ping
+OL,18,C30/12GLink|ping  - F{rjestad
+OL,19,GG     SDE        - Djurg}rden
+OL,20,GG     Fr|lunda   - HV71
+OL,21,GG     Modo       - Bryn{s
+OL,22,C4/1  GF{rjestad  - Lule}
 OL,23,T]G          Tabbel f|ljer >>>
 PN,36102
 SC,0002

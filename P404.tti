@@ -5,21 +5,21 @@ PS,8100
 OL,1,D]GVarmast och kallast i Sverige
 OL,2,
 OL,3,
-OL,4,C  Varmast,Gs|ndag kl 10
-OL,5,G    7,5 Gladhammar
-OL,6,G    7,4 H|ksta
-OL,7,G    7,4 Kalmar flygplats
-OL,8,G    7,3 Eskilstuna
-OL,9,G    7,3 G{vle
-OL,10,G    7,2 Floda
+OL,4,C  Varmast,Gs|ndag kl 16
+OL,5,G     6,9 M}sesk{r
+OL,6,G     6,4 V{der|arna
+OL,7,G     6,3 G|teborg
+OL,8,G     6,1 Helsingborg
+OL,9,G     6,1 Falsterbo
+OL,10,G     6,0 \lands norra udde
 OL,11,G
-OL,12,C  Kallast,Gs|ndag kl 10
-OL,13,G   -8,7 Nikkaluokta
-OL,14,G   -8,1 Naimakka
-OL,15,G   -7,6 Kvikkjokk-]rrenjarka
-OL,16,G   -7,5 Tarfala
-OL,17,G   -6,3 Rensj|n
-OL,18,G   -6,3 Kiruna flygplats
+OL,12,C  Kallast,Gs|ndag kl 16
+OL,13,G   -10,6 Kvikkjokk-]rrenjarka
+OL,14,G   -10,5 Nikkaluokta
+OL,15,G    -8,7 Tarfala
+OL,16,G    -6,3 Kiruna flygplats
+OL,17,G    -6,1 Rensj|n
+OL,18,G    -5,7 Stora Sj|fallet
 OL,19,G
 OL,20,G
 OL,21,G  Uppdateras varje timme.

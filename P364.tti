@@ -12,19 +12,19 @@ OL,6,G     FKiruna     - Aspl|ven    4-1
 OL,7,G     FLindl|ven  - Sundsvall   5-6C STR
 OL,8,G     FSollentuna - Enk|ping    1-11
 OL,9,G     FJ{rf{lla   - Surahammar  4-2
-OL,10,G     FStr|msbro  - Wings      10-0
-OL,11,C19/12F\rnsk|ldsv - Boden       2-5
-OL,12,G     FHudiksvall - Str|msbro   5-0
-OL,13,C27/12GBoden      - Pite}
-OL,14,C28/12GNorrt{lje  - Str|msbro
-OL,15,GG     Sollentuna - Vallentuna
-OL,16,GG     Sundsvall  - Hudiksvall
-OL,17,GG     Wings      - V{sby
-OL,18,C29/12GPite}      - Boden
-OL,19,GG     Aspl|ven   - \rnsk|ldsv
-OL,20,C30/12GV{sby      - Wings
-OL,21,GG     J{rf{lla   - Enk|ping
-OL,22,GG     Vallentuna - Sollentuna
+OL,10,C19/12F\rnsk|ldsv - Boden       2-5
+OL,11,G     FHudiksvall - Str|msbro   5-0
+OL,12,C27/12GBoden      - Pite}
+OL,13,C28/12GNorrt{lje  - Str|msbro
+OL,14,GG     Sollentuna - Vallentuna
+OL,15,GG     Sundsvall  - Hudiksvall
+OL,16,GG     Wings      - V{sby
+OL,17,C29/12GPite}      - Boden
+OL,18,GG     Aspl|ven   - \rnsk|ldsv
+OL,19,C30/12GV{sby      - Wings
+OL,20,GG     J{rf{lla   - Enk|ping
+OL,21,GG     Vallentuna - Sollentuna
+OL,22,GG     Hudiksvall - Sundsvall
 OL,23,T]G          Tabell f|ljer >>>
 PN,36402
 SC,0002
