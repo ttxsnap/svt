@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BIshockey VM U-20 grupp A
-OL,3,GSlovakien    - Sverige      X - XB21:30
-OL,4,C(X-X,X-X,X-X)
+OL,3,GSlovakien    - Sverige      1 - 3B21:30
+OL,4,C(1-2,0-1,X-X)
 OL,5,GTyskland     - Finland      X - XB02:30
 OL,6,C(X-X,X-X,X-X)
 OL,7,BIshockey VM U-20 grupp B
-OL,8,GLettland     - Tjeckien     X - XB19:00
-OL,9,C(X-X,X-X,X-X)
+OL,8,FLettland     - Tjeckien             1-4
+OL,9,C(0-1,0-1,1-2)
 OL,10,GSchweiz      - Norge        X - XB00:00
 OL,11,C(X-X,X-X,X-X)
 OL,12,BHandboll Handbollsligan
-OL,13,G\nnered - Kristia 24 - 21C(17-15)B16:00
-OL,14,GHelsingbo - Ystads IF X - XC(X-X)B18:00
+OL,13,F\nnered      - Kristianst 30-31C(17-15)
+OL,14,FHelsingborg  - Ystads IF  30-32C(17-14)
 OL,15,BBasket SBL
-OL,16,GNorrk|ping   - K|ping       X - XB18:00
-OL,17,C(X-X,X-X,X-X,X-X)
-OL,18,GN{ssj|       - Uppsala      X - XB19:04
-OL,19,C(X-X,X-X,X-X,X-X)
-OL,20,GJ{mtland     - S|dert{lje   X - XB20:04
-OL,21,C(X-X,X-X,X-X,X-X)
+OL,16,FNorrk|ping   - K|ping            110-81
+OL,17,C(28-26,30-23,25-21,27-11)
+OL,18,FN{ssj|       - Uppsala           100-88
+OL,19,C(24-26,28-23,21-20,27-19)
+OL,20,FJ{mtland     - S|dert{lje         94-64
+OL,21,C(19-18,30-19,27-14,18-13)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

@@ -14,7 +14,7 @@ OL,8,C19/12FBryn{s     - F{rjestad   4-5C  SD
 OL,9,G     FSkellefte} - Modo        2-1C STR
 OL,10,C20/12FHV71       - Lule}       2-6
 OL,11,G     FFr|lunda   - Link|ping   2-3
-OL,12,C27/12GLule}      - Skellefte}
+OL,12,C27/12FLule}      - Skellefte}  3-4C  SD
 OL,13,C28/12GF{rjestad  - SDE
 OL,14,GG     Bryn{s     - Modo
 OL,15,GG     HV71       - Fr|lunda
@@ -35,9 +35,9 @@ OL,2,G
 OL,3,F              S  V  F V\ F\  GM-IM    P
 OL,4,B 1 Bryn{s    19 16  1  1  1  66-22   51
 OL,5,B 2 Fr|lunda  19 12  4  2  1  61-34   41
-OL,6,B 3 Lule}     19 10  5  3  1  51-44   37
+OL,6,B 3 Lule}     20 10  5  3  2  54-48   38
 OL,7,B 4 SDE       19  7  7  4  1  38-35   30
-OL,8,B 5 Skellefte 18  6  8  2  2  39-41   24
+OL,8,B 5 Skellefte 19  6  8  3  2  43-44   26
 OL,9,B 6 Djurg}rde 18  7  8  0  3  41-50   24
 OL,10,B 7 Modo      19  6  9  1  3  37-47   23
 OL,11,B 8 F{rjestad 19  6 12  1  0  44-58   20

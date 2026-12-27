@@ -6,22 +6,22 @@ OL,1,T]G             M]LSERVICE
 OL,2,BHandboll Handbollsligan damer
 OL,3,FYstad        - Helsingbor 23-23C(12-14)
 OL,4,BIshockey SDHL
-OL,5,GLule}        - Skellefte}   3 - 3B15:00
-OL,6,C(1-1,2-2,0-0)
+OL,5,FLule}        - Skellefte}           3-4
+OL,6,C(1-1,2-2,0-0,0-1)
 OL,7,BIshockey Allsvenskan
-OL,8,GS|dert{lje   - Almtuna      2 - 3B15:00
-OL,9,C(1-2,0-0,1-1)
-OL,10,GV{ster}s     - Oskarshamn   2 - 4B15:00
-OL,11,C(0-3,0-0,2-1)
-OL,12,GNybro        - Visby/Roma   4 - 3B15:00
-OL,13,C(0-0,4-3,0-0)
-OL,14,GAIK          - Leksand      X - XB18:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GMora         - Karlskoga    X - XB18:00
-OL,17,C(X-X,X-X,X-X)
-OL,18,GKalmar       - Vimmerby     X - XB18:00
-OL,19,C(X-X,X-X,X-X)
-OL,20,GModo         - \stersund    X - XB18:00
-OL,21,C(X-X,X-X,X-X)
+OL,8,FS|dert{lje   - Almtuna              2-4
+OL,9,C(1-2,0-0,1-2)
+OL,10,FV{ster}s     - Oskarshamn           2-5
+OL,11,C(0-3,0-0,2-2)
+OL,12,FNybro        - Visby/Roma           4-5
+OL,13,C(0-0,4-3,0-1,0-1)
+OL,14,FAIK          - Leksand              2-4
+OL,15,C(1-2,0-1,1-1)
+OL,16,FMora         - Karlskoga            6-2
+OL,17,C(2-1,2-1,2-0)
+OL,18,FKalmar       - Vimmerby             2-3
+OL,19,C(0-1,1-0,1-2)
+OL,20,FModo         - \stersund            6-1
+OL,21,C(1-1,2-0,3-0)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330
