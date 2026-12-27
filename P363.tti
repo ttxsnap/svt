@@ -13,16 +13,16 @@ OL,7,G     FBoston     - NY Islande  5-2
 OL,8,G     FMontreal   - Toronto     3-2C  SD
 OL,9,G     FMinnesota  - Winnipeg    2-3
 OL,10,G     FWashington - Columbus    6-4
-OL,11,GG     San Jose   - Vegas
-OL,12,GG     Los Angele - Utah
-OL,13,GG     Calgary    - Vancouver
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
+OL,11,G     FSan Jose   - Vegas       4-3C STR
+OL,12,G     FLos Angele - Utah        4-0
+OL,13,G     FCalgary    - Vancouver   2-1
+OL,14,C27/12GChicago    - Philadelph
+OL,15,GG     St Louis   - NY Rangers
+OL,16,GG     Columbus   - Edmonton
+OL,17,GG     New Jersey - Boston
+OL,18,GG     Montreal   - Dallas
+OL,19,GG     NY Islande - Ottawa
+OL,20,GG     Anaheim    - Colorado
 OL,21,G
 OL,22,G
 OL,23,T]GTabell Eastern Conference f|ljer >>>
@@ -65,18 +65,18 @@ OL,5,B 2 Colorado     36 22  9  5 139-102  49
 OL,6,B 3 Nashville    38 20 10  8 123-112  48
 OL,7,G 4 Dallas       36 22 12  2 113-97   46
 OL,8,G 5 St Louis     39 21 14  4 132-127  46
-OL,9,G 6 Utah         39 20 14  5 124-130  45
-OL,10,G 7 Winnipeg     40 20 15  5 124-125  45
+OL,9,G 6 Winnipeg     40 20 15  5 124-125  45
+OL,10,G 7 Utah         40 20 15  5 124-134  45
 OL,11,G 8 Chicago      36 13 21  2  90-138  28
 OL,12,G
 OL,13,C           Pacific Division
 OL,14,B 1 Edmonton     39 27  8  4 141-105  58
-OL,15,B 2 Vegas        38 20  9  9 129-114  49
-OL,16,B 3 San Jose     40 19 18  3 117-148  41
+OL,15,B 2 Vegas        39 20  9 10 132-118  50
+OL,16,B 3 San Jose     41 20 18  3 121-151  43
 OL,17,G 4 Anaheim      39 18 18  3 140-141  39
 OL,18,G 5 Seattle      36 15 14  7 122-133  37
-OL,19,G 6 Los Angeles  35 15 17  3 110-117  33
-OL,20,G 7 Calgary      38 14 20  4  94-138  32
-OL,21,G 8 Vancouver    39  8 29  2 102-165  18
+OL,19,G 6 Los Angeles  36 16 17  3 114-117  35
+OL,20,G 7 Calgary      39 15 20  4  96-139  34
+OL,21,G 8 Vancouver    40  8 30  2 103-167  18
 OL,22,G
 OL,23,T]G         Matcher f|ljer >>>

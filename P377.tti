@@ -3,25 +3,25 @@ PN,37700
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,G
-OL,3,BIshockey VM U-20 grupp B
-OL,4,FTjeckien     - Norge                8-3
-OL,5,C(3-1,1-1,4-1)
-OL,6,FKanada       - Schweiz              7-3
-OL,7,C(3-1,2-1,2-1)
-OL,8,G
-OL,9,BIshockey VM U-20 grupp A
-OL,10,FSverige      - Finland              2-5
-OL,11,C(0-2,0-1,2-2)
-OL,12,GUSA          - Tyskland     4 - 2B02:30
-OL,13,C(2-0,1-1,1-1)
-OL,14,G
-OL,15,BBandy Elitserien
-OL,16,FSirius       - Hammarby       2-2C(0-0)
-OL,17,FV{ster}s     - Tillberga     12-4C(6-1)
-OL,18,FBroberg      - Sandviken      3-7C(2-2)
-OL,19,FV{nersborg   - Gripen         2-4C(1-1)
-OL,20,FVetlanda     - ]by/Tjureda    6-1C(2-0)
-OL,21,FBolln{s      - Edsbyn         4-4C(3-2)
-OL,22,FVilla Lidk|p - Frilles}s      6-2C(3-1)
+OL,2,BIshockey VM U-20 grupp A
+OL,3,GSlovakien    - Sverige      X - XB21:30
+OL,4,C(X-X,X-X,X-X)
+OL,5,GTyskland     - Finland      X - XB02:30
+OL,6,C(X-X,X-X,X-X)
+OL,7,BIshockey VM U-20 grupp B
+OL,8,GLettland     - Tjeckien     X - XB19:00
+OL,9,C(X-X,X-X,X-X)
+OL,10,GSchweiz      - Norge        X - XB00:00
+OL,11,C(X-X,X-X,X-X)
+OL,12,BHandboll Handbollsligan
+OL,13,G\nnered   - Kristians X - XC(X-X)B16:00
+OL,14,GHelsingbo - Ystads IF X - XC(X-X)B18:00
+OL,15,BBasket SBL
+OL,16,GNorrk|ping   - K|ping       X - XB18:00
+OL,17,C(X-X,X-X,X-X,X-X)
+OL,18,GN{ssj|       - Uppsala      X - XB19:04
+OL,19,C(X-X,X-X,X-X,X-X)
+OL,20,GJ{mtland     - S|dert{lje   X - XB20:04
+OL,21,C(X-X,X-X,X-X,X-X)
+OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

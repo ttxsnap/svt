@@ -1,47 +1,19 @@
 DE,SVT1 HD
-PN,38201
-SC,0001
+PN,38200
+SC,0000
 PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 1/2
+OL,1,T]G             M]LSERVICE
 OL,2,G
-OL,3,BIshockey VM U-20 grupp A          02:30
-OL,4,GUSA             - Tyskland        4 - 2
-OL,5,C(2-0,1-1,1-1)
-OL,6,CMcKinney 8.54      Lewandowski 34.28
-OL,7,CWyttenbach 15.34   Schneider 49.31
-OL,8,CWyttenbach 37.24
-OL,9,CReid 47.32
+OL,3,BIshockey Allsvenskan              15:00
+OL,4,GS|dert{lje      - Almtuna         X - X
+OL,5,C(X-X,X-X,X-X)
+OL,6,G
+OL,7,GV{ster}s        - Oskarshamn      X - X
+OL,8,C(X-X,X-X,X-X)
+OL,9,G
 OL,10,G
-OL,11,BIshockey VM U-20 grupp B
-OL,12,FTjeckien         - Norge            8-3
-OL,13,C(3-1,1-1,4-1)
-OL,14,CZahejsky 1.45      Luc Koblar 2.40
-OL,15,CBenak 5.31         Hansson 34.31
-OL,16,CVanecek 14.17      Eriksen 52.03
-OL,17,CPoletin 26.26
-OL,18,CNovotny 40.49
-OL,19,CNestrasil 46.18
-OL,20,CKachlir 47.59
-OL,21,CCihar 53.38
-OL,22,G
-OL,23,T]G M}lserviceindex 376 * Resultat 330
-PN,38202
-SC,0002
-PS,8100
-CT,8,T
-OL,1,T]G             M]LSERVICE        C 2/2
-OL,2,G
-OL,3,BIshockey VM U-20 grupp B
-OL,4,FKanada           - Schweiz          7-3
-OL,5,C(3-1,2-1,2-1)
-OL,6,CCootes 1.13        Besanidis 19.43
-OL,7,CDesnoyers 3.30     Neuenschwand 21.52
-OL,8,CDupont 13.19       Sauthier 48.11
-OL,9,CDagenais 30.23
-OL,10,CMalhotra 32.38
-OL,11,CCootes 49.08
-OL,12,CCootes 53.54
+OL,11,G
+OL,12,G
 OL,13,G
 OL,14,G
 OL,15,G

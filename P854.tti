@@ -3,25 +3,25 @@ PN,85400
 SC,0000
 PS,8100
 OL,1,T]G           M]LSERVICE test
-OL,2,BIshockey NHL
-OL,3,FFlorida      - Tampa Bay            4-1
-OL,4,C(1-0,2-1,1-0)
-OL,5,FCarolina     - Pittsburgh           8-2
-OL,6,C(1-1,2-1,5-0)
-OL,7,FMinnesota    - Winnipeg             2-3
-OL,8,C(0-2,2-0,0-1)
-OL,9,FMontreal     - Toronto              3-2
-OL,10,C(1-1,1-0,0-1,1-0)
-OL,11,FBuffalo      - New Jersey           5-1
-OL,12,C(2-0,0-1,3-0)
-OL,13,FBoston       - NY Islanders         5-2
-OL,14,C(2-1,1-0,2-1)
-OL,15,FNashville    - Detroit              3-1
-OL,16,C(0-0,0-0,3-1)
-OL,17,FWashington   - Columbus             6-4
-OL,18,C(1-3,4-0,1-1)
-OL,19,GLos Angeles  - Utah         1 - 0B04:00
-OL,20,C(1-0,0-0,X-X)
-OL,21,GSan Jose     - Vegas        0 - 2B04:00
-OL,22,C(0-2,X-X,X-X)
+OL,2,G
+OL,3,BIshockey NHL
+OL,4,GChicago      - Philadelphia X - XB21:00
+OL,5,C(X-X,X-X,X-X)
+OL,6,GSt Louis     - NY Rangers   X - XB23:00
+OL,7,C(X-X,X-X,X-X)
+OL,8,GColumbus     - Edmonton     X - XB00:00
+OL,9,C(X-X,X-X,X-X)
+OL,10,GNew Jersey   - Boston       X - XB01:00
+OL,11,C(X-X,X-X,X-X)
+OL,12,GMontreal     - Dallas       X - XB01:00
+OL,13,C(X-X,X-X,X-X)
+OL,14,GNY Islanders - Ottawa       X - XB01:00
+OL,15,C(X-X,X-X,X-X)
+OL,16,GAnaheim      - Colorado     X - XB02:00
+OL,17,C(X-X,X-X,X-X)
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

@@ -3,11 +3,11 @@ PN,42501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  26/12 14:15
+OL,1,D]GDalarna                  27/12 08:15
 OL,2,HB           IFBjurs}s     CFj{terv}len
 OL,3,HB           IFBerg & Sj|  C
-OL,4, Temperatur   F2           CSt{ngt f s{s
-OL,5, V{der/Vind   FDimma/Svag  C-/-
+OL,4, Temperatur   F5           CSt{ngt f s{s
+OL,5, V{der/Vind   FRegn/Svag   C-/-
 OL,6, Sn| i terr{ngF9/-         C-/-
 OL,7, Sn| nedfarterF90          C-
 OL,8, Nedfarter \/SF14/9        C-/-
@@ -17,12 +17,12 @@ OL,11, Information  F023-774177  C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFIdre Fj{ll  CKl{ppen
 OL,14,HB           IF            CSki Resort
-OL,15, Temperatur   F-3          CSt{ngt f s{s
-OL,16, V{der/Vind   FDimma/M}ttl.C-/-
-OL,17, Sn| i terr{ngF18/-        C-/-
+OL,15, Temperatur   F-2          CSt{ngt f s{s
+OL,16, V{der/Vind   FSn|/Frisk   C-/-
+OL,17, Sn| i terr{ngF14/-        C-/-
 OL,18, Sn| nedfarterF70          C-
 OL,19, Nedfarter \/SF22/19       C-/-
-OL,20, Liftar \/S   F20/4        C-/-
+OL,20, Liftar \/S   F18/6        C-/-
 OL,21, Snowb/L{ngdspFS/7.8 km    C-/-
 OL,22, Information  F0253-40000  C-
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
@@ -30,12 +30,12 @@ PN,42502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  26/12 14:15
+OL,1,D]GDalarna                  27/12 08:15
 OL,2,HB           IFOrsa        CRomme Alpin
 OL,3,HB           IFGr|nklitt   C
-OL,4, Temperatur   F0           C0
-OL,5, V{der/Vind   FMulet/Lugnt CMulet/Svag
-OL,6, Sn| i terr{ngF23/-        C5/-
+OL,4, Temperatur   F3           C0
+OL,5, V{der/Vind   FRegn/Lugnt  CMulet/M}ttl.
+OL,6, Sn| i terr{ngF15/-        C5/-
 OL,7, Sn| nedfarterF85          C120
 OL,8, Nedfarter \/SF10/14       C34/0
 OL,9, Liftar \/S   F10/4        C14/0
@@ -44,12 +44,12 @@ OL,11, Information  F0250-46212  C0243-795800
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFS{fsen      CSkiStar
 OL,14,HB           IF            CS{len
-OL,15, Temperatur   FSt{ngt f s{sC5
-OL,16, V{der/Vind   F-/-         CRegn/M}ttlig
+OL,15, Temperatur   FSt{ngt f s{sC4
+OL,16, V{der/Vind   F-/-         CRegn/Svag
 OL,17, Sn| i terr{ngF-/-         C22/2
 OL,18, Sn| nedfarterF-           C93
 OL,19, Nedfarter \/SF-/-         C59/42
-OL,20, Liftar \/S   F-/-         C86/6
+OL,20, Liftar \/S   F-/-         C81/11
 OL,21, Snowb/L{ngdspF-/-         CS/4 km
 OL,22, Information  F-           C0771-840000
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
@@ -57,11 +57,11 @@ PN,42503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  26/12 14:15
+OL,1,D]GDalarna                  27/12 08:15
 OL,2,HB           IFSt|ten      C
 OL,3,HB           IFi S{len     C
 OL,4, Temperatur   F2           C
-OL,5, V{der/Vind   FDimma/Lugnt C
+OL,5, V{der/Vind   FDimma/M}ttl.C
 OL,6, Sn| i terr{ngF17/-        C
 OL,7, Sn| nedfarterF60          C
 OL,8, Nedfarter \/SF22/29       C
