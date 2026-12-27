@@ -4,42 +4,42 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,D]GSj|varningar                    1(4)
-OL,2,D]GUppdaterad l|rdag kl. 19.52    C 1/4
+OL,2,D]GUppdaterad l|rdag kl. 21.10    C 1/4
 OL,3,G
 OL,4,FKattegatt
 OL,5,FGul - Kuling 14-17 m/s
 OL,6,G Syd 14-17 m/s. S|ndag morgon v{st.
 OL,7,G S|ndag f|rmiddag avtagande. Natt mot
 OL,8,G m}ndag v{st eller sydv{st 14-17 m/s.
-OL,9,G 26 dec kl. 20.00 - 29 dec kl. 05.00
+OL,9,G 26 dec kl. 22.00 - 29 dec kl. 05.00
 OL,10,
 OL,11,FSydv{stra \stersj|n
 OL,12,FGul - Kuling 14-17 m/s
-OL,13,G Natt mot s|ndag sydv{st eller v{st
-OL,14,G 14-17 m/s.
-OL,15,G 26 dec kl. 20.00 - 29 dec kl. 06.00
-OL,16,
-OL,17,FS|dra \stersj|n
-OL,18,FGul - Kuling 14-17 m/s
-OL,19,G S|ndag morgon sydv{st eller v{st 14-17
-OL,20,G m/s.
-OL,21,G 26 dec kl. 20.00 - 29 dec kl. 05.00
-OL,22,G
+OL,13,G Sydv{st eller v{st 14-17 m/s.
+OL,14,G 26 dec kl. 22.00 - 29 dec kl. 06.00
+OL,15,
+OL,16,FS|dra \stersj|n
+OL,17,FGul - Kuling 14-17 m/s
+OL,18,G S|ndag morgon sydv{st eller v{st 14-17
+OL,19,G m/s.
+OL,20,G 26 dec kl. 22.00 - 29 dec kl. 05.00
+OL,21,G
+OL,22,
 OL,23,D]G V{derindex
 PN,41602
 SC,0002
 PS,8100
 CT,8,T
 OL,1,D]GSj|varningar                    2(4)
-OL,2,D]GUppdaterad l|rdag kl. 19.52    C 2/4
+OL,2,D]GUppdaterad l|rdag kl. 21.10    C 2/4
 OL,3,G
 OL,4,FSyd|stra \stersj|n
 OL,5,FGul - Kuling 14-17 m/s
-OL,6,G Sent natt mot s|ndag syd eller sydv{st
-OL,7,G 14-17 m/s. S|ndag eftermiddag
-OL,8,G avtagande. M}ndag morgon sydv{st eller
-OL,9,G syd 14-17 m/s.
-OL,10,G 26 dec kl. 20.00 - 29 dec kl. 05.00
+OL,6,G S|ndag morgon syd eller sydv{st 14-17
+OL,7,G m/s. S|ndag eftermiddag avtagande.
+OL,8,G M}ndag morgon sydv{st eller syd 14-17
+OL,9,G m/s.
+OL,10,G 26 dec kl. 22.00 - 29 dec kl. 05.00
 OL,11,
 OL,12,FNorra \stersj|n
 OL,13,FGul - Kuling 14-17 m/s
@@ -58,7 +58,7 @@ SC,0003
 PS,8100
 CT,8,T
 OL,1,D]GSj|varningar                    3(4)
-OL,2,D]GUppdaterad l|rdag kl. 19.52    C 3/4
+OL,2,D]GUppdaterad l|rdag kl. 21.10    C 3/4
 OL,3,G
 OL,4,FSk{rg}rdshavet
 OL,5,FGul - Kuling 14-17 m/s
@@ -85,7 +85,7 @@ SC,0004
 PS,8100
 CT,8,T
 OL,1,D]GSj|varningar                    4(4)
-OL,2,D]GUppdaterad l|rdag kl. 19.52    C 4/4
+OL,2,D]GUppdaterad l|rdag kl. 21.10    C 4/4
 OL,3,G
 OL,4,FNorra Bottenhavet
 OL,5,FGul - Kuling 14-17 m/s
@@ -95,9 +95,9 @@ OL,8,G 26 dec kl. 20.00 - 27 dec kl. 17.00
 OL,9,
 OL,10,FNorra Kvarken
 OL,11,FGul - Kuling 14-17 m/s
-OL,12,G Natt mot s|ndag syd 14-17 m/s. S|ndag
-OL,13,G eftermiddag avtagande.
-OL,14,G 26 dec kl. 20.00 - 27 dec kl. 15.00
+OL,12,G Syd 14-17 m/s. S|ndag eftermiddag
+OL,13,G avtagande.
+OL,14,G 26 dec kl. 22.00 - 27 dec kl. 15.00
 OL,15,G
 OL,16,
 OL,17,

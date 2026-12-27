@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY VM U-20 herrar grupp A
 OL,2,G                                 G 1/3
-OL,3,C26/12CSverige   G- Finland
+OL,3,C26/12CSverige   F- Finland     2-5
 OL,4,C27/12GUSA        - Tyskland
 OL,5,GG     Slovakien  -CSverige
 OL,6,C28/12GTyskland   - Finland
@@ -19,11 +19,11 @@ OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Finland    0  0  0  0  0   0-0     0
+OL,17,B 1 Finland    1  1  0  0  0   5-2     3
 OL,18,B 2 Tyskland   0  0  0  0  0   0-0     0
 OL,19,B 3 Slovakien  0  0  0  0  0   0-0     0
-OL,20,B 4 Sverige    0  0  0  0  0   0-0     0
-OL,21,C 5 USA        0  0  0  0  0   0-0     0
+OL,20,B 4 USA        0  0  0  0  0   0-0     0
+OL,21,C 5 Sverige    1  0  1  0  0   2-5     0
 OL,22,G
 OL,23,T]G         Grupp B f|ljer >>>
 PN,37402
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,T]GISHOCKEY VM U-20 herrar grupp B
 OL,2,G                                 G 2/3
 OL,3,C26/12FTjeckien   - Norge       8-3
-OL,4,C27/12GKanada     - Schweiz
+OL,4,C27/12FKanada     - Schweiz     7-3
 OL,5,GG     Lettland   - Tjeckien
 OL,6,C28/12GSchweiz    - Norge
 OL,7,C29/12GKanada     - Lettland
@@ -47,9 +47,9 @@ OL,14,G
 OL,15,G
 OL,16,G
 OL,17,B 1 Tjeckien   1  1  0  0  0   8-3     3
-OL,18,B 2 Kanada     0  0  0  0  0   0-0     0
+OL,18,B 2 Kanada     1  1  0  0  0   7-3     3
 OL,19,B 3 Lettland   0  0  0  0  0   0-0     0
-OL,20,B 4 Schweiz    0  0  0  0  0   0-0     0
+OL,20,B 4 Schweiz    1  0  1  0  0   3-7     0
 OL,21,C 5 Norge      1  0  1  0  0   3-8     0
 OL,22,G
 OL,23,T]G        Slutspel f|ljer >>>

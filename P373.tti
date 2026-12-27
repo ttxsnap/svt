@@ -11,12 +11,12 @@ OL,5,G     FLA Lakers - Philadelp 104-126
 OL,6,C26/12FMinnesota - Oklahoma  107-114
 OL,7,G     FGolden St - Denver    108-116
 OL,8,G     FWashingto - Portland  123-113
-OL,9,G     GAtlanta   - Charlotte
-OL,10,G     GUtah      - Indiana
-OL,11,C27/12GBrooklyn  - New Orlea
-OL,12,G     GOrlando   - Toronto
-OL,13,G     GDallas    - Phoenix
-OL,14,G     GChicago   - Detroit
+OL,9,G     FAtlanta   - Charlotte 107-111
+OL,10,G     FUtah      - Indiana   114-118
+OL,11,C27/12FBrooklyn  - New Orlea 113-110
+OL,12,G     FOrlando   - Toronto    94-84
+OL,13,G     FDallas    - Phoenix   117-109
+OL,14,G     FChicago   - Detroit   106-115
 OL,15,G     GLA Clippe - Memphis
 OL,16,G
 OL,17,G
@@ -36,17 +36,17 @@ OL,3,C            Eastern Conference
 OL,4,B 1 Boston                31 23  8  .742
 OL,5,B 2 Philadelphia          31 20 11  .645
 OL,6,B 3 Miami                 31 20 11  .645
-OL,7,B 4 Atlanta               29 18 11  .621
-OL,8,B 5 Detroit               30 17 13  .567
-OL,9,B 6 Orlando               29 15 14  .517
+OL,7,B 4 Atlanta               30 18 12  .600
+OL,8,B 5 Detroit               31 18 13  .581
+OL,9,B 6 Orlando               30 16 14  .533
 OL,10,C 7 New York              31 15 16  .484
 OL,11,C 8 Cleveland             31 14 17  .452
-OL,12,C 9 Chicago               30 13 17  .433
-OL,13,C10 Indiana               30 13 17  .433
-OL,14,G11 Toronto               30 12 18  .400
-OL,15,G12 Charlotte             29 11 18  .379
-OL,16,G13 Washington            32 12 20  .375
-OL,17,G14 Brooklyn              30 11 19  .367
+OL,12,C 9 Indiana               31 14 17  .452
+OL,13,C10 Chicago               31 13 18  .419
+OL,14,G11 Charlotte             30 12 18  .400
+OL,15,G12 Toronto               31 12 19  .387
+OL,16,G13 Brooklyn              31 12 19  .387
+OL,17,G14 Washington            32 12 20  .375
 OL,18,G15 Milwaukee             32  5 27  .156
 OL,19,G
 OL,20,G
@@ -65,14 +65,14 @@ OL,5,B 2 LA Lakers             31 23  8  .742
 OL,6,B 3 Houston               30 22  8  .733
 OL,7,B 4 Minnesota             32 21 11  .656
 OL,8,B 5 Memphis               32 21 11  .656
-OL,9,B 6 Dallas                29 18 11  .621
+OL,9,B 6 Dallas                30 19 11  .633
 OL,10,C 7 Denver                29 17 12  .586
 OL,11,C 8 Portland              31 17 14  .548
 OL,12,C 9 Oklahoma              31 17 14  .548
-OL,13,C10 Phoenix               30 15 15  .500
-OL,14,G11 Golden State          31 15 16  .484
-OL,15,G12 Utah                  31  8 23  .258
-OL,16,G13 New Orleans           32  8 24  .250
+OL,13,C10 Golden State          31 15 16  .484
+OL,14,G11 Phoenix               31 15 16  .484
+OL,15,G12 Utah                  32  8 24  .250
+OL,16,G13 New Orleans           33  8 25  .242
 OL,17,G14 LA Clippers           29  6 23  .207
 OL,18,G15 Sacramento            29  4 25  .138
 OL,19,G
