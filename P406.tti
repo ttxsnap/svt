@@ -5,25 +5,25 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r G|teborg
 OL,2,
-OL,3,FS|ndagGL{tt regn.
+OL,3,FM}ndagGL{tt molnighet.
 OL,4,G7 grader. V{st 9 m/s.
-OL,5,GSolen upp 08.56. Solen ned 15.30.
+OL,5,GSolen upp 08.56. Solen ned 15.31.
 OL,6,
-OL,7,FM}ndagGL{tt molnighet.
-OL,8,G7 grader. V{st 9 m/s.
-OL,9,GSolen upp 08.56. Solen ned 15.31.
+OL,7,FTisdagGHalvklart.
+OL,8,G6 grader. V{st 8 m/s.
+OL,9,GSolen upp 08.55. Solen ned 15.32.
 OL,10,
-OL,11,FTisdagGHalvklart.
-OL,12,G6 grader. V{st 8 m/s.
-OL,13,GSolen upp 08.55. Solen ned 15.32.
+OL,11,FOnsdagGEnstaka regnskurar.
+OL,12,G6 grader. Sydv{st 5 m/s.
+OL,13,GSolen upp 08.55. Solen ned 15.33.
 OL,14,
-OL,15,FOnsdagGEnstaka regnskurar.
-OL,16,G6 grader. Sydv{st 7 m/s.
-OL,17,GSolen upp 08.55. Solen ned 15.33.
+OL,15,FTorsdagGEnstaka regnskurar.
+OL,16,G4 grader. Syd 5 m/s.
+OL,17,GSolen upp 08.55. Solen ned 15.34.
 OL,18,
-OL,19,FTorsdagGL{tt regn.
-OL,20,G4 grader. Syd 4 m/s.
-OL,21,GSolen upp 08.55. Solen ned 15.34.
+OL,19,FFredagGL{tt regn.
+OL,20,G4 grader. Syd 5 m/s.
+OL,21,GSolen upp 08.55. Solen ned 15.35.
 OL,22,
 OL,23,D]GJ|nk|ping f|ljer automatiskt >>
 PN,40602
@@ -32,25 +32,25 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r J|nk|ping
 OL,2,
-OL,3,FS|ndagGSn|blandat regn.
+OL,3,FM}ndagGSn|blandat regn.
 OL,4,G5 grader. V{st 6 m/s.
-OL,5,GSolen upp 08.47. Solen ned 15.21.
+OL,5,GSolen upp 08.47. Solen ned 15.22.
 OL,6,
-OL,7,FM}ndagGMulet.
-OL,8,G5 grader. V{st 6 m/s.
-OL,9,GSolen upp 08.47. Solen ned 15.22.
+OL,7,FTisdagGMulet.
+OL,8,G4 grader. V{st 7 m/s.
+OL,9,GSolen upp 08.47. Solen ned 15.23.
 OL,10,
-OL,11,FTisdagGMulet.
-OL,12,G4 grader. V{st 8 m/s.
-OL,13,GSolen upp 08.47. Solen ned 15.23.
+OL,11,FOnsdagGL{tt regn.
+OL,12,G4 grader. Syd 5 m/s.
+OL,13,GSolen upp 08.47. Solen ned 15.24.
 OL,14,
-OL,15,FOnsdagGL{tt regn.
-OL,16,G5 grader. Sydv{st 5 m/s.
-OL,17,GSolen upp 08.47. Solen ned 15.24.
+OL,15,FTorsdagGL{tt regn.
+OL,16,G3 grader. Syd 4 m/s.
+OL,17,GSolen upp 08.47. Solen ned 15.25.
 OL,18,
-OL,19,FTorsdagGMulet.
+OL,19,FFredagGMulet.
 OL,20,G2 grader. Syd 4 m/s.
-OL,21,GSolen upp 08.47. Solen ned 15.25.
+OL,21,GSolen upp 08.47. Solen ned 15.26.
 OL,22,
 OL,23,D]GV{xj| f|ljer automatiskt >>
 PN,40603
@@ -59,25 +59,25 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{xj|
 OL,2,
-OL,3,FS|ndagGSn|blandat regn.
+OL,3,FM}ndagGL{tt regn.
 OL,4,G5 grader. V{st 6 m/s.
-OL,5,GSolen upp 08.38. Solen ned 15.25.
+OL,5,GSolen upp 08.38. Solen ned 15.26.
 OL,6,
-OL,7,FM}ndagGMulet.
-OL,8,G6 grader. V{st 6 m/s.
-OL,9,GSolen upp 08.38. Solen ned 15.26.
+OL,7,FTisdagGMulet.
+OL,8,G4 grader. V{st 6 m/s.
+OL,9,GSolen upp 08.38. Solen ned 15.27.
 OL,10,
-OL,11,FTisdagGMulet.
-OL,12,G4 grader. V{st 6 m/s.
-OL,13,GSolen upp 08.38. Solen ned 15.27.
+OL,11,FOnsdagGMulet.
+OL,12,G5 grader. Sydv{st 4 m/s.
+OL,13,GSolen upp 08.38. Solen ned 15.28.
 OL,14,
-OL,15,FOnsdagGL{tt regn.
-OL,16,G5 grader. Sydv{st 5 m/s.
-OL,17,GSolen upp 08.38. Solen ned 15.28.
+OL,15,FTorsdagGL{tt regn.
+OL,16,G3 grader. Sydv{st 3 m/s.
+OL,17,GSolen upp 08.38. Solen ned 15.29.
 OL,18,
-OL,19,FTorsdagGL{tt regn.
-OL,20,G2 grader. Syd 3 m/s.
-OL,21,GSolen upp 08.38. Solen ned 15.29.
+OL,19,FFredagGMulet.
+OL,20,G2 grader. Syd 4 m/s.
+OL,21,GSolen upp 08.37. Solen ned 15.30.
 OL,22,
 OL,23,D]GVimmerby f|ljer automatiskt >>
 PN,40604
@@ -86,25 +86,25 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Vimmerby
 OL,2,
-OL,3,FS|ndagGMulet.
-OL,4,G5 grader. V{st 6 m/s.
-OL,5,GSolen upp 08.40. Solen ned 15.15.
+OL,3,FM}ndagGSn|blandat regn.
+OL,4,G6 grader. V{st 5 m/s.
+OL,5,GSolen upp 08.40. Solen ned 15.16.
 OL,6,
-OL,7,FM}ndagGSn|blandat regn.
-OL,8,G5 grader. V{st 6 m/s.
-OL,9,GSolen upp 08.40. Solen ned 15.16.
+OL,7,FTisdagGEnstaka regnskurar med }ska.
+OL,8,G4 grader. V{st 6 m/s.
+OL,9,GSolen upp 08.40. Solen ned 15.17.
 OL,10,
-OL,11,FTisdagGL{tt molnighet.
-OL,12,G4 grader. V{st 6 m/s.
-OL,13,GSolen upp 08.40. Solen ned 15.17.
+OL,11,FOnsdagGMulet.
+OL,12,G4 grader. Syd 3 m/s.
+OL,13,GSolen upp 08.40. Solen ned 15.18.
 OL,14,
-OL,15,FOnsdagGL{tt regn.
-OL,16,G5 grader. Syd 3 m/s.
-OL,17,GSolen upp 08.40. Solen ned 15.18.
+OL,15,FTorsdagGMulet.
+OL,16,G3 grader. Sydv{st 3 m/s.
+OL,17,GSolen upp 08.39. Solen ned 15.19.
 OL,18,
-OL,19,FTorsdagGEnstaka sn|blandade regnskurar.
-OL,20,G2 grader. Syd 2 m/s.
-OL,21,GSolen upp 08.39. Solen ned 15.19.
+OL,19,FFredagG]ska och regn.
+OL,20,G1 grader. Syd 4 m/s.
+OL,21,GSolen upp 08.39. Solen ned 15.20.
 OL,22,
 OL,23,D]GVisby f|ljer automatiskt >>
 PN,40605
@@ -113,24 +113,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Visby
 OL,2,
-OL,3,FS|ndagGMulet.
-OL,4,G6 grader. V{st 6 m/s.
-OL,5,GSolen upp 08.30. Solen ned 15.05.
+OL,3,FM}ndagGL{tt regn.
+OL,4,G6 grader. V{st 7 m/s.
+OL,5,GSolen upp 08.30. Solen ned 15.06.
 OL,6,
-OL,7,FM}ndagGL{tt regn.
-OL,8,G6 grader. V{st 7 m/s.
-OL,9,GSolen upp 08.30. Solen ned 15.06.
+OL,7,FTisdagGL{tt molnighet.
+OL,8,G5 grader. V{st 8 m/s.
+OL,9,GSolen upp 08.30. Solen ned 15.07.
 OL,10,
-OL,11,FTisdagGL{tt molnighet.
-OL,12,G5 grader. V{st 8 m/s.
-OL,13,GSolen upp 08.30. Solen ned 15.07.
+OL,11,FOnsdagGMulet.
+OL,12,G5 grader. Syd 4 m/s.
+OL,13,GSolen upp 08.30. Solen ned 15.08.
 OL,14,
-OL,15,FOnsdagGMulet.
-OL,16,G6 grader. Syd 7 m/s.
-OL,17,GSolen upp 08.30. Solen ned 15.08.
+OL,15,FTorsdagGL{tt regn.
+OL,16,G5 grader. Sydv{st 5 m/s.
+OL,17,GSolen upp 08.29. Solen ned 15.09.
 OL,18,
-OL,19,FTorsdagGL{tt regn.
-OL,20,G5 grader. Syd 5 m/s.
-OL,21,GSolen upp 08.29. Solen ned 15.09.
+OL,19,FFredagGSn|blandat regn.
+OL,20,G4 grader. Syd 6 m/s.
+OL,21,GSolen upp 08.29. Solen ned 15.11.
 OL,22,
 OL,23,D]GG|teborg f|ljer automatiskt >>

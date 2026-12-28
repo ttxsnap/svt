@@ -5,20 +5,20 @@ PS,8100
 OL,1,T]G           M]LSERVICE test
 OL,2,G
 OL,3,BIshockey NHL
-OL,4,FChicago      - Philadelphia         3-1
-OL,5,C(0-0,0-0,3-1)
-OL,6,FSt Louis     - NY Rangers           2-4
-OL,7,C(0-2,1-1,1-1)
-OL,8,FColumbus     - Edmonton             3-4
-OL,9,C(1-1,0-0,2-2,0-1)
-OL,10,FNew Jersey   - Boston               1-4
-OL,11,C(1-1,0-3,0-0)
-OL,12,FMontreal     - Dallas               3-2
-OL,13,C(1-1,0-1,1-0,1-0)
-OL,14,FNY Islanders - Ottawa               2-1
-OL,15,C(0-1,2-0,0-0)
-OL,16,FAnaheim      - Colorado             4-3
-OL,17,C(1-0,1-2,2-1)
+OL,4,GMinnesota    - Vegas        X - XB20:00
+OL,5,C(X-X,X-X,X-X)
+OL,6,GCarolina     - Tampa Bay    X - XB01:00
+OL,7,C(X-X,X-X,X-X)
+OL,8,GFlorida      - Nashville    X - XB01:00
+OL,9,C(X-X,X-X,X-X)
+OL,10,GBuffalo      - Detroit      X - XB01:00
+OL,11,C(X-X,X-X,X-X)
+OL,12,GWashington   - Edmonton     X - XB01:00
+OL,13,C(X-X,X-X,X-X)
+OL,14,GWinnipeg     - San Jose     X - XB01:00
+OL,15,C(X-X,X-X,X-X)
+OL,16,GVancouver    - Los Angeles  X - XB03:30
+OL,17,C(X-X,X-X,X-X)
 OL,18,G
 OL,19,G
 OL,20,G

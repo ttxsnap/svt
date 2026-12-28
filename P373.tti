@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C26/12FWashingto - Portland  123-113
-OL,4,G     FAtlanta   - Charlotte 107-111
-OL,5,G     FUtah      - Indiana   114-118
-OL,6,C27/12FBrooklyn  - New Orlea 113-110
-OL,7,G     FOrlando   - Toronto    94-84
-OL,8,G     FDallas    - Phoenix   117-109
-OL,9,G     FChicago   - Detroit   106-115
-OL,10,G     FLA Clippe - Memphis   100-122
-OL,11,G     FHouston   - Oklahoma  102-119
-OL,12,C28/12FCleveland - Washingto 123-104
-OL,13,G     FNew York  - Brooklyn  115-106
-OL,14,G     FMiami     - Charlotte 123-129
-OL,15,G     FOrlando   - Milwaukee 113-92
-OL,16,G     FSacrament - Utah      117-122
-OL,17,G     FDetroit   - Portland  104-97
-OL,18,G     FSan Anton - Atlanta   132-96
-OL,19,G     FDenver    - Indiana   125-102
-OL,20,G     FGolden St - Minnesota 105-104
-OL,21,G     GLA Clippe - Philadelp
-OL,22,G     GLA Lakers - Memphis
+OL,3,C27/12FHouston   - Oklahoma  102-119
+OL,4,C28/12FCleveland - Washingto 123-104
+OL,5,G     FNew York  - Brooklyn  115-106
+OL,6,G     FMiami     - Charlotte 123-129
+OL,7,G     FOrlando   - Milwaukee 113-92
+OL,8,G     FSacrament - Utah      117-122
+OL,9,G     FDetroit   - Portland  104-97
+OL,10,G     FSan Anton - Atlanta   132-96
+OL,11,G     FDenver    - Indiana   125-102
+OL,12,G     FGolden St - Minnesota 105-104
+OL,13,G     FLA Clippe - Philadelp 117-119
+OL,14,G     FLA Lakers - Memphis   110-98
+OL,15,C29/12GToronto   - New Orlea
+OL,16,G     GBoston    - Cleveland
+OL,17,G     GPhoenix   - Golden St
+OL,18,G     GDenver    - Minnesota
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
 OL,23,T]GTabell Eastern Conference f|ljer >>>
 PN,37302
 SC,0002
@@ -34,7 +34,7 @@ OL,1,T]GBASKET NBA, Eastern Conference C 2/5
 OL,2,G
 OL,3,C            Eastern Conference
 OL,4,B 1 Boston                31 23  8  .742
-OL,5,B 2 Philadelphia          31 20 11  .645
+OL,5,B 2 Philadelphia          32 21 11  .656
 OL,6,B 3 Miami                 32 20 12  .625
 OL,7,B 4 Detroit               32 19 13  .594
 OL,8,B 5 Atlanta               31 18 13  .581
@@ -61,19 +61,19 @@ OL,1,T]GBASKET NBA, Western Conference C 3/5
 OL,2,G
 OL,3,C            Western Conference
 OL,4,B 1 San Antonio           34 28  6  .824
-OL,5,B 2 LA Lakers             31 23  8  .742
+OL,5,B 2 LA Lakers             32 24  8  .750
 OL,6,B 3 Houston               31 22  9  .710
-OL,7,B 4 Memphis               33 22 11  .667
-OL,8,B 5 Minnesota             32 21 11  .656
+OL,7,B 4 Memphis               34 22 12  .647
+OL,8,B 5 Minnesota             33 21 12  .636
 OL,9,B 6 Dallas                30 19 11  .633
 OL,10,C 7 Denver                30 18 12  .600
 OL,11,C 8 Oklahoma              32 18 14  .563
 OL,12,C 9 Portland              32 17 15  .531
-OL,13,C10 Golden State          31 15 16  .484
+OL,13,C10 Golden State          32 16 16  .500
 OL,14,G11 Phoenix               31 15 16  .484
 OL,15,G12 Utah                  33  9 24  .273
 OL,16,G13 New Orleans           33  8 25  .242
-OL,17,G14 LA Clippers           30  6 24  .200
+OL,17,G14 LA Clippers           31  6 25  .194
 OL,18,G15 Sacramento            30  4 26  .133
 OL,19,G
 OL,20,G

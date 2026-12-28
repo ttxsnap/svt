@@ -3,25 +3,25 @@ PN,37800
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,BHandboll Handbollsligan damer
-OL,3,FYstad        - Helsingbor 23-23C(12-14)
-OL,4,BIshockey SDHL
-OL,5,FLule}        - Skellefte}           3-4
-OL,6,C(1-1,2-2,0-0,0-1)
-OL,7,BIshockey Allsvenskan
-OL,8,FS|dert{lje   - Almtuna              2-4
-OL,9,C(1-2,0-0,1-2)
-OL,10,FV{ster}s     - Oskarshamn           2-5
-OL,11,C(0-3,0-0,2-2)
-OL,12,FNybro        - Visby/Roma           4-5
-OL,13,C(0-0,4-3,0-1,0-1)
-OL,14,FAIK          - Leksand              2-4
-OL,15,C(1-2,0-1,1-1)
-OL,16,FMora         - Karlskoga            6-2
-OL,17,C(2-1,2-1,2-0)
-OL,18,FKalmar       - Vimmerby             2-3
-OL,19,C(0-1,1-0,1-2)
-OL,20,FModo         - \stersund            6-1
-OL,21,C(1-1,2-0,3-0)
+OL,2,G
+OL,3,BIshockey SDHL
+OL,4,GF{rjestad    - SDE          X - XB18:00
+OL,5,C(X-X,X-X,X-X)
+OL,6,GBryn{s       - Modo         X - XB18:00
+OL,7,C(X-X,X-X,X-X)
+OL,8,GHV71         - Fr|lunda     X - XB18:00
+OL,9,C(X-X,X-X,X-X)
+OL,10,G
+OL,11,BIshockey Liiga
+OL,12,GK-Espoo      - Tappara      X - XB16:30
+OL,13,C(X-X,X-X,X-X)
+OL,14,GSaiPa        - Pelicans     X - XB17:30
+OL,15,C(X-X,X-X,X-X)
+OL,16,GJYP Jyv{skyl - IFK Helsingf X - XB17:30
+OL,17,C(X-X,X-X,X-X)
+OL,18,GLukko        - KalPa        X - XB17:30
+OL,19,C(X-X,X-X,X-X)
+OL,20,GKooKoo       - K{rp{t       X - XB17:30
+OL,21,C(X-X,X-X,X-X)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330
