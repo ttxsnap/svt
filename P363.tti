@@ -12,7 +12,7 @@ OL,6,G     FNew Jersey - Boston      1-4
 OL,7,G     FMontreal   - Dallas      3-2C  SD
 OL,8,G     FNY Islande - Ottawa      2-1
 OL,9,G     FAnaheim    - Colorado    4-3
-OL,10,C28/12GMinnesota  - Vegas
+OL,10,C28/12FMinnesota  - Vegas       4-3C  SD
 OL,11,GG     Carolina   - Tampa Bay
 OL,12,GG     Florida    - Nashville
 OL,13,GG     Buffalo    - Detroit
@@ -60,7 +60,7 @@ CT,8,T
 OL,1,T]GISHOCKEY NHL, Western ConferencC 3/3
 OL,2,G
 OL,3,C           Central Division
-OL,4,B 1 Minnesota    40 24  9  7 137-110  55
+OL,4,B 1 Minnesota    41 25  9  7 141-113  57
 OL,5,B 2 Colorado     37 22 10  5 142-106  49
 OL,6,B 3 Nashville    38 20 10  8 123-112  48
 OL,7,G 4 Dallas       37 22 12  3 115-100  47
@@ -71,7 +71,7 @@ OL,11,G 8 Chicago      37 14 21  2  93-139  30
 OL,12,G
 OL,13,C           Pacific Division
 OL,14,B 1 Edmonton     40 28  8  4 145-108  60
-OL,15,B 2 Vegas        39 20  9 10 132-118  50
+OL,15,B 2 Vegas        40 20  9 11 135-122  51
 OL,16,B 3 San Jose     41 20 18  3 121-151  43
 OL,17,G 4 Anaheim      40 19 18  3 144-144  41
 OL,18,G 5 Seattle      36 15 14  7 122-133  37

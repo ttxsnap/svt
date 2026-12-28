@@ -4,26 +4,26 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 1/7
-OL,3,BIshockey NHL
-OL,4,FAnaheim         - Colorado          4-3
-OL,5,C(1-0,1-2,2-1)
-OL,6,G
-OL,7,CF|rsta:G1-0 4/5 (2.55) Mikael Granlund
-OL,8,CAndra:G1-1 (20.24) Nathan MacKinnon (
-OL,9,GMakar/Necas), 2-1 (21.17) Tristan Lunea
-OL,10,G(Gauthier/Carlsson), 2-2 4/5 (37.33)
-OL,11,GBrock Nelson (Burns)
-OL,12,CTredje:G3-2 (41.13) Leo Carlsson (
-OL,13,GMintyukov/Helleson), 4-2 (56.19) Cutter
-OL,14,GGauthier (Carlsson/Solberg), 4-3
-OL,15,G(59.34) Nathan MacKinnon (Landeskog/
-OL,16,GNelson)
-OL,17,G
-OL,18,CSkott:G25-38 (11-12,8-15,6-11)
-OL,19,CUtv,GANA: 3x2 COL: 3x2
-OL,20,CDomare:GTom Chmielewski,Liam Maaskant
-OL,21,CPublik:G17174
+OL,2,BIshockey NHL                     G 1/8
+OL,3,FMinnesota       - Vegas             4-3
+OL,4,C(1-0,2-1,0-2,1-0)
+OL,5,CF|rsta:G1-0 4/5 (12.53) Marcus Foligno
+OL,6,GYurov/Kiersted)
+OL,7,CAndra:G2-0 (27.05) Rieger Lorenz (
+OL,8,GHartman/Kiersted), 2-1 5/4 (33.28) Mark
+OL,9,GStone (Eichel/Marner), 3-1 5/4
+OL,10,G(38.04) Maxim Shabanov (Kaprizov/Boldy)
+OL,11,CTredje:G3-2 (46.55) William Karlsson (
+OL,12,GTheodore/Stone), 3-3 (56.20) Braeden
+OL,13,GBowman (Lavoie/Hertl)
+OL,14,CFj{rde:G4-3 (60.31) Matthew Boldy (
+OL,15,GHughes/Kaprizov)
+OL,16,CSkott:G28-20 (9-5,12-3,6-12,1-0)
+OL,17,CUtv,GMIN: 2x2 VGK: 2x2
+OL,18,CDomare:GBrandon Blandina,Francis Charro
+OL,19,CPublik:G
+OL,20,G
+OL,21,G
 OL,22,G
 OL,23,T]G
 PN,32802
@@ -31,25 +31,25 @@ SC,0002
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 2/7
-OL,3,BIshockey NHL
-OL,4,FNew Jersey      - Boston            1-4
-OL,5,C(1-1,0-3,0-0)
-OL,6,G
-OL,7,CF|rsta:G0-1 (3.50) Fraser Minten (Hagen
-OL,8,G), 1-1 5/4 (16.14) Dougie Hamilton (
-OL,9,GGritsyuk/Evangelista)
-OL,10,CAndra:G1-2 (26.38) Marat Khusnutdinov (
-OL,11,GPoitras), 1-3 (31.27) Matthew Poitras (
-OL,12,GPeterka/Khusnutdinov), 1-4 5/4
-OL,13,G(39.31) David Pastrnak (Zacha/McAvoy)
-OL,14,CTredje:G
-OL,15,G
-OL,16,CSkott:G33-16 (12-7,10-5,11-4)
-OL,17,CUtv,GNJD: 2x5 3x2 1x10 BOS: 5x2 2x5
-OL,18,CDomare:GMichael Markovic,Kelly Sutherla
-OL,19,CPublik:G16707
-OL,20,G
+OL,2,BIshockey NHL                     G 2/8
+OL,3,FAnaheim         - Colorado          4-3
+OL,4,C(1-0,1-2,2-1)
+OL,5,G
+OL,6,CF|rsta:G1-0 4/5 (2.55) Mikael Granlund
+OL,7,CAndra:G1-1 (20.24) Nathan MacKinnon (
+OL,8,GMakar/Necas), 2-1 (21.17) Tristan Lunea
+OL,9,G(Gauthier/Carlsson), 2-2 4/5 (37.33)
+OL,10,GBrock Nelson (Burns)
+OL,11,CTredje:G3-2 (41.13) Leo Carlsson (
+OL,12,GMintyukov/Helleson), 4-2 (56.19) Cutter
+OL,13,GGauthier (Carlsson/Solberg), 4-3
+OL,14,G(59.34) Nathan MacKinnon (Landeskog/
+OL,15,GNelson)
+OL,16,G
+OL,17,CSkott:G25-38 (11-12,8-15,6-11)
+OL,18,CUtv,GANA: 3x2 COL: 3x2
+OL,19,CDomare:GTom Chmielewski,Liam Maaskant
+OL,20,CPublik:G17174
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -58,25 +58,25 @@ SC,0003
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 3/7
-OL,3,BIshockey NHL
-OL,4,FMontreal        - Dallas            3-2
-OL,5,C(1-1,0-1,1-0,1-0)
-OL,6,G
-OL,7,CF|rsta:G0-1 (5.28) Wyatt Johnston (Stee
-OL,8,G/Capobianco), 1-1 (7.23) Mike Matheson
-OL,9,G(Caufield/Bolduc)
-OL,10,CAndra:G1-2 (29.16) Wyatt Johnston (
-OL,11,GCapobianco/Steel)
-OL,12,CTredje:G2-2 (46.02) Josh Anderson (
-OL,13,GDanault/Carrier)
-OL,14,CFj{rde:G3-2 (64.51) Zachary Bolduc (
-OL,15,GHutson/Kapanen)
-OL,16,G
-OL,17,CSkott:G31-19 (9-6,4-7,14-4,4-2)
-OL,18,CUtv,GMTL: 1x5 1x2 DAL: 4x2 1x5
-OL,19,CDomare:GEric Furlatt,Graedy Hamilton
-OL,20,CPublik:G20962
+OL,2,BIshockey NHL                     G 3/8
+OL,3,FNew Jersey      - Boston            1-4
+OL,4,C(1-1,0-3,0-0)
+OL,5,G
+OL,6,CF|rsta:G0-1 (3.50) Fraser Minten (Hagen
+OL,7,G), 1-1 5/4 (16.14) Dougie Hamilton (
+OL,8,GGritsyuk/Evangelista)
+OL,9,CAndra:G1-2 (26.38) Marat Khusnutdinov (
+OL,10,GPoitras), 1-3 (31.27) Matthew Poitras (
+OL,11,GPeterka/Khusnutdinov), 1-4 5/4
+OL,12,G(39.31) David Pastrnak (Zacha/McAvoy)
+OL,13,CTredje:G
+OL,14,G
+OL,15,CSkott:G34-16 (12-7,10-5,11-4)
+OL,16,CUtv,GNJD: 2x5 3x2 1x10 BOS: 5x2 2x5
+OL,17,CDomare:GMichael Markovic,Kelly Sutherla
+OL,18,CPublik:G16707
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -85,24 +85,24 @@ SC,0004
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 4/7
-OL,3,BIshockey NHL
-OL,4,FNY Islanders    - Ottawa            2-1
-OL,5,C(0-1,2-0,0-0)
-OL,6,G
-OL,7,CF|rsta:G0-1 (6.35) Andre Burakovsky (
-OL,8,GPinto/Batherson)
-OL,9,CAndra:G1-1 (21.25) Quinn Finley (Pageau
-OL,10,GKessel), 2-1 (28.57) Kyle Maclean (
-OL,11,GCizikas)
-OL,12,CTredje:G
-OL,13,G
-OL,14,CSkott:G28-31 (6-12,11-8,11-11)
-OL,15,CUtv,GNYI: 3x2 OTT: 4x2
-OL,16,CDomare:GFrancois St-Laurent,Mitch Dunni
-OL,17,CPublik:G17345
-OL,18,G
-OL,19,G
+OL,2,BIshockey NHL                     G 4/8
+OL,3,FMontreal        - Dallas            3-2
+OL,4,C(1-1,0-1,1-0,1-0)
+OL,5,G
+OL,6,CF|rsta:G0-1 (5.28) Wyatt Johnston (Stee
+OL,7,G/Capobianco), 1-1 (7.23) Mike Matheson
+OL,8,G(Caufield/Bolduc)
+OL,9,CAndra:G1-2 (29.16) Wyatt Johnston (
+OL,10,GCapobianco/Steel)
+OL,11,CTredje:G2-2 (46.02) Josh Anderson (
+OL,12,GDanault/Carrier)
+OL,13,CFj{rde:G3-2 (64.51) Zachary Bolduc (
+OL,14,GHutson/Kapanen)
+OL,15,G
+OL,16,CSkott:G31-18 (9-6,4-7,14-4,4-2)
+OL,17,CUtv,GMTL: 1x5 1x2 DAL: 4x2 1x5
+OL,18,CDomare:GEric Furlatt,Graedy Hamilton
+OL,19,CPublik:G20962
 OL,20,G
 OL,21,G
 OL,22,G
@@ -112,7 +112,34 @@ SC,0005
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 5/7
+OL,2,BIshockey NHL                     G 5/8
+OL,3,FNY Islanders    - Ottawa            2-1
+OL,4,C(0-1,2-0,0-0)
+OL,5,G
+OL,6,CF|rsta:G0-1 (6.35) Andre Burakovsky (
+OL,7,GPinto/Batherson)
+OL,8,CAndra:G1-1 (21.25) Quinn Finley (Pageau
+OL,9,GKessel), 2-1 (28.57) Kyle Maclean (
+OL,10,GCizikas)
+OL,11,CTredje:G
+OL,12,G
+OL,13,CSkott:G28-31 (6-12,11-8,11-11)
+OL,14,CUtv,GNYI: 3x2 OTT: 4x2
+OL,15,CDomare:GFrancois St-Laurent,Mitch Dunni
+OL,16,CPublik:G17345
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32806
+SC,0006
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,BIshockey NHL                     G 6/8
 OL,3,FColumbus        - Edmonton          3-4
 OL,4,C(1-1,0-0,2-2,0-1)
 OL,5,CF|rsta:G0-1 (0.26) Vasili Podkolzin (
@@ -134,12 +161,12 @@ OL,20,CPublik:G17770
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32806
-SC,0006
+PN,32807
+SC,0007
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 6/7
+OL,2,BIshockey NHL                     G 7/8
 OL,3,FSt Louis        - NY Rangers        2-4
 OL,4,C(0-2,1-1,1-1)
 OL,5,G
@@ -161,12 +188,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32807
-SC,0007
+PN,32808
+SC,0008
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 7/7
+OL,2,BIshockey NHL                     G 8/8
 OL,3,FChicago         - Philadelphia      3-1
 OL,4,C(0-0,0-0,3-1)
 OL,5,G

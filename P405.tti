@@ -6,7 +6,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Malm|
 OL,2,                                  G 1/6
 OL,3,FM}ndagGL{tt molnighet.
-OL,4,G7 grader. V{st 10 m/s.
+OL,4,G6 grader. V{st 6 m/s.
 OL,5,GSolen upp 08.37. Solen ned 15.42.
 OL,6,
 OL,7,FTisdagGEnstaka regnskurar.
@@ -17,11 +17,11 @@ OL,11,FOnsdagGL{tt regn.
 OL,12,G6 grader. Sydv{st 6 m/s.
 OL,13,GSolen upp 08.36. Solen ned 15.44.
 OL,14,
-OL,15,FTorsdagGHalvklart.
-OL,16,G4 grader. Sydv{st 6 m/s.
+OL,15,FTorsdagGMulet.
+OL,16,G5 grader. Sydv{st 6 m/s.
 OL,17,GSolen upp 08.36. Solen ned 15.45.
 OL,18,
-OL,19,FFredagGHalvklart.
+OL,19,FFredagGL{tt regn.
 OL,20,G4 grader. Sydv{st 8 m/s.
 OL,21,GSolen upp 08.36. Solen ned 15.46.
 OL,22,
@@ -33,23 +33,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Halmstad
 OL,2,                                  G 2/6
 OL,3,FM}ndagGL{tt molnighet.
-OL,4,G7 grader. V{st 12 m/s.
+OL,4,G6 grader. V{st 8 m/s.
 OL,5,GSolen upp 08.44. Solen ned 15.35.
 OL,6,
-OL,7,FTisdagGL{tt regn.
-OL,8,G6 grader. V{st 8 m/s.
+OL,7,FTisdagGEnstaka regnskurar.
+OL,8,G6 grader. V{st 9 m/s.
 OL,9,GSolen upp 08.44. Solen ned 15.36.
 OL,10,
-OL,11,FOnsdagGEnstaka regnskurar.
-OL,12,G6 grader. Sydv{st 8 m/s.
+OL,11,FOnsdagGL{tt regn.
+OL,12,G6 grader. Sydv{st 7 m/s.
 OL,13,GSolen upp 08.44. Solen ned 15.37.
 OL,14,
-OL,15,FTorsdagGL{tt regn.
-OL,16,G5 grader. Syd 8 m/s.
+OL,15,FTorsdagGEnstaka regnskurar.
+OL,16,G5 grader. Sydv{st 8 m/s.
 OL,17,GSolen upp 08.44. Solen ned 15.38.
 OL,18,
 OL,19,FFredagGL{tt regn.
-OL,20,G4 grader. Syd 9 m/s.
+OL,20,G4 grader. Sydv{st 10 m/s.
 OL,21,GSolen upp 08.44. Solen ned 15.39.
 OL,22,
 OL,23,D]GMarkaryd f|ljer automatiskt >>
@@ -59,24 +59,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Markaryd
 OL,2,                                  G 3/6
-OL,3,FM}ndagGEnstaka regnskurar.
-OL,4,G5 grader. V{st 7 m/s.
+OL,3,FM}ndagGMulet.
+OL,4,G3 grader. V{st 6 m/s.
 OL,5,GSolen upp 08.40. Solen ned 15.33.
 OL,6,
-OL,7,FTisdagGL{tt regn.
+OL,7,FTisdagGSn|blandat regn.
 OL,8,G4 grader. V{st 6 m/s.
 OL,9,GSolen upp 08.40. Solen ned 15.34.
 OL,10,
-OL,11,FOnsdagGL{tt regn.
+OL,11,FOnsdagGMulet.
 OL,12,G5 grader. Sydv{st 4 m/s.
 OL,13,GSolen upp 08.40. Solen ned 15.36.
 OL,14,
 OL,15,FTorsdagGMulet.
-OL,16,G3 grader. Syd 4 m/s.
+OL,16,G3 grader. Sydv{st 4 m/s.
 OL,17,GSolen upp 08.40. Solen ned 15.37.
 OL,18,
-OL,19,FFredagGMulet.
-OL,20,G2 grader. Syd 4 m/s.
+OL,19,FFredagGSn|blandat regn.
+OL,20,G3 grader. Sydv{st 5 m/s.
 OL,21,GSolen upp 08.39. Solen ned 15.38.
 OL,22,
 OL,23,D]GKristianstad f|ljer automatiskt >>
@@ -86,24 +86,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kristianstad
 OL,2,                                  G 4/6
-OL,3,FM}ndagGHalvklart.
-OL,4,G6 grader. V{st 7 m/s.
+OL,3,FM}ndagGMulet.
+OL,4,G4 grader. V{st 7 m/s.
 OL,5,GSolen upp 08.35. Solen ned 15.34.
 OL,6,
 OL,7,FTisdagGHalvklart.
 OL,8,G5 grader. V{st 7 m/s.
 OL,9,GSolen upp 08.35. Solen ned 15.35.
 OL,10,
-OL,11,FOnsdagGL{tt regn.
+OL,11,FOnsdagGMulet.
 OL,12,G7 grader. Sydv{st 4 m/s.
 OL,13,GSolen upp 08.35. Solen ned 15.36.
 OL,14,
 OL,15,FTorsdagGMulet.
-OL,16,G3 grader. Sydv{st 3 m/s.
+OL,16,G5 grader. Sydv{st 4 m/s.
 OL,17,GSolen upp 08.35. Solen ned 15.37.
 OL,18,
-OL,19,FFredagGHalvklart.
-OL,20,G3 grader. Syd 4 m/s.
+OL,19,FFredagGMulet.
+OL,20,G4 grader. Sydv{st 5 m/s.
 OL,21,GSolen upp 08.34. Solen ned 15.39.
 OL,22,
 OL,23,D]GKarlshamn f|ljer automatiskt >>
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Karlshamn
 OL,2,                                  G 5/6
 OL,3,FM}ndagGHalvklart.
-OL,4,G6 grader. V{st 10 m/s.
+OL,4,G5 grader. V{st 8 m/s.
 OL,5,GSolen upp 08.33. Solen ned 15.30.
 OL,6,
-OL,7,FTisdagGHalvklart.
+OL,7,FTisdagGL{tt molnighet.
 OL,8,G6 grader. V{st 8 m/s.
 OL,9,GSolen upp 08.33. Solen ned 15.31.
 OL,10,
-OL,11,FOnsdagGL{tt regn.
-OL,12,G6 grader. Sydv{st 6 m/s.
+OL,11,FOnsdagGMulet.
+OL,12,G7 grader. Sydv{st 6 m/s.
 OL,13,GSolen upp 08.33. Solen ned 15.32.
 OL,14,
-OL,15,FTorsdagGL{tt regn.
+OL,15,FTorsdagGMulet.
 OL,16,G5 grader. Sydv{st 6 m/s.
 OL,17,GSolen upp 08.33. Solen ned 15.34.
 OL,18,
-OL,19,FFredagGL{tt molnighet.
-OL,20,G4 grader. Sydv{st 8 m/s.
+OL,19,FFredagGEnstaka regnskurar.
+OL,20,G5 grader. Sydv{st 9 m/s.
 OL,21,GSolen upp 08.32. Solen ned 15.35.
 OL,22,
 OL,23,D]GKalmar f|ljer automatiskt >>
@@ -140,11 +140,11 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kalmar
 OL,2,                                  G 6/6
-OL,3,FM}ndagGHalvklart.
-OL,4,G7 grader. V{st 6 m/s.
+OL,3,FM}ndagGL{tt molnighet.
+OL,4,G5 grader. V{st 7 m/s.
 OL,5,GSolen upp 08.30. Solen ned 15.21.
 OL,6,
-OL,7,FTisdagGHalvklart.
+OL,7,FTisdagGMulet.
 OL,8,G6 grader. V{st 7 m/s.
 OL,9,GSolen upp 08.30. Solen ned 15.22.
 OL,10,
@@ -152,12 +152,12 @@ OL,11,FOnsdagGMulet.
 OL,12,G6 grader. Syd 4 m/s.
 OL,13,GSolen upp 08.30. Solen ned 15.23.
 OL,14,
-OL,15,FTorsdagGL{tt regn.
-OL,16,G4 grader. Sydv{st 4 m/s.
+OL,15,FTorsdagGMulet.
+OL,16,G5 grader. Sydv{st 4 m/s.
 OL,17,GSolen upp 08.30. Solen ned 15.24.
 OL,18,
 OL,19,FFredagGMulet.
-OL,20,G4 grader. Sydv{st 6 m/s.
+OL,20,G4 grader. Sydv{st 7 m/s.
 OL,21,GSolen upp 08.30. Solen ned 15.25.
 OL,22,
 OL,23,D]GMalm| f|ljer automatiskt >>
