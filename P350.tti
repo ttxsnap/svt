@@ -283,14 +283,14 @@ OL,7,G     FEspanyol    - Sevilla       2-0
 OL,8,G     FTenerife    - Eibar         0-0
 OL,9,G     FLogrono     - Deportivo     2-2
 OL,10,C16/12FTenerife    - Alaves        1-0
-OL,11,C10/1 GReal Madrid - Logrono
-OL,12,G     GMadrid CFF  - Sociedad
-OL,13,G     GBilbao      - Deportivo
-OL,14,G     GSevilla     - Valencia
-OL,15,G     GBadalona    - Alaves
-OL,16,G     GGranada     - Tenerife
-OL,17,G     GAt Madrid   - Espanyol
-OL,18,G     GEibar       - Barcelona
+OL,11,C8/1  GReal Madrid - Logrono
+OL,12,C9/1  GBadalona    - Alaves
+OL,13,G     GEibar       - Barcelona
+OL,14,G     GMadrid CFF  - Sociedad
+OL,15,G     GAt Madrid   - Espanyol
+OL,16,C10/1 GBilbao      - Deportivo
+OL,17,G     GSevilla     - Valencia
+OL,18,G     GGranada     - Tenerife
 OL,19,G
 OL,20,G
 OL,21,G

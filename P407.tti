@@ -10,19 +10,19 @@ OL,4,G8 grader. V{st 9 m/s.
 OL,5,GSolen upp 09.09. Solen ned 15.24.
 OL,6,
 OL,7,FTisdagGHalvklart.
-OL,8,G7 grader. V{st 8 m/s.
+OL,8,G7 grader. V{st 7 m/s.
 OL,9,GSolen upp 09.09. Solen ned 15.25.
 OL,10,
 OL,11,FOnsdagGEnstaka regnskurar.
-OL,12,G6 grader. Syd 4 m/s.
+OL,12,G7 grader. Sydv{st 6 m/s.
 OL,13,GSolen upp 09.08. Solen ned 15.26.
 OL,14,
 OL,15,FTorsdagGL{tt regn.
-OL,16,G4 grader. Syd 3 m/s.
+OL,16,G4 grader. Syd 5 m/s.
 OL,17,GSolen upp 09.08. Solen ned 15.28.
 OL,18,
-OL,19,FFredagG]ska och regn.
-OL,20,G3 grader. Sydost 7 m/s.
+OL,19,FFredagGL{tt regn.
+OL,20,G2 grader. Ost 4 m/s.
 OL,21,GSolen upp 09.08. Solen ned 15.29.
 OL,22,
 OL,23,D]GV{nersborg f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{nersborg
 OL,2,                                  G 2/5
-OL,3,FM}ndagGEnstaka regnskurar.
+OL,3,FM}ndagGL{tt molnighet.
 OL,4,G6 grader. V{st 7 m/s.
 OL,5,GSolen upp 08.59. Solen ned 15.24.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Sk|vde
 OL,2,                                  G 3/5
-OL,3,FM}ndagGSn|blandat regn.
+OL,3,FM}ndagGHalvklart.
 OL,4,G4 grader. V{st 5 m/s.
 OL,5,GSolen upp 08.53. Solen ned 15.18.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Motala
 OL,2,                                  G 4/5
-OL,3,FM}ndagGSn|blandat regn.
+OL,3,FM}ndagGHalvklart.
 OL,4,G4 grader. V{st 5 m/s.
 OL,5,GSolen upp 08.50. Solen ned 15.12.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Norrk|ping
 OL,2,                                  G 5/5
-OL,3,FM}ndagGL{tt regn.
+OL,3,FM}ndagGEnstaka regnskurar.
 OL,4,G4 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.46. Solen ned 15.07.
 OL,6,

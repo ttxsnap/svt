@@ -3,53 +3,53 @@ PN,41501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 04.53       1(4)
-OL,2,D]GUtsikter till tisdag morgon    C 1/4
+OL,1,D]GSj|v{der m}ndag kl. 15.47       1(3)
+OL,2,D]GUtsikter till tisdag kv{ll     C 1/3
 OL,3,G
 OL,4,FV{der|versikt
-OL,5,G Ett omfattande l}gtrycksomr}de
-OL,6,G str{cker sig fr}n Island in mot norra
-OL,7,G Skandinavien. Ett frontsystem r|r sig
-OL,8,G i dag |sterut |ver s|dra Sveriges
-OL,9,G farvatten.
-OL,10,
-OL,11,FTyska bukten, Fiskebankarna och Syd
-OL,12,FUtsira
-OL,13,G V{st eller nordv{st 13 -kuling 18.
+OL,5,G Ett omfattande l}gtrycksomr}de t{cker
+OL,6,G nordligaste Europa. Ett frontsystem
+OL,7,G r|r sig |sterut |ver \stersj|n och
+OL,8,G forts{tter inatt |ver Finska Viken.
+OL,9,
+OL,10,FTyska bukten, Fiskebankarna och Syd
+OL,11,FUtsira
+OL,12,G V{st eller nordv{st kuling 14-20.
+OL,13,G Inatt avtagande, imorgon 12-kuling 17.
 OL,14,G Skurar med m}ttlig sikt.
 OL,15,
 OL,16,FSkagerrak och Kattegatt
-OL,17,G Omkring v{st 12-kuling 17, p} v{stra
-OL,18,G Skagerrak upp till kuling 20. God
-OL,19,G sikt, men skurar.
-OL,20,G
-OL,21,
+OL,17,G V{st eller nordv{st kuling 14-20.
+OL,18,G Inatt avtagande, imorgon f|rmiddag
+OL,19,G till 10-kuling 15. Mest god sikt men
+OL,20,G skurar.
+OL,21,G
 OL,22,
 OL,23,D]G V{derindex 400
 PN,41502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 04.53       2(4)
-OL,2,D]GUtsikter till tisdag morgon    C 2/4
+OL,1,D]GSj|v{der m}ndag kl. 15.47       2(3)
+OL,2,D]GUtsikter till tisdag kv{ll     C 2/3
 OL,3,G
 OL,4,FV{nern
-OL,5,G Syd 4-9. I eftermiddag v{st eller
-OL,6,G sydv{st, |kande till 7-12. Regn med
-OL,7,G m}ttlig sikt f|ljs i eftermiddag av
-OL,8,G god sikt.
-OL,9,
-OL,10,F\resund, B{lten och Sydv{stra \stersj|n
-OL,11,G Omkring v{st 8-13, p} sydv{stra
-OL,12,G \stersj|n tidvis kuling 15. Skurar med
-OL,13,G m}ttlig sikt, i |vrigt god sikt.
-OL,14,
-OL,15,FS|dra \stersj|n och Syd|stra \stersj|n
-OL,16,G Sydv{st 10-kuling 15. I eftermiddag
-OL,17,G v{st 12-kuling 17. Tidvis regn med
-OL,18,G m}ttlig sikt.
-OL,19,G
-OL,20,
+OL,5,G V{st 8-13. God sikt.
+OL,6,
+OL,7,F\resund, B{lten och Sydv{stra \stersj|n
+OL,8,G Omkring v{st 10 - tidvis kuling 15.
+OL,9,G Mest god sikt men skurar.
+OL,10,
+OL,11,FS|dra \stersj|n och Syd|stra \stersj|n
+OL,12,G V{st 12-kuling 17. Inatt tillf{lligt
+OL,13,G n}got |kande. Tidvis regn eller skurar
+OL,14,G med m}ttlig sikt.
+OL,15,
+OL,16,FMellersta \stersj|n och Norra \stersj|n
+OL,17,G Syd eller sydv{st 10-kuling 15, inatt
+OL,18,G v{st. Tidvis regn med m}ttlig sikt. I
+OL,19,G natt god sikt.
+OL,20,G
 OL,21,
 OL,22,
 OL,23,D]G V{derindex 400
@@ -57,53 +57,26 @@ PN,41503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 04.53       3(4)
-OL,2,D]GUtsikter till tisdag morgon    C 3/4
+OL,1,D]GSj|v{der m}ndag kl. 15.47       3(3)
+OL,2,D]GUtsikter till tisdag kv{ll     C 3/3
 OL,3,G
-OL,4,FMellersta \stersj|n och Norra \stersj|n
-OL,5,G Syd eller sydv{st 8-13. Ikv{ll
-OL,6,G vridande till v{st, tillf{lligt n}got
-OL,7,G avtagande. I natt |kande till
-OL,8,G 10-kuling 15. Tidvis regn med m}ttlig
-OL,9,G sikt. I natt god sikt.
-OL,10,
-OL,11,FRigabukten och Finska viken
-OL,12,G Omkring syd 8-13. Tidvis regn med
-OL,13,G m}ttlig sikt.
-OL,14,G
+OL,4,FRigabukten och Finska viken
+OL,5,G Syd 8-13, imorgon sydv{st. Tidvis regn
+OL,6,G med m}ttlig sikt.
+OL,7,
+OL,8,F]lands hav, Sk{rg}rdshavet, S|dra
+OL,9,FBottenhavet och Norra Bottenhavet
+OL,10,G Syd eller sydv{st 7-12. I natt 4-9 och
+OL,11,G med b|rjan i de v{stra farvattnen
+OL,12,G vridande till v{st eller nordv{st.
+OL,13,G Tidvis regn med m}ttlig eller lokalt
+OL,14,G d}lig sikt
 OL,15,
-OL,16,
-OL,17,
-OL,18,
-OL,19,
-OL,20,
-OL,21,
-OL,22,
-OL,23,D]G V{derindex 400
-PN,41504
-SC,0004
-PS,8100
-CT,8,T
-OL,1,D]GSj|v{der m}ndag kl. 04.53       4(4)
-OL,2,D]GUtsikter till tisdag morgon    C 4/4
-OL,3,G
-OL,4,F]lands hav, Sk{rg}rdshavet, S|dra
-OL,5,FBottenhavet, Norra Bottenhavet och
-OL,6,FNorra Kvarken
-OL,7,G Syd eller sydv{st 7-11. I  natt 4-9
-OL,8,G och i de v{stra farvattnen vridande
-OL,9,G till v{st eller nordv{st. Tidvis regn
-OL,10,G med m}ttlig till lokalt d}lig sikt.
-OL,11,
-OL,12,FBottenviken
-OL,13,G Syd eller sydv{st 8-13. I eftermiddag
-OL,14,G n}got avtagande. Fr}n i eftermiddag
-OL,15,G regn eller sn|fall med m}ttlig till
-OL,16,G d}lig sikt.
-OL,17,G
-OL,18,
-OL,19,
-OL,20,
+OL,16,FNorra Kvarken och Bottenviken
+OL,17,G Syd 7-12. Inatt 4-9, imorgon v{xlande
+OL,18,G 2-7. Tidvis regn eller sn|fall med
+OL,19,G m}ttlig till d}lig sikt.
+OL,20,G
 OL,21,
 OL,22,
 OL,23,D]G V{derindex 400
