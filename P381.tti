@@ -1,23 +1,51 @@
 DE,SVT1 HD
-PN,38100
-SC,0000
+PN,38101
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
-OL,3,BIshockey VM U-20 grupp A          02:30
-OL,4,GTyskland        - Finland         X - X
-OL,5,C(X-X,X-X,X-X)
-OL,6,G
-OL,7,BIshockey VM U-20 grupp B
-OL,8,FLettland         - Tjeckien         1-4
-OL,9,C(0-1,0-1,1-2)
-OL,10,CLisovskis 57.20    Lev 14.48
-OL,11,C                   Macek 28.04
-OL,12,C                   Tomek 49.57
-OL,13,C                   Nestrasil 59.48
+OL,3,BIshockey VM U-20 grupp A
+OL,4,FTyskland         - Finland          2-5
+OL,5,C(1-2,1-2,0-1)
+OL,6,CWillhoeft 5.40     Ruotsalainen 3.11
+OL,7,CKrestan 37.08      Hemming 10.13
+OL,8,C                   Hemming 26.20
+OL,9,C                   Uronen 32.32
+OL,10,C                   Uronen 47.23
+OL,11,G
+OL,12,BIshockey VM U-20 grupp B
+OL,13,FLettland         - Tjeckien         1-4
+OL,14,C(0-1,0-1,1-2)
+OL,15,CLisovskis 57.20    Lev 14.48
+OL,16,C                   Macek 28.04
+OL,17,C                   Tomek 49.57
+OL,18,C                   Nestrasil 59.48
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,38102
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BIshockey VM U-20 grupp B
+OL,4,FSchweiz          - Norge            3-2
+OL,5,C(0-0,1-1,1-1,1-0)
+OL,6,CLehmann 26.01      Hansson 39.03
+OL,7,CSauthier 50.39     Hansson 43.22
+OL,8,CBissig 64.47
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
 OL,14,G
-OL,15,GSchweiz      - Norge        X - XB00:00
-OL,16,C(X-X,X-X,X-X)
+OL,15,G
+OL,16,G
 OL,17,G
 OL,18,G
 OL,19,G

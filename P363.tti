@@ -16,13 +16,13 @@ OL,10,G     FWashington - Columbus    6-4
 OL,11,G     FSan Jose   - Vegas       4-3C STR
 OL,12,G     FLos Angele - Utah        4-0
 OL,13,G     FCalgary    - Vancouver   2-1
-OL,14,C27/12GChicago    - Philadelph
-OL,15,GG     St Louis   - NY Rangers
-OL,16,GG     Columbus   - Edmonton
-OL,17,GG     New Jersey - Boston
-OL,18,GG     Montreal   - Dallas
-OL,19,GG     NY Islande - Ottawa
-OL,20,GG     Anaheim    - Colorado
+OL,14,C27/12FChicago    - Philadelph  3-1
+OL,15,G     FSt Louis   - NY Rangers  2-4
+OL,16,G     FColumbus   - Edmonton    3-4C  SD
+OL,17,G     FNew Jersey - Boston      1-4
+OL,18,G     FMontreal   - Dallas      3-2C  SD
+OL,19,G     FNY Islande - Ottawa      2-1
+OL,20,G     FAnaheim    - Colorado    4-3
 OL,21,G
 OL,22,G
 OL,23,T]GTabell Eastern Conference f|ljer >>>
@@ -33,23 +33,23 @@ CT,8,T
 OL,1,T]GISHOCKEY NHL, Eastern ConferencC 2/3
 OL,2,G
 OL,3,C           Atlantic Division
-OL,4,B 1 Ottawa       38 23 10  5 122-104  51
+OL,4,B 1 Ottawa       39 23 11  5 123-106  51
 OL,5,B 2 Florida      38 22 11  5 128-110  49
-OL,6,B 3 Montreal     39 19 12  8 114-117  46
+OL,6,B 3 Montreal     40 20 12  8 117-119  48
 OL,7,G 4 Tampa Bay    38 20 13  5 116-115  45
 OL,8,G 5 Buffalo      38 20 13  5 126-122  45
-OL,9,G 6 Boston       38 20 17  1 128-121  41
+OL,9,G 6 Boston       39 21 17  1 132-122  43
 OL,10,G 7 Detroit      38 14 19  5 102-118  33
 OL,11,G 8 Toronto      40 12 21  7 110-136  31
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     37 28  6  3 151-79   59
-OL,15,B 2 New Jersey   39 27 12  0 153-111  54
-OL,16,B 3 NY Islanders 38 18 13  7 112-111  43
-OL,17,G 4 NY Rangers   38 19 16  3 106-119  41
+OL,15,B 2 New Jersey   40 27 13  0 154-115  54
+OL,16,B 3 NY Islanders 39 19 13  7 114-112  45
+OL,17,G 4 NY Rangers   39 20 16  3 110-121  43
 OL,18,G 5 Washington   35 20 15  0 127-116  40
-OL,19,G 6 Columbus     37 18 18  1 105-123  37
-OL,20,G 7 Philadelphia 39 15 17  7 108-123  37
+OL,19,G 6 Columbus     38 18 18  2 108-127  38
+OL,20,G 7 Philadelphia 40 15 18  7 109-126  37
 OL,21,G 8 Pittsburgh   38 15 20  3 117-135  33
 OL,22,G
 OL,23,T]GTabell Western Conference f|ljer >>>
@@ -61,19 +61,19 @@ OL,1,T]GISHOCKEY NHL, Western ConferencC 3/3
 OL,2,G
 OL,3,C           Central Division
 OL,4,B 1 Minnesota    40 24  9  7 137-110  55
-OL,5,B 2 Colorado     36 22  9  5 139-102  49
+OL,5,B 2 Colorado     37 22 10  5 142-106  49
 OL,6,B 3 Nashville    38 20 10  8 123-112  48
-OL,7,G 4 Dallas       36 22 12  2 113-97   46
-OL,8,G 5 St Louis     39 21 14  4 132-127  46
+OL,7,G 4 Dallas       37 22 12  3 115-100  47
+OL,8,G 5 St Louis     40 21 15  4 134-131  46
 OL,9,G 6 Winnipeg     40 20 15  5 124-125  45
 OL,10,G 7 Utah         40 20 15  5 124-134  45
-OL,11,G 8 Chicago      36 13 21  2  90-138  28
+OL,11,G 8 Chicago      37 14 21  2  93-139  30
 OL,12,G
 OL,13,C           Pacific Division
-OL,14,B 1 Edmonton     39 27  8  4 141-105  58
+OL,14,B 1 Edmonton     40 28  8  4 145-108  60
 OL,15,B 2 Vegas        39 20  9 10 132-118  50
 OL,16,B 3 San Jose     41 20 18  3 121-151  43
-OL,17,G 4 Anaheim      39 18 18  3 140-141  39
+OL,17,G 4 Anaheim      40 19 18  3 144-144  41
 OL,18,G 5 Seattle      36 15 14  7 122-133  37
 OL,19,G 6 Los Angeles  36 16 17  3 114-117  35
 OL,20,G 7 Calgary      39 15 20  4  96-139  34

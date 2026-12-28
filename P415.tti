@@ -3,8 +3,8 @@ PN,41501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der s|ndag kl. 16.05       1(4)
-OL,2,D]GUtsikter till m}ndag kv{ll     C 1/4
+OL,1,D]GSj|v{der s|ndag kl. 22.17       1(4)
+OL,2,D]GUtsikter g{llande ett dygn     C 1/4
 OL,3,G
 OL,4,FV{der|versikt
 OL,5,G Ett omfattande l}gtrycksomr}de
@@ -30,8 +30,8 @@ PN,41502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der s|ndag kl. 16.05       2(4)
-OL,2,D]GUtsikter till m}ndag kv{ll     C 2/4
+OL,1,D]GSj|v{der s|ndag kl. 22.17       2(4)
+OL,2,D]GUtsikter g{llande ett dygn     C 2/4
 OL,3,G
 OL,4,FSkagerrak
 OL,5,G V{st eller sydv{st 10-kuling 15. I
@@ -57,8 +57,8 @@ PN,41503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der s|ndag kl. 16.05       3(4)
-OL,2,D]GUtsikter till m}ndag kv{ll     C 3/4
+OL,1,D]GSj|v{der s|ndag kl. 22.17       3(4)
+OL,2,D]GUtsikter g{llande ett dygn     C 3/4
 OL,3,G
 OL,4,FV{nern
 OL,5,G Sydv{st 7-12. Imorgon bitti syd 3-7.
@@ -74,8 +74,8 @@ OL,14,G 15. Tidvis regn med m}ttlig sikt.
 OL,15,
 OL,16,FMellersta \stersj|n, Norra \stersj|n
 OL,17,Foch Sk{rg}rdshavet
-OL,18,G Omkring sydv{st 12-kuling 17. Ikv{ll
-OL,19,G avtagande till 8-13. F|rst mest god
+OL,18,G Omkring sydv{st 12-kuling 17 och
+OL,19,G avtagande, i natt 8-13. F|rst mest god
 OL,20,G sikt. Imorgon regn med m}ttlig sikt.
 OL,21,G
 OL,22,
@@ -84,20 +84,20 @@ PN,41504
 SC,0004
 PS,8100
 CT,8,T
-OL,1,D]GSj|v{der s|ndag kl. 16.05       4(4)
-OL,2,D]GUtsikter till m}ndag kv{ll     C 4/4
+OL,1,D]GSj|v{der s|ndag kl. 22.17       4(4)
+OL,2,D]GUtsikter g{llande ett dygn     C 4/4
 OL,3,G
 OL,4,FRigabukten och Finska viken
-OL,5,G Syd 12-kuling 17. Inatt avtagande till
-OL,6,G 8-13. Tidvis regn med m}ttlig sikt.
-OL,7,
-OL,8,F]lands hav, S|dra Bottenhavet, Norra
-OL,9,FBottenhavet, Norra Kvarken och
-OL,10,FBottenviken
-OL,11,G Sydv{st eller v{st avtagande till
-OL,12,G 7-12. Imorgon omkring syd, ytterligare
-OL,13,G n}got avtagande. Tidvis regn med
-OL,14,G m}ttlig till d}lig sikt.
+OL,5,G Syd 8-13, p} Finska viken 12-kuling
+OL,6,G 17. Inatt allm{nt 8-13. Tidvis regn
+OL,7,G med m}ttlig sikt.
+OL,8,
+OL,9,F]lands hav, S|dra Bottenhavet, Norra
+OL,10,FBottenhavet, Norra Kvarken och
+OL,11,FBottenviken
+OL,12,G Omkring sydv{st 8-13. Imorgon omkring
+OL,13,G syd och n}got avtagande. Tidvis regn
+OL,14,G med m}ttlig till d}lig sikt.
 OL,15,G
 OL,16,
 OL,17,
