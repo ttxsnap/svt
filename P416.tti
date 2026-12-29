@@ -3,25 +3,25 @@ PN,41600
 SC,0000
 PS,8100
 OL,1,D]GSj|varningar                    1(1)
-OL,2,D]GUppdaterad tisdag kl. 08.02
+OL,2,D]GUppdaterad tisdag kl. 19.17
 OL,3,G
-OL,4,FKattegatt
+OL,4,FS|dra \stersj|n
 OL,5,FGul - Kuling 14-17 m/s
-OL,6,G V{st 14-17 m/s. Tisdag kv{ll
-OL,7,G avtagande.
-OL,8,G 29 dec kl. 09.00 - kl. 18.00
+OL,6,G V{st eller sydv{st 14-17 m/s. Onsdag
+OL,7,G morgon avtagande.
+OL,8,G 29 dec kl. 20.00 - 30 dec kl. 08.00
 OL,9,
-OL,10,FS|dra \stersj|n
+OL,10,FSyd|stra \stersj|n
 OL,11,FGul - Kuling 14-17 m/s
-OL,12,G V{st eller sydv{st 14-17 m/s. Tisdag
-OL,13,G kv{ll avtagande.
-OL,14,G 29 dec kl. 09.00 - kl. 17.00
-OL,15,
-OL,16,FSyd|stra \stersj|n
-OL,17,FGul - Kuling 14-17 m/s
-OL,18,G V{st 14-17 m/s. Natt mot onsdag
-OL,19,G avtagande.
-OL,20,G 29 dec kl. 09.00 - 30 dec kl. 00.00
-OL,21,G
+OL,12,G Sydv{st eller v{st 14-17 m/s. Onsdag
+OL,13,G f|rmiddag avtagande.
+OL,14,G 29 dec kl. 20.00 - 30 dec kl. 09.00
+OL,15,G
+OL,16,
+OL,17,
+OL,18,
+OL,19,
+OL,20,
+OL,21,
 OL,22,
 OL,23,D]G V{derindex

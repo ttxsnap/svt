@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Handbollsligan, damer C 1/2
 OL,2,G
-OL,3,C21/11FSkuru      - Kristianst 35-20
-OL,4,G     F\nnered    - Boden      32-29
-OL,5,C22/11FSk|vde     - Ystad      28-27
-OL,6,G     FHelsingbor - V{ster}sIr 27-31
-OL,7,C21/12FKristianst - Sk|vde     19-32
-OL,8,C22/12FV{ster}sIr - Boden      30-29
-OL,9,G     FSkuru      - Hallby     26-31
-OL,10,G     FSkara      - H65 H||r   34-27
-OL,11,C26/12FS{vehof    - \nnered    33-28
-OL,12,C27/12FYstad      - Helsingbor 23-23
-OL,13,C29/12GKristianst - Hallby
-OL,14,C30/12GH65 H||r   - Ystad
-OL,15,G     GHelsingbor - S{vehof
-OL,16,G     G\nnered    - V{ster}sIr
-OL,17,G     GBoden      - Skuru
-OL,18,G     GSk|vde     - Skara
-OL,19,C3/1  GHallby     - Kristianst
-OL,20,C5/1  GS{vehof    - H65 H||r
-OL,21,C6/1  GV{ster}sIr - Helsingbor
-OL,22,G     GYstad      - Sk|vde
+OL,3,C21/11F\nnered    - Boden      32-29
+OL,4,C22/11FHelsingbor - V{ster}sIr 27-31
+OL,5,G     FSk|vde     - Ystad      28-27
+OL,6,C21/12FKristianst - Sk|vde     19-32
+OL,7,C22/12FV{ster}sIr - Boden      30-29
+OL,8,G     FSkuru      - Hallby     26-31
+OL,9,G     FSkara      - H65 H||r   34-27
+OL,10,C26/12FS{vehof    - \nnered    33-28
+OL,11,C27/12FYstad      - Helsingbor 23-23
+OL,12,C29/12FKristianst - Hallby     20-21
+OL,13,C30/12GH65 H||r   - Ystad
+OL,14,G     GHelsingbor - S{vehof
+OL,15,G     G\nnered    - V{ster}sIr
+OL,16,G     GBoden      - Skuru
+OL,17,G     GSk|vde     - Skara
+OL,18,C3/1  GHallby     - Kristianst
+OL,19,C5/1  GS{vehof    - H65 H||r
+OL,20,C6/1  GV{ster}sIr - Helsingbor
+OL,21,G     GYstad      - Sk|vde
+OL,22,G     GSkara      - \nnered
 OL,23,T]G          Tabell f|ljer >>>
 PN,35502
 SC,0002
@@ -40,10 +40,10 @@ OL,7,B 5 Boden       10  6  0  4  297-282  12
 OL,8,B 6 \nnered     10  5  1  4  257-269  11
 OL,9,B 7 H65 H||r    10  5  0  5  288-292  10
 OL,10,B 8 Skuru       10  4  0  6  274-269   8
-OL,11,G 9 Helsingborg 10  2  1  7  236-266   5
-OL,12,G10 Hallby      10  2  1  7  233-281   5
+OL,11,G 9 Hallby      11  3  1  7  254-301   7
+OL,12,G10 Helsingborg 10  2  1  7  236-266   5
 OL,13,C11 Ystad       10  2  1  7  213-269   5
-OL,14,F12 Kristiansta 10  0  0 10  206-285   0
+OL,14,F12 Kristiansta 11  0  0 11  226-306   0
 OL,15,G
 OL,16,G
 OL,17,G

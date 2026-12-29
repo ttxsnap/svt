@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Handbollsligan, herrarC 1/2
 OL,2,G
-OL,3,C20/12FAlings}s   - Amo        36-27
-OL,4,G     FLugi       - Hammarby   32-31
-OL,5,C21/12FYstads IF  - Kristianst 28-23
-OL,6,C26/12FS{vehof    - Alings}s   30-25
-OL,7,G     FLugi       - Malm|      35-31
-OL,8,G     FHallby     - Sk}nela    29-28
-OL,9,G     FHammarby   - Sk|vde     33-31
-OL,10,G     FAmo        - Karlskrona 27-30
-OL,11,C27/12F\nnered    - Kristianst 30-31
-OL,12,G     FHelsingbor - Ystads IF  30-32
-OL,13,C29/12GSk}nela    - Amo
-OL,14,G     GSk|vde     - Lugi
-OL,15,G     GAlings}s   - Hammarby
-OL,16,C30/12GMalm|      - S{vehof
-OL,17,G     GKarlskrona - Helsingbor
-OL,18,G     GKristianst - Hallby
-OL,19,G     GYstads IF  - \nnered
-OL,20,C3/2  GS{vehof    - Sk}nela
-OL,21,G     GAmo        - Sk|vde
-OL,22,G     GKarlskrona - Malm|
+OL,3,C26/12FS{vehof    - Alings}s   30-25
+OL,4,G     FLugi       - Malm|      35-31
+OL,5,G     FHammarby   - Sk|vde     33-31
+OL,6,G     FHallby     - Sk}nela    29-28
+OL,7,G     FAmo        - Karlskrona 27-30
+OL,8,C27/12F\nnered    - Kristianst 30-31
+OL,9,G     FHelsingbor - Ystads IF  30-32
+OL,10,C29/12FSk}nela    - Amo        33-31
+OL,11,G     FSk|vde     - Lugi       32-29
+OL,12,G     FAlings}s   - Hammarby   28-35
+OL,13,C30/12GMalm|      - S{vehof
+OL,14,G     GKarlskrona - Helsingbor
+OL,15,G     GKristianst - Hallby
+OL,16,G     GYstads IF  - \nnered
+OL,17,C3/2  GS{vehof    - Sk}nela
+OL,18,G     GAmo        - Sk|vde
+OL,19,G     GKarlskrona - Malm|
+OL,20,G     GHelsingbor - Kristianst
+OL,21,G     GHammarby   - Ystads IF
+OL,22,G     GLugi       - Alings}s
 OL,23,T]G          Tabell f|ljer >>>
 PN,35402
 SC,0002
@@ -34,17 +34,17 @@ OL,1,T]GHANDBOLL Handbollsligan, herrarC 2/2
 OL,2,G
 OL,3,B 1 S{vehof     17 14  1  2  519-467  29
 OL,4,B 2 Kristiansta 18 12  2  4  557-529  26
-OL,5,B 3 Ystads IF   18 11  1  6  529-484  23
-OL,6,B 4 Hammarby    18 10  2  6  559-532  22
-OL,7,B 5 Alings}s    18 10  1  7  527-502  21
-OL,8,B 6 Malm|       18  8  4  6  574-572  20
-OL,9,B 7 Amo         18  9  1  8  571-559  19
-OL,10,B 8 Sk|vde      17  8  3  6  537-528  19
+OL,5,B 3 Hammarby    19 11  2  6  594-560  24
+OL,6,B 4 Ystads IF   18 11  1  6  529-484  23
+OL,7,B 5 Alings}s    19 10  1  8  555-537  21
+OL,8,B 6 Sk|vde      18  9  3  6  569-557  21
+OL,9,B 7 Malm|       18  8  4  6  574-572  20
+OL,10,B 8 Amo         19  9  1  9  602-592  19
 OL,11,G 9 Helsingborg 18  7  5  6  524-520  19
 OL,12,G10 Karlskrona  17  7  1  9  505-513  15
-OL,13,C11 Lugi        18  5  1 12  562-604  11
+OL,13,C11 Lugi        19  5  1 13  591-636  11
 OL,14,C12 \nnered     18  3  4 11  548-579  10
-OL,15,C13 Sk}nela     18  4  0 14  501-564   8
+OL,15,C13 Sk}nela     19  5  0 14  534-595  10
 OL,16,F14 Hallby      17  2  2 13  466-526   6
 OL,17,G
 OL,18,G

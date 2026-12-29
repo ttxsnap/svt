@@ -5,23 +5,23 @@ PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,G
 OL,3,BFotboll Premier League
-OL,4,GHull         - Leeds        X - XB20:30
-OL,5,GTottenham    - Brighton     X - XB20:30
-OL,6,GEverton      - Man City     X - XB21:15
+OL,4,FHull         - Leeds                0-5
+OL,5,FTottenham    - Brighton             1-1
+OL,6,GEverton      - Man City     0 - 0B21:15
 OL,7,G
 OL,8,BFotboll Championship
-OL,9,GWrexham      - Blackburn    X - XB19:00
-OL,10,GNorwich      - Charlton     X - XB20:45
-OL,11,GW Bromwich   - Preston      X - XB20:45
-OL,12,GWatford      - Wolverhampto X - XB20:45
-OL,13,GSwansea      - QPR          X - XB20:45
-OL,14,GBurnley      - Lincoln C    X - XB20:45
-OL,15,GMillwall     - Portsmouth   X - XB20:45
-OL,16,GMiddlesbroug - Bolton       X - XB20:45
-OL,17,GDerby        - Sheffield U  X - XB20:45
-OL,18,GBristol C    - Stoke        X - XB20:45
-OL,19,GBirmingham   - Cardiff      X - XB21:00
-OL,20,GSouthampton  - West Ham     X - XB21:15
+OL,9,FWrexham      - Blackburn            0-1
+OL,10,FNorwich      - Charlton             1-0
+OL,11,FW Bromwich   - Preston              0-6
+OL,12,FWatford      - Wolverhampto         0-0
+OL,13,FSwansea      - QPR                  2-2
+OL,14,FBurnley      - Lincoln C            1-0
+OL,15,FMillwall     - Portsmouth           4-2
+OL,16,FMiddlesbroug - Bolton               3-2
+OL,17,FDerby        - Sheffield U          2-2
+OL,18,FBristol C    - Stoke                0-3
+OL,19,FBirmingham   - Cardiff              3-4
+OL,20,GSouthampton  - West Ham     0 - 3B21:15
 OL,21,G
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

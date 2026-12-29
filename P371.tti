@@ -6,25 +6,25 @@ CT,8,T
 OL,1,T]GBASKET SBL, herrar             C 1/2
 OL,2,G
 OL,3,C15/12FJ{mtland  - Uppsala   116-89
-OL,4,G     FLule}     - N{ssj|     62-87
-OL,5,C18/12FH|gsbo    - S|dert{lj  86-78
-OL,6,G     FNorrk|pin - Bor}s      95-74
-OL,7,G     FN{ssj|    - J{mtland   77-74
-OL,8,G     FUme}      - K|ping     91-88
-OL,9,C19/12FSloga Upp - Lule}      78-83
-OL,10,C27/12FNorrk|pin - K|ping    110-81
-OL,11,G     FN{ssj|    - Uppsala   100-88
-OL,12,G     FJ{mtland  - S|dert{lj  94-64
-OL,13,C29/12GLule}     - Ume}
-OL,14,C30/12GUppsala   - Norrk|pin
-OL,15,G     GS|dert{lj - N{ssj|
-OL,16,G     GK|ping    - Sloga Upp
-OL,17,G     GBor}s     - H|gsbo
-OL,18,C5/1  GK|ping    - N{ssj|
-OL,19,G     GLule}     - Norrk|pin
-OL,20,G     GBor}s     - J{mtland
-OL,21,G     GUppsala   - Sloga Upp
-OL,22,C8/1  GN{ssj|    - Lule}
+OL,4,C18/12FNorrk|pin - Bor}s      95-74
+OL,5,G     FH|gsbo    - S|dert{lj  86-78
+OL,6,G     FN{ssj|    - J{mtland   77-74
+OL,7,G     FUme}      - K|ping     91-88
+OL,8,C19/12FSloga Upp - Lule}      78-83
+OL,9,C27/12FNorrk|pin - K|ping    110-81
+OL,10,G     FN{ssj|    - Uppsala   100-88
+OL,11,G     FJ{mtland  - S|dert{lj  94-64
+OL,12,C29/12FLule}     - Ume}       86-72
+OL,13,C30/12GUppsala   - Norrk|pin
+OL,14,G     GS|dert{lj - N{ssj|
+OL,15,G     GK|ping    - Sloga Upp
+OL,16,G     GBor}s     - H|gsbo
+OL,17,C5/1  GK|ping    - N{ssj|
+OL,18,G     GLule}     - Norrk|pin
+OL,19,G     GBor}s     - J{mtland
+OL,20,G     GUppsala   - Sloga Upp
+OL,21,C8/1  GN{ssj|    - Lule}
+OL,22,G     GS|dert{lj - H|gsbo
 OL,23,T]G          Tabell f|ljer >>>
 PN,37102
 SC,0002
@@ -34,14 +34,14 @@ OL,1,T]GBASKET SBL, herrar             C 2/2
 OL,2,G
 OL,3,B 1 J{mtland     18 14  4  1694-1488  28
 OL,4,B 2 Norrk|ping   18 14  4  1704-1447  28
-OL,5,B 3 S|dert{lje   19 13  6  1581-1453  26
-OL,6,B 4 Lule}        17 12  5  1554-1412  24
+OL,5,B 3 Lule}        18 13  5  1640-1484  26
+OL,6,B 4 S|dert{lje   19 13  6  1581-1453  26
 OL,7,B 5 Bor}s        18 10  8  1540-1507  20
 OL,8,B 6 N{ssj|       18  9  9  1460-1459  18
 OL,9,B 7 Uppsala      18  8 10  1493-1635  16
 OL,10,B 8 K|ping       17  5 12  1464-1548  10
 OL,11,G 9 Sloga Uppsal 17  5 12  1360-1574  10
-OL,12,G10 Ume}         17  4 13  1394-1566   8
+OL,12,G10 Ume}         18  4 14  1466-1652   8
 OL,13,F11 H|gsbo       17  3 14  1410-1565   6
 OL,14,G
 OL,15,G

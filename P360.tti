@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Allsvenskan           C 1/2
-OL,2,C27/12FS|dert{lje - Almtuna     2-4
-OL,3,G     FV{ster}s   - Oskarshamn  2-5
-OL,4,G     FNybro      - Visby/Roma  4-5C  SD
-OL,5,G     FAIK        - Leksand     2-4
-OL,6,G     FMora       - Karlskoga   6-2
-OL,7,G     FKalmar     - Vimmerby    2-3
-OL,8,G     FModo       - \stersund   6-1
-OL,9,C29/12GLeksand    - V{ster}s
-OL,10,GG     Karlskoga  - Kalmar
-OL,11,GG     Oskarshamn - Nybro
-OL,12,GG     Almtuna    - Modo
-OL,13,GG     \stersund  - Mora
-OL,14,GG     Vimmerby   - AIK
-OL,15,GG     Visby/Roma - S|dert{lje
-OL,16,C30/12GLeksand    - Kalmar
-OL,17,C2/1  GMora       - AIK
-OL,18,C4/1  GLeksand    - Vimmerby
-OL,19,C6/1  GV{ster}s   - \stersund
-OL,20,GG     Visby/Roma - Almtuna
-OL,21,GG     Oskarshamn - S|dert{lje
-OL,22,GG     Mora       - Vimmerby
+OL,2,C29/12FLeksand    - V{ster}s    1-4
+OL,3,G     FKarlskoga  - Kalmar      5-4
+OL,4,G     FOskarshamn - Nybro       3-2
+OL,5,G     FAlmtuna    - Modo        5-3
+OL,6,G     F\stersund  - Mora        0-2
+OL,7,G     FVimmerby   - AIK         4-3C  SD
+OL,8,G     FVisby/Roma - S|dert{lje  2-8
+OL,9,C30/12GLeksand    - Kalmar
+OL,10,C2/1  GMora       - AIK
+OL,11,C4/1  GLeksand    - Vimmerby
+OL,12,C6/1  GV{ster}s   - \stersund
+OL,13,GG     Visby/Roma - Almtuna
+OL,14,GG     Oskarshamn - S|dert{lje
+OL,15,GG     Mora       - Vimmerby
+OL,16,GG     Nybro      - Kalmar
+OL,17,GG     Modo       - AIK
+OL,18,GG     Karlskoga  - Leksand
+OL,19,C8/1  GS|dert{lje - Nybro
+OL,20,GG     AIK        - Visby/Roma
+OL,21,GG     Kalmar     - V{ster}s
+OL,22,GG     Almtuna    - Mora
 OL,23,T]G          Tabell f|ljer >>>
 PN,36002
 SC,0002
@@ -33,20 +33,20 @@ CT,8,T
 OL,1,T]GISHOCKEY Allsvenskan, 52 omg.  C 2/2
 OL,2,G
 OL,3,F              S  V  F V\ F\  GM-IM    P
-OL,4,B 1 Kalmar    32 18  8  2  4 120-79   62
-OL,5,B 2 Oskarsham 32 17  9  3  3 122-92   60
-OL,6,B 3 Leksand   31 16  8  4  3 109-83   59
-OL,7,B 4 AIK       31 15  8  6  2 116-95   59
-OL,8,B 5 S|dert{lj 32 17  9  1  5  99-83   58
-OL,9,B 6 Modo      31 14  9  6  2  97-77   56
-OL,10,C 7 Mora      31 12 12  3  4  94-81   46
-OL,11,C 8 Karlskoga 33 12 14  3  4  82-97   46
-OL,12,C 9 \stersund 32 10 12  5  5  89-101  45
-OL,13,C10 Almtuna   32 10 15  5  2  82-104  42
-OL,14,G11 Nybro     32 10 17  2  3  76-99   37
-OL,15,G12 V{ster}s  32  9 17  2  4  79-98   35
-OL,16,C13 Vimmerby  31  7 14  3  7  86-109  34
-OL,17,C14 Visby/Rom 32  5 20  5  2  76-129  27
+OL,4,B 1 Oskarsham 33 18  9  3  3 125-94   63
+OL,5,B 2 Kalmar    33 18  9  2  4 124-84   62
+OL,6,B 3 S|dert{lj 33 18  9  1  5 107-85   61
+OL,7,B 4 AIK       32 15  8  6  3 119-99   60
+OL,8,B 5 Leksand   32 16  9  4  3 110-87   59
+OL,9,B 6 Modo      32 14 10  6  2 100-82   56
+OL,10,C 7 Mora      32 13 12  3  4  96-81   49
+OL,11,C 8 Karlskoga 34 13 14  3  4  87-101  49
+OL,12,C 9 \stersund 33 10 13  5  5  89-103  45
+OL,13,C10 Almtuna   33 11 15  5  2  87-107  45
+OL,14,G11 V{ster}s  33 10 17  2  4  83-99   38
+OL,15,G12 Nybro     33 10 18  2  3  78-102  37
+OL,16,C13 Vimmerby  32  7 14  4  7  90-112  36
+OL,17,C14 Visby/Rom 33  5 21  5  2  78-137  27
 OL,18,G
 OL,19,G
 OL,20,G
