@@ -6,8 +6,8 @@ CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BDachstein West / Gosau (damer)   B29.12
-OL,4,BSlalomB-E]k 1 Efter 48 av 80
-OL,5,E
+OL,4,BSlalomB-B]k 1 Slutst{llning
+OL,5,B
 OL,6,G
 OL,7,F  1.CAnna Swenn-Larsson    CSWEC  52.66
 OL,8,F  2.GMikaela Shiffrin      GUSAG  52.88
@@ -21,7 +21,7 @@ OL,15,F  9.GLena Duerr            GGERG  53.99
 OL,16,F 10.GLara Della Mea        GITAG  54.07
 OL,17,F 16.CHanna Aronsson Elfman CSWEC  54.95
 OL,18,F 24.CCornelia \hlund       CSWEC  55.66
-OL,19,F 42.CMoa Landstr|m         CSWEC  58.30
+OL,19,F 52.CMoa Landstr|m         CSWEC  58.30
 OL,20,G
 OL,21,G
 OL,22,G
@@ -33,20 +33,20 @@ CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BBormio (herrar)                  B29.12
-OL,4,BSuper GB-BInte startat
-OL,5,BStartlista - Favoriter
+OL,4,BSuper GB-BSlutst{llning
+OL,5,B
 OL,6,G
-OL,7,F (1)GChristof Innerhofer   GITAG
-OL,8,F (2)GJan Zabystran         GCZEG
-OL,9,F (3)GSimon Jocher          GGERG
-OL,10,F (4)GDaniel Hemetsberger   GAUTG
-OL,11,F (5)GGuglielmo Bosca       GITAG
-OL,12,F (6)GMarco Schwarz         GAUTG
-OL,13,F (7)GFranjo von Allmen     GSUIG
-OL,14,F (8)GStefan Babinsky       GAUTG
-OL,15,F (9)GRaphael Haaser        GAUTG
-OL,16,F(10)GStefan Rogentin       GSUIG
-OL,17,F(38)CFelix Monsen          CSWEC
+OL,7,F  1.GRaphael Haaser        GAUTG1:27.65
+OL,8,F  2.GStefan Rogentin       GSUIG1:27.98
+OL,9,F  3.GLenz H{chler          GSUIG1:28.00
+OL,10,F  3.GMarco Odermatt        GSUIG1:28.00
+OL,11,F  5.GJeffrey Read          GCANG1:28.20
+OL,12,F  6.GAlexis Monney         GSUIG1:28.49
+OL,13,F  7.GStefan Eichberger     GAUTG1:28.57
+OL,14,F  8.GGiovanni Franzoni     GITAG1:28.61
+OL,15,F  9.GFredrik M|ller        GNORG1:28.72
+OL,16,F 10.GMattia Casse          GITAG1:28.78
+OL,17,F 26.CFelix Mons`n          CSWEC1:29.54
 OL,18,G
 OL,19,G
 OL,20,G
@@ -60,21 +60,21 @@ CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BDachstein West / Gosau (damer)   B29.12
-OL,4,BSlalomB-B]k 2 Inte startat
+OL,4,BSlalomB-B]k 2 Slutst{llning
 OL,5,B
 OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
+OL,7,F  1.GMikaela Shiffrin      GUSAG1:50.69
+OL,8,F  2.GPaula Moltzan         GUSAG1:51.35
+OL,9,F  3.GZrinka Ljutic         GCROG1:51.42
+OL,10,F  4.CAnna Swenn-Larsson    CSWEC1:51.64
+OL,11,F  5.GLara Della Mea        GITAG1:51.84
+OL,12,F  6.GLara Colturi          GALBG1:51.85
+OL,13,F  7.GAndreja Slokar        GSLOG1:52.14
+OL,14,F  7.GKatharina Truppe      GAUTG1:52.14
+OL,15,F  9.GCaitlin McFarlane     GFRAG1:52.16
+OL,16,F 10.GAmelia Smart          GCANG1:52.44
+OL,17,F 26.CCornelia \hlund       CSWEC1:54.40
+OL,18,F    CHanna Aronsson Elfman CSWEC    DNF
 OL,19,G
 OL,20,G
 OL,21,G

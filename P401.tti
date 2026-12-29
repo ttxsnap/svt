@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r tisdag
+OL,1,        Tp}t      CPrognos f|r onsdag
 OL,2,C     ^Tz4     S##################
-OL,3,^     Thu _TjGKlart eller halv-
-OL,4,^     Tz     Gklart. sn|byar i
-OL,5,^    T 5    Gfj{llen och lokalt
-OL,6,^    Tj'     Gvid kusten. 0 till
-OL,7,^   T`5      G-14 grader.
+OL,3,^     Thu _TjGI norr molnigt men
+OL,4,^     Tz     Gannars klart till
+OL,5,^    T 5    Ghalvklart. Nollgrad-
+OL,6,^    Tj'     Gigt vid kusten, i
+OL,7,^   T`5      G|vrigt 5-15 minus.
 OL,8,^   Tz5      G
-OL,9,^  WhT!  _WjGVarierad molnihget.
-OL,10,^ W`~'       Gsol p} flera h}ll
-OL,11,^ Wj?!        Goch mest uppeh}ll.
-OL,12,^ Wj          G+2 till -8 grader.
+OL,9,^  WhT!  _WjGMest klart med lokal
+OL,10,^ W`~'       Gdimma. Nollgradigt
+OL,11,^ Wj?!        Gvid kusten, annars
+OL,12,^ Wj          G5-10 minus.
 OL,13,^ Q*W          G
-OL,14,^ Q W      _QjGMest klart med bara
-OL,15,^ Qj|0        Gl{tt molnighet.
-OL,16,^ Qz        GUppeh}ll och +5 till
-OL,17,^ Q7        G-6 grader.
+OL,14,^ Q W      _QjGKlart i norr, annars
+OL,15,^ Qj|0        Gmolnigt. Mot kv{llen
+OL,16,^ Qz        Gsn| och regn i v{st.
+OL,17,^ Q7        G-8 till +2 grader.
 OL,18,^SjQ'         G
-OL,19,^S"  `   _SjGMest mulet och regn-
-OL,20,^ So7         Gskurar. Bl}sigt,
-OL,21,^ S*55 !       Gspeciellt vid
-OL,22,^  S/%!         Gv{stkusten. 4-7
-OL,23,^  Sj5            Ggrader.
+OL,19,^S"  `   _SjGRegn r|r sig |sterut
+OL,20,^ So7         Goch f|ljs av skurar.
+OL,21,^ S*55 !       GAnnars molnigt och
+OL,22,^  S/%!         G2-7 plusgrader.
+OL,23,^  Sj5            G

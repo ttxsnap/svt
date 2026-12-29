@@ -2,62 +2,62 @@
  "service": "SVT1 HD",
  "pid": 6203,
  "pages": 272,
- "subpages": 591,
+ "subpages": 593,
  "hex_pages": [],
- "saved": "2026-12-29T10:09:13+0000",
+ "saved": "2026-12-29T16:06:02+0000",
  "header": {
   "page": "100",
-  "raw": "SVT Text\u0003100\u0007Tis 29 dec\u000311:08:54"
+  "raw": "SVT Text\u0003100\u0007Tis 29 dec\u000317:05:40"
  },
  "x26_pages": 1,
  "rolling_pages": [],
  "data_pages": {},
  "dvr_overflows": 0,
- "cn_db": 31.84,
+ "cn_db": 32.12,
  "mhz": 338,
  "kept_missing": {
   "128": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-28T22:08:45+0000"
   },
   "144": {
-   "runs": 2,
+   "runs": 3,
    "last_seen": "2026-12-28T22:08:45+0000"
   },
   "190": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "191": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "192": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "193": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "194": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "195": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "196": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "197": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   },
   "631": {
-   "runs": 1,
+   "runs": 2,
    "last_seen": "2026-12-29T04:05:39+0000"
   }
  }

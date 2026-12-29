@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r G{vle
 OL,2,                                  G 1/6
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G-2 grader. V{st 3 m/s.
 OL,5,GSolen upp 09.01. Solen ned 14.45.
 OL,6,
@@ -40,16 +40,16 @@ OL,7,FOnsdagGSol.
 OL,8,G-8 grader. Sydv{st 1 m/s.
 OL,9,GSolen upp 09.17. Solen ned 14.38.
 OL,10,
-OL,11,FTorsdagGHalvklart.
-OL,12,G0 grader. Sydv{st 2 m/s.
+OL,11,FTorsdagGMulet.
+OL,12,G0 grader. Syd 1 m/s.
 OL,13,GSolen upp 09.17. Solen ned 14.40.
 OL,14,
 OL,15,FFredagGMulet.
-OL,16,G-8 grader. V{st 1 m/s.
+OL,16,G-7 grader. Nordv{st 1 m/s.
 OL,17,GSolen upp 09.16. Solen ned 14.41.
 OL,18,
-OL,19,FL|rdagGHalvklart.
-OL,20,G-10 grader. Nordv{st 2 m/s.
+OL,19,FL|rdagGMulet.
+OL,20,G-4 grader. Nord 1 m/s.
 OL,21,GSolen upp 09.16. Solen ned 14.43.
 OL,22,
 OL,23,D]GHede f|ljer automatiskt >>
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Hede
 OL,2,                                  G 3/6
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G-9 grader. V{st 1 m/s.
 OL,5,GSolen upp 09.35. Solen ned 14.40.
 OL,6,
@@ -140,24 +140,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Storlien
 OL,2,                                  G 6/6
-OL,3,FTisdagGSn|.
-OL,4,G-6 grader. Syd 3 m/s.
+OL,3,FTisdagGMulet.
+OL,4,G-4 grader. Syd 3 m/s.
 OL,5,GSolen upp 09.53. Solen ned 14.34.
 OL,6,
-OL,7,FOnsdagGSol.
-OL,8,G-10 grader. Sydost 3 m/s.
+OL,7,FOnsdagGL{tt molnighet.
+OL,8,G-11 grader. Sydost 3 m/s.
 OL,9,GSolen upp 09.52. Solen ned 14.35.
 OL,10,
-OL,11,FTorsdagGMulet.
-OL,12,G-9 grader. Sydost 2 m/s.
+OL,11,FTorsdagGEnstaka sn|byar.
+OL,12,G-11 grader. Sydost 3 m/s.
 OL,13,GSolen upp 09.52. Solen ned 14.37.
 OL,14,
 OL,15,FFredagGSol.
-OL,16,G-16 grader. Sydost 2 m/s.
+OL,16,G-16 grader. Syd 3 m/s.
 OL,17,GSolen upp 09.51. Solen ned 14.39.
 OL,18,
-OL,19,FL|rdagGL{tt molnighet.
-OL,20,G-16 grader. Sydost 2 m/s.
+OL,19,FL|rdagGHalvklart.
+OL,20,G-14 grader. Sydost 3 m/s.
 OL,21,GSolen upp 09.50. Solen ned 14.40.
 OL,22,
 OL,23,D]GG{vle f|ljer automatiskt >>

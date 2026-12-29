@@ -113,25 +113,25 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY Finl{ndska ligan      C 5/6
 OL,2,G
-OL,3,C26/12FJokerit    - HPK         3-0
-OL,4,G     FKalPa      - IFK Helsin  1-5
-OL,5,G     FJukurit    - SaiPa       6-3
-OL,6,C28/12FK-Espoo    - Tappara     3-6
-OL,7,G     FJYP Jyv{sk - IFK Helsin  3-2C  SD
-OL,8,G     FKooKoo     - K{rp{t      1-2C STR
-OL,9,G     FLukko      - KalPa       2-5
-OL,10,G     FSaiPa      - Pelicans    3-2C  SD
-OL,11,C29/12G[ss{t      - Jukurit
-OL,12,GG     Jokerit    - K-Espoo
-OL,13,GG     Pelicans   - KalPa
-OL,14,GG     HPK        - TPS ]bo
-OL,15,C30/12GJYP Jyv{sk - Sport
-OL,16,GG     KooKoo     - Jokerit
-OL,17,GG     K{rp{t     - Tappara
-OL,18,GG     SaiPa      - Lukko
-OL,19,GG     TPS ]bo    - HPK
-OL,20,C2/1  GIFK Helsin - Tappara
-OL,21,GG     Ilves      - TPS ]bo
+OL,3,C26/12FKalPa      - IFK Helsin  1-5
+OL,4,G     FJokerit    - HPK         3-0
+OL,5,C28/12FK-Espoo    - Tappara     3-6
+OL,6,G     FJYP Jyv{sk - IFK Helsin  3-2C  SD
+OL,7,G     FKooKoo     - K{rp{t      1-2C STR
+OL,8,G     FLukko      - KalPa       2-5
+OL,9,G     FSaiPa      - Pelicans    3-2C  SD
+OL,10,C29/12GAessaet    - Jukurit
+OL,11,GG     Jokerit    - K-Espoo
+OL,12,GG     Pelicans   - KalPa
+OL,13,GG     HPK        - TPS ]bo
+OL,14,C30/12GJYP Jyv{sk - Sport
+OL,15,GG     KooKoo     - Jokerit
+OL,16,GG     K{rp{t     - Tappara
+OL,17,GG     SaiPa      - Lukko
+OL,18,GG     TPS ]bo    - HPK
+OL,19,C2/1  GIFK Helsin - Tappara
+OL,20,GG     Ilves      - TPS ]bo
+OL,21,GG     Jokerit    - KalPa
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
 PN,36406

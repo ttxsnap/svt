@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r S{len
 OL,2,                                  G 1/4
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G-7 grader. V{st 1 m/s.
 OL,5,GSolen upp 09.21. Solen ned 14.56.
 OL,6,
 OL,7,FOnsdagGEnstaka sn|byar.
-OL,8,G-4 grader. Sydost 1 m/s.
+OL,8,G-4 grader. Sydost 2 m/s.
 OL,9,GSolen upp 09.21. Solen ned 14.57.
 OL,10,
 OL,11,FTorsdagGMulet.
-OL,12,G-1 grader. Sydv{st 1 m/s.
+OL,12,G-2 grader. Sydost 1 m/s.
 OL,13,GSolen upp 09.21. Solen ned 14.58.
 OL,14,
 OL,15,FFredagGMulet.
-OL,16,G-9 grader. Nordv{st 1 m/s.
+OL,16,G-5 grader. Nordost 1 m/s.
 OL,17,GSolen upp 09.20. Solen ned 15.00.
 OL,18,
-OL,19,FL|rdagGMulet.
-OL,20,G-5 grader. Nordost 1 m/s.
+OL,19,FL|rdagGSn|.
+OL,20,G-3 grader. Nord 1 m/s.
 OL,21,GSolen upp 09.19. Solen ned 15.01.
 OL,22,
 OL,23,D]GOrsa f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Orsa
 OL,2,                                  G 2/4
-OL,3,FTisdagGL{tt molnighet.
+OL,3,FTisdagGSol.
 OL,4,G-5 grader. Nordv{st 1 m/s.
 OL,5,GSolen upp 09.16. Solen ned 14.51.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Borl{nge
 OL,2,                                  G 3/4
-OL,3,FTisdagGEnstaka sn|byar.
+OL,3,FTisdagGSol.
 OL,4,G-3 grader. V{st 3 m/s.
 OL,5,GSolen upp 09.06. Solen ned 14.54.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r \sthammar
 OL,2,                                  G 4/4
-OL,3,FTisdagGMulet.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G-2 grader. Sydv{st 3 m/s.
 OL,5,GSolen upp 08.52. Solen ned 14.44.
 OL,6,

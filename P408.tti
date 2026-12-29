@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Torsby
 OL,2,                                  G 1/5
-OL,3,FTisdagGL{tt molnighet.
+OL,3,FTisdagGSol.
 OL,4,G-2 grader. Sydv{st 1 m/s.
 OL,5,GSolen upp 09.12. Solen ned 15.07.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r \rebro
 OL,2,                                  G 3/5
-OL,3,FTisdagGL{tt molnighet.
+OL,3,FTisdagGSol.
 OL,4,G0 grader. Sydv{st 3 m/s.
 OL,5,GSolen upp 08.55. Solen ned 15.06.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{ster}s
 OL,2,                                  G 4/5
-OL,3,FTisdagGL{tt molnighet.
+OL,3,FTisdagGSol.
 OL,4,G-1 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.53. Solen ned 14.58.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Stockholm
 OL,2,                                  G 5/5
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G0 grader. V{st 3 m/s.
 OL,5,GSolen upp 08.44. Solen ned 14.54.
 OL,6,

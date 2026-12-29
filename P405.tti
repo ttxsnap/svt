@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Halmstad
 OL,2,                                  G 2/6
-OL,3,FTisdagGL{tt regn.
+OL,3,FTisdagGEnstaka regnskurar.
 OL,4,G6 grader. V{st 8 m/s.
 OL,5,GSolen upp 08.44. Solen ned 15.36.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Karlshamn
 OL,2,                                  G 5/6
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGL{tt molnighet.
 OL,4,G5 grader. V{st 8 m/s.
 OL,5,GSolen upp 08.33. Solen ned 15.31.
 OL,6,
@@ -140,7 +140,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kalmar
 OL,2,                                  G 6/6
-OL,3,FTisdagGHalvklart.
+OL,3,FTisdagGMulet.
 OL,4,G6 grader. V{st 6 m/s.
 OL,5,GSolen upp 08.30. Solen ned 15.22.
 OL,6,

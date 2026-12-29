@@ -32,18 +32,18 @@ PS,8100
 CT,8,T
 OL,1,T]GALPINT V{rldscupen herrar
 OL,2,G
-OL,3,BSuper-G - 1 av 9 Omg. (2026-12-05)
-OL,4,F  1.GRaphael Haaser        GAUT     100
-OL,5,F  2.GMarco Odermatt        GSUI      80
-OL,6,F  3.GVincent Kriechmayr    GAUT      60
-OL,7,F  4.GMarco Schwarz         GAUT      50
-OL,8,F  5.GFranjo von Allmen     GSUI      45
-OL,9,F  6.GRyan Cochran Siegle   GUSA      40
-OL,10,F  7.GFredrik M|ller        GNOR      36
-OL,11,F  8.GCyprien Sarrazin      GFRA      32
-OL,12,F  9.GStefan Rogentin       GSUI      29
-OL,13,F 10.GGuglielmo Bosca       GITA      26
-OL,14,G
+OL,3,BSuper-G - 2 av 9 Omg. (2026-12-29)
+OL,4,F  1.GRaphael Haaser        GAUT     200
+OL,5,F  2.GMarco Odermatt        GSUI     140
+OL,6,F  3.GStefan Rogentin       GSUI     109
+OL,7,F  4.GMarco Schwarz         GAUT      72
+OL,8,F  5.GFredrik M|ller        GNOR      65
+OL,9,F  5.GFranjo von Allmen     GSUI      65
+OL,10,F  7.GAlexis Monney         GSUI      62
+OL,11,F  8.GVincent Kriechmayr    GAUT      60
+OL,12,F  8.GLenz H{chler          GSUI      60
+OL,13,F 10.GRyan Cochran Siegle   GUSA      49
+OL,14,F 35.CFelix Mons`n          CSWE       5
 OL,15,G
 OL,16,G
 OL,17,G
@@ -113,21 +113,21 @@ PS,8100
 CT,8,T
 OL,1,T]GALPINT V{rldscupen herrar
 OL,2,G
-OL,3,BTotalt - 14 av 42 Omg. (2026-12-28)
+OL,3,BTotalt - 15 av 42 Omg. (2026-12-29)
 OL,4,F  1.GLucas Pinheiro        GBRA     796
-OL,5,F  2.GMarco Odermatt        GSUI     624
+OL,5,F  2.GMarco Odermatt        GSUI     684
 OL,6,F  3.GLoic Meillard         GSUI     480
-OL,7,F  4.GRaphael Haaser        GAUT     367
-OL,8,F  5.GMarco Schwarz         GAUT     291
+OL,7,F  4.GRaphael Haaser        GAUT     467
+OL,8,F  5.GMarco Schwarz         GAUT     313
 OL,9,F  6.GAtle McGrath          GNOR     269
 OL,10,F  7.GStefan Brennsteiner   GAUT     250
 OL,11,F  8.GClement Noel          GFRA     234
 OL,12,F  9.GPaco Rassat           GFRA     207
 OL,13,F 10.GHenrik Kristoffersen  GNOR     196
-OL,14,F 17.CFabian Ax Swartz      CSWE     164
-OL,15,F 56.CWilliam Hansson       CSWE      52
-OL,16,F 62.CGustav Wissting       CSWE      46
-OL,17,G
+OL,14,F 19.CFabian Ax Swartz      CSWE     164
+OL,15,F 59.CWilliam Hansson       CSWE      52
+OL,16,F 66.CGustav Wissting       CSWE      46
+OL,17,F119.CFelix Mons`n          CSWE       5
 OL,18,G
 OL,19,G
 OL,20,G
