@@ -3,7 +3,7 @@ PN,42701
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GG|taland                 28/12 14:15
+OL,1,D]GG|taland                 29/12 08:15
 OL,2,HB           IFIsaberg     CMullsj|
 OL,3,HB           IF            CAlpin
 OL,4, Temperatur   F4           CSt{ngt f s{s
@@ -18,9 +18,9 @@ OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFSkiBikeHike C
 OL,14,HB           IFUlricehamn  C
 OL,15, Temperatur   FEnd helg|pp C
-OL,16, V{der/Vind   FRegn/Svag   C
+OL,16, V{der/Vind   FHalvklart/S.C
 OL,17, Sn| i terr{ngF0/-         C
-OL,18, Sn| nedfarterF56          C
+OL,18, Sn| nedfarterF52          C
 OL,19, Nedfarter \/SF7/1         C
 OL,20, Liftar \/S   F5/3         C
 OL,21, Snowb/L{ngdspFS/- km      C

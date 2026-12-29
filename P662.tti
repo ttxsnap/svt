@@ -1,21 +1,49 @@
 DE,SVT1 HD
-PN,66200
-SC,0000
+PN,66201
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 21.00-22.00
-OL,2,G
-OL,3,BMBBBBBBBBBBCarola - syntolkat
+CT,8,T
+OL,1,D]GSVT2 kl 21.36-23.45
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBMillion Dollar Baby
 OL,4,
 OL,5,G
-OL,6,CCSvensk dokument{rserie fr}n 2026.
-OL,7,GGLivets karusell snurrar allt fortare
-OL,8,GGoch Carola tvingas ifr}gas{tta livet
-OL,9,GGsom popstj{rna. Hon s|ker en djupare
-OL,10,GGmening och finner tron, k{rleken och
-OL,11,GGf|rsamlingen Livets Ord. Samtidigt
-OL,12,GGv{grar musiken sl{ppa taget om henne.
-OL,13,GGDel 2 av 3.
-OL,14,GGHD. Textat sidan 199
+OL,6,CCAmerikansk l}ngfilm fr}n 2004.
+OL,7,GGEtt drama om den buttre Frankie som
+OL,8,GGdriver en sliten boxningsklubb i Los
+OL,9,GGAngeles. En dag dyker Maggie upp p}
+OL,10,GGklubben, en ambiti|s kvinna med en
+OL,11,GGdr|m om att bli proffsboxare. Frankie
+OL,12,GG{r till en b|rjan inte intresserad av
+OL,13,GGatt hj{lpa henne men Maggies driv och
+OL,14,GGenvishet g|r att han best{mmer sig
+OL,15,GGf|r att bli hennes tr{nare.
+OL,16,GGFramg}ngarna b|rjar snart komma och
+OL,17,GGefter n}gra imponerande vinster p}
+OL,18,GGknockout verkar en titelmatch vara
+OL,19,GGinom r{ckh}ll f|r Maggie. Regi: Clint
+OL,20,GGEastwood. I rollerna: Clint Eastwood,
+OL,21,GGHilary Swank, Morgan Freeman, Jay
+OL,22,GGBaruchel, Mike Colter m.fl.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,66202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT2 kl 21.36-23.45
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBMillion Dollar Baby
+OL,4,
+OL,5,G
+OL,6,GGHD.
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
 OL,15,G
 OL,16,G
 OL,17,G

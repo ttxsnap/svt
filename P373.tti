@@ -5,22 +5,22 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C27/12FHouston   - Oklahoma  102-119
-OL,4,C28/12FCleveland - Washingto 123-104
-OL,5,G     FNew York  - Brooklyn  115-106
-OL,6,G     FMiami     - Charlotte 123-129
-OL,7,G     FOrlando   - Milwaukee 113-92
-OL,8,G     FSacrament - Utah      117-122
-OL,9,G     FDetroit   - Portland  104-97
-OL,10,G     FSan Anton - Atlanta   132-96
-OL,11,G     FDenver    - Indiana   125-102
-OL,12,G     FGolden St - Minnesota 105-104
-OL,13,G     FLA Clippe - Philadelp 117-119
-OL,14,G     FLA Lakers - Memphis   110-98
-OL,15,C29/12FToronto   - New Orlea 108-95
-OL,16,G     FBoston    - Cleveland 134-120
-OL,17,G     GPhoenix   - Golden St
-OL,18,G     GDenver    - Minnesota
+OL,3,C29/12FToronto   - New Orlea 108-95
+OL,4,G     FBoston    - Cleveland 134-120
+OL,5,G     FPhoenix   - Golden St 110-107
+OL,6,G     FDenver    - Minnesota 101-113
+OL,7,C30/12GCharlotte - Orlando
+OL,8,G     GAtlanta   - Chicago
+OL,9,G     GIndiana   - LA Clippe
+OL,10,G     GDallas    - Miami
+OL,11,G     GMemphis   - San Anton
+OL,12,G     GOklahoma  - Milwaukee
+OL,13,G     GSacrament - Philadelp
+OL,14,G     GPortland  - Brooklyn
+OL,15,G     GLA Lakers - Houston
+OL,16,G
+OL,17,G
+OL,18,G
 OL,19,G
 OL,20,G
 OL,21,G
@@ -64,13 +64,13 @@ OL,4,B 1 San Antonio           34 28  6  .824
 OL,5,B 2 LA Lakers             32 24  8  .750
 OL,6,B 3 Houston               31 22  9  .710
 OL,7,B 4 Memphis               34 22 12  .647
-OL,8,B 5 Minnesota             33 21 12  .636
+OL,8,B 5 Minnesota             34 22 12  .647
 OL,9,B 6 Dallas                30 19 11  .633
-OL,10,C 7 Denver                30 18 12  .600
+OL,10,C 7 Denver                31 18 13  .581
 OL,11,C 8 Oklahoma              32 18 14  .563
 OL,12,C 9 Portland              32 17 15  .531
-OL,13,C10 Golden State          32 16 16  .500
-OL,14,G11 Phoenix               31 15 16  .484
+OL,13,C10 Phoenix               32 16 16  .500
+OL,14,G11 Golden State          33 16 17  .485
 OL,15,G12 Utah                  33  9 24  .273
 OL,16,G13 New Orleans           34  8 26  .235
 OL,17,G14 LA Clippers           31  6 25  .194
