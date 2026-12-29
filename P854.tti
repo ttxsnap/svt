@@ -7,18 +7,18 @@ OL,2,G
 OL,3,BIshockey NHL
 OL,4,FMinnesota    - Vegas                4-3
 OL,5,C(1-0,2-1,0-2,1-0)
-OL,6,GCarolina     - Tampa Bay    X - XB01:00
-OL,7,C(X-X,X-X,X-X)
-OL,8,GFlorida      - Nashville    X - XB01:00
-OL,9,C(X-X,X-X,X-X)
-OL,10,GBuffalo      - Detroit      X - XB01:00
-OL,11,C(X-X,X-X,X-X)
-OL,12,GWashington   - Edmonton     X - XB01:00
-OL,13,C(X-X,X-X,X-X)
-OL,14,GWinnipeg     - San Jose     X - XB01:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GVancouver    - Los Angeles  X - XB03:30
-OL,17,C(X-X,X-X,X-X)
+OL,6,FCarolina     - Tampa Bay            6-2
+OL,7,C(2-0,3-1,1-1)
+OL,8,FFlorida      - Nashville            3-2
+OL,9,C(0-0,1-1,1-1,1-0)
+OL,10,FBuffalo      - Detroit              2-6
+OL,11,C(0-0,1-3,1-3)
+OL,12,FWashington   - Edmonton             4-2
+OL,13,C(2-2,0-0,2-0)
+OL,14,FWinnipeg     - San Jose             0-5
+OL,15,C(0-3,0-2,0-0)
+OL,16,GVancouver    - Los Angeles  2 - 1B03:30
+OL,17,C(2-1,0-0,X-X)
 OL,18,G
 OL,19,G
 OL,20,G

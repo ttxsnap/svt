@@ -17,8 +17,8 @@ OL,11,G     FDenver    - Indiana   125-102
 OL,12,G     FGolden St - Minnesota 105-104
 OL,13,G     FLA Clippe - Philadelp 117-119
 OL,14,G     FLA Lakers - Memphis   110-98
-OL,15,C29/12GToronto   - New Orlea
-OL,16,G     GBoston    - Cleveland
+OL,15,C29/12FToronto   - New Orlea 108-95
+OL,16,G     FBoston    - Cleveland 134-120
 OL,17,G     GPhoenix   - Golden St
 OL,18,G     GDenver    - Minnesota
 OL,19,G
@@ -33,18 +33,18 @@ CT,8,T
 OL,1,T]GBASKET NBA, Eastern Conference C 2/5
 OL,2,G
 OL,3,C            Eastern Conference
-OL,4,B 1 Boston                31 23  8  .742
+OL,4,B 1 Boston                32 24  8  .750
 OL,5,B 2 Philadelphia          32 21 11  .656
 OL,6,B 3 Miami                 32 20 12  .625
 OL,7,B 4 Detroit               32 19 13  .594
 OL,8,B 5 Atlanta               31 18 13  .581
 OL,9,B 6 Orlando               31 17 14  .548
 OL,10,C 7 New York              32 16 16  .500
-OL,11,C 8 Cleveland             32 15 17  .469
+OL,11,C 8 Cleveland             33 15 18  .455
 OL,12,C 9 Indiana               32 14 18  .438
 OL,13,C10 Chicago               31 13 18  .419
 OL,14,G11 Charlotte             31 13 18  .419
-OL,15,G12 Toronto               31 12 19  .387
+OL,15,G12 Toronto               32 13 19  .406
 OL,16,G13 Brooklyn              32 12 20  .375
 OL,17,G14 Washington            33 12 21  .364
 OL,18,G15 Milwaukee             33  5 28  .152
@@ -72,7 +72,7 @@ OL,12,C 9 Portland              32 17 15  .531
 OL,13,C10 Golden State          32 16 16  .500
 OL,14,G11 Phoenix               31 15 16  .484
 OL,15,G12 Utah                  33  9 24  .273
-OL,16,G13 New Orleans           33  8 25  .242
+OL,16,G13 New Orleans           34  8 26  .235
 OL,17,G14 LA Clippers           31  6 25  .194
 OL,18,G15 Sacramento            30  4 26  .133
 OL,19,G

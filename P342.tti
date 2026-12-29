@@ -229,7 +229,7 @@ OL,7,G     FSporting    - Estoril       3-1
 OL,8,C27/12FSanta Clara - Estr Amador   4-0
 OL,9,C28/12FMaritimo    - Braga         0-2
 OL,10,G     FGil Vicente - Arouca        1-1
-OL,11,G     GPorto       - Nacional
+OL,11,G     FPorto       - Nacional      3-1
 OL,12,C29/12GCasa Pia    - Famalicao
 OL,13,G     GBenfica     - Sporting
 OL,14,C30/12GEstoril     - Alverca
@@ -248,7 +248,7 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C10/10
 OL,2,G
-OL,3,B 1 Porto         15 14  1  0  38-12  43
+OL,3,B 1 Porto         16 15  1  0  41-13  46
 OL,4,G 2 Benfica       15 13  1  1  46-14  40
 OL,5,G 3 Sporting      15 10  3  2  34-16  33
 OL,6,G 4 Santa Clara   16  8  5  3  25-13  29
@@ -258,7 +258,7 @@ OL,9,G 7 Arouca        16  6  6  4  18-14  24
 OL,10,G 8 Academico V   15  6  3  6  20-22  21
 OL,11,G 9 Alverca       15  5  3  7  21-21  18
 OL,12,G10 Famalicao     15  4  5  6  23-25  17
-OL,13,G11 Nacional      15  5  2  8  15-25  17
+OL,13,G11 Nacional      16  5  2  9  16-28  17
 OL,14,G12 Moreirense    15  4  4  7  18-27  16
 OL,15,G13 Vit Guimaraes 15  3  6  6  15-15  15
 OL,16,G14 Estr Amadora  16  3  6  7  22-31  15
