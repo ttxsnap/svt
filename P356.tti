@@ -27,6 +27,33 @@ OL,21,G     GTumba      - Kung{lv
 OL,22,G     GV{ster}sIr - Torslanda
 OL,23,T]G          Tabell f|ljer >>>
 PN,35602
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GHANDBOLL Champions L herrar gr C 6/10
+OL,2,G
+OL,3,C10/9 FPick Szege - Kristianst 42-31
+OL,4,G     FSporting   - GOG        43-33
+OL,5,C16/9 FGOG        - Pick Szege 36-34
+OL,6,G     FKristianst - Sporting   29-37
+OL,7,C7/10 FKristianst - GOG        32-37
+OL,8,C10/10FPick Szege - Sporting   35-35
+OL,9,C15/10FGOG        - Kristianst 39-30
+OL,10,G     FSporting   - Pick Szege 34-28
+OL,11,C22/10FPick Szege - GOG        33-33
+OL,12,G     FSporting   - Kristianst 42-40
+OL,13,C29/10FGOG        - Sporting   35-37
+OL,14,G     FKristianst - Pick Szege 26-31
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,B 1 Sporting     6  5  1  0  228-200  11
+OL,19,B 2 GOG          6  3  1  2  213-209   7
+OL,20,G 3 Pick Szeged  6  2  2  2  203-195   6
+OL,21,G 4 Kristiansta  6  0  0  6  188-228   0
+OL,22,G
+OL,23,T]G          Grupp E f|ljer >>>
+PN,35603
 SC,0002
 PS,8100
 CT,8,T
@@ -53,7 +80,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G        Bundesliga f|ljer >>>
-PN,35603
+PN,35604
 SC,0003
 PS,8100
 CT,8,T
@@ -80,7 +107,7 @@ OL,20,G     GF Berlin   - Flensburg
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>
-PN,35604
+PN,35605
 SC,0004
 PS,8100
 CT,8,T

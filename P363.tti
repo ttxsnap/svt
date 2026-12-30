@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,T]GISHOCKEY NHL, 84 omg.          C 1/3
 OL,2,G
-OL,3,C28/12FMinnesota  - Vegas       4-3C  SD
-OL,4,G     FCarolina   - Tampa Bay   6-2
-OL,5,G     FFlorida    - Nashville   3-2C  SD
-OL,6,G     FBuffalo    - Detroit     2-6
-OL,7,G     FWashington - Edmonton    4-2
-OL,8,G     FWinnipeg   - San Jose    0-5
-OL,9,G     FVancouver  - Los Angele  2-3
-OL,10,C29/12FNY Rangers - Detroit     5-4
-OL,11,G     FPittsburgh - Carolina    4-7
-OL,12,G     FTampa Bay  - Nashville   4-5C STR
-OL,13,G     FMontreal   - Columbus    3-4
-OL,14,G     FOttawa     - Dallas      5-2
-OL,15,G     FChicago    - Vegas       2-5
-OL,16,G     FCalgary    - San Jose    5-1
-OL,17,GG     Colorado   - St Louis
-OL,18,GG     Utah       - New Jersey
-OL,19,GG     Seattle    - Philadelph
-OL,20,GG     Anaheim    - Toronto
+OL,3,C29/12FNY Rangers - Detroit     5-4
+OL,4,G     FPittsburgh - Carolina    4-7
+OL,5,G     FTampa Bay  - Nashville   4-5C STR
+OL,6,G     FMontreal   - Columbus    3-4
+OL,7,G     FOttawa     - Dallas      5-2
+OL,8,G     FChicago    - Vegas       2-5
+OL,9,G     FCalgary    - San Jose    5-1
+OL,10,G     FColorado   - St Louis    5-3
+OL,11,G     FUtah       - New Jersey  5-2
+OL,12,G     FSeattle    - Philadelph  3-1
+OL,13,G     FAnaheim    - Toronto     2-5
+OL,14,C30/12GNY Islande - Washington
+OL,15,GG     Florida    - Buffalo
+OL,16,GG     Boston     - Edmonton
+OL,17,GG     Vancouver  - Seattle
+OL,18,GG     Los Angele - Toronto
+OL,19,G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]GTabell Eastern Conference f|ljer >>>
@@ -40,16 +40,16 @@ OL,7,G 4 Tampa Bay    40 20 14  6 122-126  46
 OL,8,G 5 Buffalo      39 20 14  5 128-128  45
 OL,9,G 6 Boston       39 21 17  1 132-122  43
 OL,10,G 7 Detroit      40 15 20  5 112-125  35
-OL,11,G 8 Toronto      40 12 21  7 110-136  31
+OL,11,G 8 Toronto      41 13 21  7 115-138  33
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     39 30  6  3 164-85   63
-OL,15,B 2 New Jersey   40 27 13  0 154-115  54
+OL,15,B 2 New Jersey   41 27 14  0 156-120  54
 OL,16,B 3 NY Islanders 39 19 13  7 114-112  45
 OL,17,G 4 NY Rangers   40 21 16  3 115-125  45
 OL,18,G 5 Washington   36 21 15  0 131-118  42
 OL,19,G 6 Columbus     39 19 18  2 112-130  40
-OL,20,G 7 Philadelphia 40 15 18  7 109-126  37
+OL,20,G 7 Philadelphia 41 15 19  7 110-129  37
 OL,21,G 8 Pittsburgh   39 15 21  3 121-142  33
 OL,22,G
 OL,23,T]GTabell Western Conference f|ljer >>>
@@ -61,11 +61,11 @@ OL,1,T]GISHOCKEY NHL, Western ConferencC 3/3
 OL,2,G
 OL,3,C           Central Division
 OL,4,B 1 Minnesota    41 25  9  7 141-113  57
-OL,5,B 2 Nashville    40 21 10  9 130-119  51
-OL,6,B 3 Colorado     37 22 10  5 142-106  49
+OL,5,B 2 Colorado     38 23 10  5 147-109  51
+OL,6,B 3 Nashville    40 21 10  9 130-119  51
 OL,7,G 4 Dallas       38 22 13  3 117-105  47
-OL,8,G 5 St Louis     40 21 15  4 134-131  46
-OL,9,G 6 Utah         40 20 15  5 124-134  45
+OL,8,G 5 Utah         41 21 15  5 129-136  47
+OL,9,G 6 St Louis     41 21 16  4 137-136  46
 OL,10,G 7 Winnipeg     41 20 16  5 124-130  45
 OL,11,G 8 Chicago      38 14 22  2  95-144  30
 OL,12,G
@@ -73,8 +73,8 @@ OL,13,C           Pacific Division
 OL,14,B 1 Edmonton     41 28  9  4 147-112  60
 OL,15,B 2 Vegas        41 21  9 11 140-124  53
 OL,16,B 3 San Jose     43 21 19  3 127-156  45
-OL,17,G 4 Anaheim      40 19 18  3 144-144  41
-OL,18,G 5 Seattle      36 15 14  7 122-133  37
+OL,17,G 4 Anaheim      41 19 19  3 146-149  41
+OL,18,G 5 Seattle      37 16 14  7 125-134  39
 OL,19,G 6 Los Angeles  37 17 17  3 117-119  37
 OL,20,G 7 Calgary      40 16 20  4 101-140  36
 OL,21,G 8 Vancouver    41  8 31  2 105-170  18

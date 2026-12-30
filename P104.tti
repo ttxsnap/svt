@@ -1,27 +1,55 @@
 DE,SVT1 HD
-PN,10400
+PN,10401
 SC,0000
 PS,8100
+CT,8,T
 OL,1,T]W    x    ,h4
 OL,2,T]W "!j=!ju>hws4~#-     G
 OL,3,T]W   j5 j7m*up0r#     GSVT Text
 OL,4,  W"##!"!"! #"!" "# ##!
-OL,5,D]C* = efter kl 00
+OL,5,D]C* = efter kl 09
 OL,6,
 OL,7, CUSA:s attack mot Kuba
-OL,8,  USA f|rsvarar sig i s{kerhetsr}d.. 130
-OL,9,  Kubas president i samtal med Putin 131
-OL,10,  \kat tryck mot Kubas opposition... 132
-OL,11,  USA:s grannar manar till lugn..... 133
-OL,12,  Demokraterna vill tygla Trump..... 134
-OL,13,  Jubel i Miami efter attacken...... 135
-OL,14,
-OL,15, CFinlands luftrum kr{nkt
-OL,16,  Stubb: Ovanligt av en st|rre makt. 136
-OL,17,  ISW: Putins "urs{kt" f|rt{ckt hot. 137
+OL,8,  Trump: Rubio i bra samtal med Kuba 130
+OL,9,  USA f|rsvarar sig i s{kerhetsr}d.. 131
+OL,10,  Kubas president i samtal med Putin 132
+OL,11,  \kat tryck mot Kubas opposition... 133
+OL,12,  H|gern f}r bilda spansk regering.. 141
+OL,13,
+OL,14,*GNotiser: ]tta d|da efter husras... 148
+OL,15,
+OL,16,
+OL,17,
 OL,18,
-OL,19,  H|gern f}r bilda spansk regering.. 138
+OL,19,
 OL,20,
-OL,21,  Inga adoptioner fr}n Sydkorea..... 139
+OL,21,
+OL,22,
+OL,23,T]GInrikes 101  Sport 300  Inneh}ll 700
+PN,10402
+SC,0000
+PS,8100
+CT,8,T
+OL,1,T]W    x    ,h4
+OL,2,T]W "!j=!ju>hws4~#-     G
+OL,3,T]W   j5 j7m*up0r#     GSVT Text
+OL,4,  W"##!"!"! #"!" "# ##!
+OL,5,D]C* = efter kl 09
+OL,6,
+OL,7, CUSA:s attack mot Kuba
+OL,8,  Trump: Rubio i bra samtal med Kuba 130
+OL,9,  USA f|rsvarar sig i s{kerhetsr}d.. 131
+OL,10,  Kubas president i samtal med Putin 132
+OL,11,  \kat tryck mot Kubas opposition... 133
+OL,12,
+OL,13, CKriget i Ukraina
+OL,14,  Ukraina: Hundratals fast i gruva.. 134
+OL,15,  Explosioner i Kyjiv - en d|d...... 135
+OL,16,  Ny f}ngutv{xling innan ny}r....... 136
+OL,17,
+OL,18,  \kad EU-import av rysk gas........ 137
+OL,19,
+OL,20,  Google drabbat av hackerattack.... 138
+OL,21,
 OL,22,
 OL,23,T]GInrikes 101  Sport 300  Inneh}ll 700

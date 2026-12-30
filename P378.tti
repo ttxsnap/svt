@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,G
-OL,3,BIshockey SDHL
-OL,4,FSkellefte}   - Lule}                2-1
-OL,5,C(1-1,1-0,0-0)
-OL,6,FDjurg}rden   - Link|ping            0-1
-OL,7,C(0-0,0-0,0-0,0-0,0-1)
-OL,8,BIshockey Allsvenskan
-OL,9,FVisby/Roma   - S|dert{lje           2-8
-OL,10,C(0-4,1-1,1-3)
-OL,11,FVimmerby     - AIK                  4-3
-OL,12,C(0-1,2-0,1-2,1-0)
-OL,13,F\stersund    - Mora                 0-2
-OL,14,C(0-0,0-0,0-2)
-OL,15,FAlmtuna      - Modo                 5-3
-OL,16,C(3-2,2-0,0-1)
-OL,17,FOskarshamn   - Nybro                3-2
-OL,18,C(1-1,2-0,0-1)
-OL,19,FKarlskoga    - Kalmar               5-4
-OL,20,C(2-0,3-1,0-3)
-OL,21,FLeksand      - V{ster}s             1-4
-OL,22,C(1-0,0-2,0-2)
+OL,3,BBandy Elitserien
+OL,4,GFrilles}s - Broberg   X - XC(X-X)B19:00
+OL,5,GEdsbyn    - V{nersbor X - XC(X-X)B19:00
+OL,6,GGripen    - Sirius    X - XC(X-X)B19:00
+OL,7,GTillberga - Vetlanda  X - XC(X-X)B19:00
+OL,8,GSandviken - Villa Lid X - XC(X-X)B19:00
+OL,9,G
+OL,10,BHandboll Handbollsligan damer
+OL,11,GH65 H||r  - Ystad     X - XC(X-X)B19:00
+OL,12,GHelsingbo - S{vehof   X - XC(X-X)B19:00
+OL,13,G\nnered   - V{ster}sI X - XC(X-X)B19:00
+OL,14,GBoden     - Skuru     X - XC(X-X)B19:00
+OL,15,GSk|vde    - Skara     X - XC(X-X)B19:00
+OL,16,G
+OL,17,BHandboll Handbollsligan
+OL,18,GMalm|     - S{vehof   X - XC(X-X)B19:00
+OL,19,GKarlskron - Helsingbo X - XC(X-X)B19:00
+OL,20,GKristians - Hallby    X - XC(X-X)B19:00
+OL,21,GYstads IF - \nnered   X - XC(X-X)B19:00
+OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

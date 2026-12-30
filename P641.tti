@@ -1,23 +1,51 @@
 DE,SVT1 HD
-PN,64100
-SC,0000
+PN,64101
+SC,0001
 PS,8100
-OL,1,D]GSVT2 kl 18.30-19.15
-OL,2,G
-OL,3,BMBBBBBBBBBBM|te med (jiddisch)
+CT,8,T
+OL,1,D]GSVT2 kl 18.00-19.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBVigd s - en isl{ndsk ikon
 OL,4,
 OL,5,G
-OL,6,GGVad finns egentligen kvar av
-OL,7,GGjiddischens historia i Berlin, och
-OL,8,GGhur lever spr}ket vidare idag? Tomas
-OL,9,GGm|ter bland andra Jake och konstn{ren
-OL,10,GGElla, som b}da har sina egna s{tt att
-OL,11,GGh}lla jiddisch levande. Samtidigt f}r
-OL,12,GGTomas ett eget uppdrag - att skriva
-OL,13,GGoch framf|ra en dikt inf|r en publik
-OL,14,GGmed stark koppling till spr}ket.
-OL,15,CC([ven i SVT2 2/1)
-OL,16,GGHD. Textat sidan 199
+OL,6,CCV{rldens f|rsta demokratiskt valda
+OL,7,CCkvinnliga president.
+OL,8,GGVigd s Finnbodadott r blev k{nd |ver
+OL,9,GGhela v{rlden som en symbol f|r
+OL,10,GGj{mst{lldhet d} hon som ensamst}ende
+OL,11,GGmor br|t starka samh{llsnormer som
+OL,12,GGIslands president. Men hur tog hon
+OL,13,GGsig dit? Vilka utmaningar st|tte hon
+OL,14,GGp} l{ngs v{gen och p} vilket s{tt
+OL,15,GGp}verkade Vigd s Finnbodadott r det
+OL,16,GGisl{ndska folkets sj{lvbild? I den
+OL,17,GGh{r dokument{ren f}r vi h|ra fr}n
+OL,18,GGtidigare medarbetare, v{nner och
+OL,19,GGvanliga isl{nningar om en ikonisk
+OL,20,GGlandsmoder och hennes v{g till det
+OL,21,GGh|gsta {mbetet.
+OL,22,CC([ven i SVT2 31/12 och 2/1)
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,64102
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT2 kl 18.00-19.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBVigd s - en isl{ndsk ikon
+OL,4,
+OL,5,G
+OL,6,GGHD. Textat sidan 199
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
 OL,17,G
 OL,18,G
 OL,19,G
