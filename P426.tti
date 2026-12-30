@@ -2,17 +2,17 @@ DE,SVT1 HD
 PN,42600
 SC,0000
 PS,8100
-OL,1,D]G\vriga Svealand          30/12 08:15
+OL,1,D]G\vriga Svealand          30/12 14:15
 OL,2,HB           IFHovfj{llet  CSunne
 OL,3,HB           IF            CSki & Bike
-OL,4, Temperatur   F-1          CSt{ngt f s{s
-OL,5, V{der/Vind   FKlart/Svag  C-/-
-OL,6, Sn| i terr{ngF5/-         C-/-
-OL,7, Sn| nedfarterF80          C-
-OL,8, Nedfarter \/SF4/10        C-/-
-OL,9, Liftar \/S   F4/1         C-/-
-OL,10, Snowb/L{ngdspFS/0 km      C-/-
-OL,11, Information  F0560-31300  C-
+OL,4, Temperatur   F-5          C-4
+OL,5, V{der/Vind   FKlart/Svag  C-/Svag
+OL,6, Sn| i terr{ngF5/-         C0/-
+OL,7, Sn| nedfarterF80          C30
+OL,8, Nedfarter \/SF4/10        C3/11
+OL,9, Liftar \/S   F4/1         C3/3
+OL,10, Snowb/L{ngdspFS/0 km      CS/0 km
+OL,11, Information  F0560-31300  C0565-747 047
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,
 OL,14,

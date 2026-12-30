@@ -5,7 +5,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r G{vle
 OL,2,                                  G 1/6
-OL,3,FOnsdagGSol.
+OL,3,FOnsdagGHalvklart.
 OL,4,G-3 grader. Sydv{st 2 m/s.
 OL,5,GSolen upp 09.01. Solen ned 14.46.
 OL,6,
@@ -32,24 +32,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Ljusdal
 OL,2,                                  G 2/6
-OL,3,FOnsdagGSol.
+OL,3,FOnsdagGL{tt molnighet.
 OL,4,G-11 grader. Sydv{st 1 m/s.
 OL,5,GSolen upp 09.17. Solen ned 14.38.
 OL,6,
-OL,7,FTorsdagGSn|.
-OL,8,G0 grader. Nordost 1 m/s.
+OL,7,FTorsdagGMulet.
+OL,8,G-1 grader. Ost 1 m/s.
 OL,9,GSolen upp 09.17. Solen ned 14.40.
 OL,10,
-OL,11,FFredagGSn|.
-OL,12,G-2 grader. Vindstilla.
+OL,11,FFredagGMulet.
+OL,12,G-3 grader. Nordv{st 1 m/s.
 OL,13,GSolen upp 09.16. Solen ned 14.41.
 OL,14,
 OL,15,FL|rdagGMulet.
-OL,16,G-3 grader. Vindstilla.
+OL,16,G-5 grader. Syd 1 m/s.
 OL,17,GSolen upp 09.16. Solen ned 14.43.
 OL,18,
 OL,19,FS|ndagGMulet.
-OL,20,G-13 grader. Nordv{st 1 m/s.
+OL,20,G-10 grader. V{st 1 m/s.
 OL,21,GSolen upp 09.15. Solen ned 14.45.
 OL,22,
 OL,23,D]GHede f|ljer automatiskt >>
@@ -140,24 +140,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Storlien
 OL,2,                                  G 6/6
-OL,3,FOnsdagGHalvklart.
+OL,3,FOnsdagGL{tt molnighet.
 OL,4,G-10 grader. Sydost 3 m/s.
 OL,5,GSolen upp 09.52. Solen ned 14.35.
 OL,6,
-OL,7,FTorsdagGMulet.
-OL,8,G-11 grader. Sydost 3 m/s.
+OL,7,FTorsdagGL{tt molnighet.
+OL,8,G-12 grader. Sydost 3 m/s.
 OL,9,GSolen upp 09.52. Solen ned 14.37.
 OL,10,
 OL,11,FFredagGMulet.
-OL,12,G-11 grader. Sydost 2 m/s.
+OL,12,G-12 grader. Sydost 2 m/s.
 OL,13,GSolen upp 09.51. Solen ned 14.39.
 OL,14,
-OL,15,FL|rdagGEnstaka sn|byar.
-OL,16,G-10 grader. Syd 4 m/s.
+OL,15,FL|rdagGMulet.
+OL,16,G-7 grader. Sydv{st 2 m/s.
 OL,17,GSolen upp 09.50. Solen ned 14.40.
 OL,18,
-OL,19,FS|ndagGHalvklart.
-OL,20,G-8 grader. Syd 3 m/s.
+OL,19,FS|ndagGSn|.
+OL,20,G-4 grader. V{st 2 m/s.
 OL,21,GSolen upp 09.49. Solen ned 14.42.
 OL,22,
 OL,23,D]GG{vle f|ljer automatiskt >>
