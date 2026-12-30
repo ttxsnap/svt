@@ -221,24 +221,24 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL Portugisiska ligan     C 9/10
 OL,2,G
-OL,3,C21/12FFamalicao   - Porto         3-4
-OL,4,C22/12FBraga       - Academico V   3-2
-OL,5,G     FSporting    - Estoril       3-1
-OL,6,C27/12FSanta Clara - Estr Amador   4-0
-OL,7,C28/12FMaritimo    - Braga         0-2
-OL,8,G     FGil Vicente - Arouca        1-1
-OL,9,G     FPorto       - Nacional      3-1
-OL,10,C29/12FCasa Pia    - Famalicao     2-2
-OL,11,G     FBenfica     - Sporting      3-1
-OL,12,C30/12GEstoril     - Alverca
-OL,13,C2/1  GSporting    - Santa Clara
-OL,14,C3/1  GMoreirense  - Academico V
-OL,15,G     GVit Guimara - Rio Ave
-OL,16,C4/1  GEstoril     - Maritimo
-OL,17,C10/1 GAlverca     - Maritimo
-OL,18,G     GNacional    - Gil Vicente
-OL,19,G     GAcademico V - Casa Pia
-OL,20,G     GArouca      - Benfica
+OL,3,C22/12FBraga       - Academico V   3-2
+OL,4,G     FSporting    - Estoril       3-1
+OL,5,C27/12FSanta Clara - Estr Amador   4-0
+OL,6,C28/12FMaritimo    - Braga         0-2
+OL,7,G     FGil Vicente - Arouca        1-1
+OL,8,G     FPorto       - Nacional      3-1
+OL,9,C29/12FCasa Pia    - Famalicao     2-2
+OL,10,G     FBenfica     - Sporting      3-1
+OL,11,C30/12GEstoril     - Alverca
+OL,12,C2/1  GSporting    - Santa Clara
+OL,13,C3/1  GMoreirense  - Academico V
+OL,14,G     GVit Guimara - Rio Ave
+OL,15,C4/1  GEstoril     - Maritimo
+OL,16,C10/1 GAlverca     - Maritimo
+OL,17,G     GNacional    - Gil Vicente
+OL,18,G     GAcademico V - Casa Pia
+OL,19,G     GArouca      - Benfica
+OL,20,G     GRio Ave     - Moreirense
 OL,21,G
 OL,22,G
 OL,23,T]G          Tabell f|ljer >>>

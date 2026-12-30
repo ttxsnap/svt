@@ -39,7 +39,7 @@ OL,6,C28/12FSchweiz    - Norge       3-2C  SD
 OL,7,C29/12FKanada     - Lettland    8-1
 OL,8,G     FSchweiz    - Tjeckien    1-4
 OL,9,C30/12FNorge      - Kanada      1-7
-OL,10,GG     Norge      - Lettland
+OL,10,G     FNorge      - Lettland    2-3
 OL,11,C31/12GLettland   - Schweiz
 OL,12,C1/1  GTjeckien   - Kanada
 OL,13,G
@@ -48,9 +48,9 @@ OL,15,G
 OL,16,G
 OL,17,B 1 Kanada     3  3  0  0  0  22-5     9
 OL,18,B 2 Tjeckien   3  3  0  0  0  16-5     9
-OL,19,B 3 Schweiz    3  0  2  1  0   7-13    2
-OL,20,B 4 Norge      3  0  2  0  1   6-18    1
-OL,21,C 5 Lettland   2  0  2  0  0   2-12    0
+OL,19,B 3 Lettland   3  1  2  0  0   5-14    3
+OL,20,B 4 Schweiz    3  0  2  1  0   7-13    2
+OL,21,C 5 Norge      4  0  3  0  1   8-21    1
 OL,22,G
 OL,23,T]G        Slutspel f|ljer >>>
 PN,37403
@@ -61,8 +61,8 @@ OL,1,T]GISHOCKEY VM U-20 herrar slutspel
 OL,2,G                                 G 3/3
 OL,3,BKvartsfinal
 OL,4,C2/1  GA2         - B3
-OL,5,GG     B2         - A4
-OL,6,C3/1  GB1         - A3
+OL,5,GG     B2         - A3
+OL,6,C3/1  GB1         - A4
 OL,7,GG     A1         - B4
 OL,8,BSemifinal
 OL,9,C4/1  G2:a plats  - 3:e plats

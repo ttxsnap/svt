@@ -3,25 +3,25 @@ PN,35900
 SC,0000
 PS,8100
 OL,1,T]GISHOCKEY SHL
-OL,2,C26/12FF{rjestad  - Bj|rkl|ven  2-1C STR
-OL,3,C28/12FDjurg}rden - HV71        6-2
-OL,4,G     FBj|rkl|ven - Malm|       3-5
-OL,5,G     FLink|ping  - Lule}       0-3
-OL,6,G     FR|gle      - F{rjestad   3-2C  SD
-OL,7,G     FTimr}      - Skellefte}  3-6
-OL,8,G     FV{xj|      - Bryn{s      2-3
-OL,9,C30/12GBryn{s     - Djurg}rden
-OL,10,GG     F{rjestad  - Link|ping
-OL,11,GG     HV71       - \rebro
-OL,12,GG     Bj|rkl|ven - Skellefte}
-OL,13,GG     Lule}      - Timr}
-OL,14,GG     Malm|      - V{xj|
-OL,15,C2/1  GDjurg}rden - Malm|
-OL,16,GG     F{rjestad  - Timr}
-OL,17,GG     Lule}      - Bj|rkl|ven
-OL,18,GG     Link|ping  - Fr|lunda
-OL,19,GG     R|gle      - Bryn{s
-OL,20,GG     Skellefte} - \rebro
-OL,21,GG     V{xj|      - HV71
-OL,22,C5/1  GBryn{s     - Link|ping
+OL,2,C28/12FDjurg}rden - HV71        6-2
+OL,3,C30/12FBryn{s     - Djurg}rden  2-3C STR
+OL,4,G     FF{rjestad  - Link|ping   3-0
+OL,5,G     FHV71       - \rebro      4-1
+OL,6,G     FBj|rkl|ven - Skellefte}  1-4
+OL,7,G     FLule}      - Timr}       2-0
+OL,8,G     FMalm|      - V{xj|       6-2
+OL,9,C2/1  GDjurg}rden - Malm|
+OL,10,GG     F{rjestad  - Timr}
+OL,11,GG     Lule}      - Bj|rkl|ven
+OL,12,GG     Link|ping  - Fr|lunda
+OL,13,GG     R|gle      - Bryn{s
+OL,14,GG     Skellefte} - \rebro
+OL,15,GG     V{xj|      - HV71
+OL,16,C5/1  GBryn{s     - Link|ping
+OL,17,GG     Djurg}rden - V{xj|
+OL,18,GG     F{rjestad  - Skellefte}
+OL,19,GG     Fr|lunda   - HV71
+OL,20,GG     Bj|rkl|ven - \rebro
+OL,21,GG     Malm|      - Timr}
+OL,22,GG     R|gle      - Lule}
 OL,23,T]G         Tabell p} sida 358

@@ -32,18 +32,18 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET SBL, damer              C 2/2
 OL,2,G
-OL,3,B 2 Lule}       11 10  1  1061-655   20
-OL,4,B 2 S|dert{lje  11  9  2   848-688   18
-OL,5,B 3 Norrk|ping  11  8  3   844-747   16
-OL,6,B 4 \stersund   11  6  5   866-899   12
-OL,7,B 4 Onsala      11  7  4   906-781   14
-OL,8,B 5 Alvik       11  7  4   835-771   14
-OL,9,B 6 Visby       11  6  5   819-809   12
-OL,10,B 6 Uppsala     11  6  5   791-768   12
-OL,11,B 8 H|gsbo      11  3  8   704-885    6
-OL,12,G 9 Eos Lund    11  2  9   696-842    4
-OL,13,G10 AIK         12  2 10   770-994    4
-OL,14,G10 Brahe       12  1 11   724-1025   2
+OL,3,B 1 Lule}       11 10  1  1061-655
+OL,4,B 2 S|dert{lje  11  9  2   848-688
+OL,5,B 3 Norrk|ping  11  8  3   844-747
+OL,6,B 4 Onsala      11  7  4   906-781
+OL,7,B 5 Alvik       11  7  4   835-771
+OL,8,B 6 Visby       11  6  5   819-809
+OL,9,B 7 \stersund   11  6  5   866-899
+OL,10,B 8 Uppsala     11  6  5   791-768
+OL,11,G 9 H|gsbo      11  3  8   704-885
+OL,12,G10 Eos Lund    11  2  9   696-842
+OL,13,F11 AIK         12  2 10   770-994
+OL,14,F12 Brahe       12  1 11   724-1025
 OL,15,G
 OL,16,G
 OL,17,G

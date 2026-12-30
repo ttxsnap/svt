@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Handbollsligan, damer C 1/2
 OL,2,G
-OL,3,C21/11F\nnered    - Boden      32-29
-OL,4,C22/11FHelsingbor - V{ster}sIr 27-31
-OL,5,G     FSk|vde     - Ystad      28-27
-OL,6,C21/12FKristianst - Sk|vde     19-32
-OL,7,C22/12FV{ster}sIr - Boden      30-29
-OL,8,G     FSkuru      - Hallby     26-31
-OL,9,G     FSkara      - H65 H||r   34-27
-OL,10,C26/12FS{vehof    - \nnered    33-28
-OL,11,C27/12FYstad      - Helsingbor 23-23
-OL,12,C29/12FKristianst - Hallby     20-21
-OL,13,C30/12GH65 H||r   - Ystad
-OL,14,G     GHelsingbor - S{vehof
-OL,15,G     G\nnered    - V{ster}sIr
-OL,16,G     GBoden      - Skuru
-OL,17,G     GSk|vde     - Skara
-OL,18,C3/1  GHallby     - Kristianst
-OL,19,C5/1  GS{vehof    - H65 H||r
-OL,20,C6/1  GV{ster}sIr - Helsingbor
-OL,21,G     GYstad      - Sk|vde
-OL,22,G     GSkara      - \nnered
+OL,3,C22/12FSkuru      - Hallby     26-31
+OL,4,G     FSkara      - H65 H||r   34-27
+OL,5,C26/12FS{vehof    - \nnered    33-28
+OL,6,C27/12FYstad      - Helsingbor 23-23
+OL,7,C29/12FKristianst - Hallby     20-21
+OL,8,C30/12FH65 H||r   - Ystad      30-28
+OL,9,G     FHelsingbor - S{vehof    22-35
+OL,10,G     F\nnered    - V{ster}sIr 31-24
+OL,11,G     FBoden      - Skuru      33-31
+OL,12,G     FSk|vde     - Skara      24-26
+OL,13,C3/1  GHallby     - Kristianst
+OL,14,C5/1  GS{vehof    - H65 H||r
+OL,15,C6/1  GV{ster}sIr - Helsingbor
+OL,16,G     GYstad      - Sk|vde
+OL,17,G     GSkara      - \nnered
+OL,18,G     GSkuru      - Boden
+OL,19,C9/1  GH65 H||r   - V{ster}sIr
+OL,20,C10/1 GBoden      - Skara
+OL,21,G     G\nnered    - Kristianst
+OL,22,C12/1 GSk|vde     - Skuru
 OL,23,T]G          Tabell f|ljer >>>
 PN,35502
 SC,0002
@@ -32,17 +32,17 @@ PS,8100
 CT,8,T
 OL,1,T]GHANDBOLL Handbollsligan, damer C 2/2
 OL,2,G
-OL,3,B 1 S{vehof     10  9  0  1  323-243  18
-OL,4,B 2 V{ster}sIrs 10  9  0  1  296-265  18
-OL,5,B 3 Skara       10  8  0  2  315-234  16
-OL,6,B 4 Sk|vde      10  6  0  4  289-272  12
-OL,7,B 5 Boden       10  6  0  4  297-282  12
-OL,8,B 6 \nnered     10  5  1  4  257-269  11
-OL,9,B 7 H65 H||r    10  5  0  5  288-292  10
-OL,10,B 8 Skuru       10  4  0  6  274-269   8
+OL,3,B 1 S{vehof     11 10  0  1  358-265  20
+OL,4,B 2 Skara       11  9  0  2  341-258  18
+OL,5,B 3 V{ster}sIrs 11  9  0  2  320-296  18
+OL,6,B 4 Boden       11  7  0  4  330-313  14
+OL,7,B 5 \nnered     11  6  1  4  288-293  13
+OL,8,B 6 Sk|vde      11  6  0  5  313-298  12
+OL,9,B 7 H65 H||r    11  6  0  5  318-320  12
+OL,10,B 8 Skuru       11  4  0  7  305-302   8
 OL,11,G 9 Hallby      11  3  1  7  254-301   7
-OL,12,G10 Helsingborg 10  2  1  7  236-266   5
-OL,13,C11 Ystad       10  2  1  7  213-269   5
+OL,12,G10 Helsingborg 11  2  1  8  258-301   5
+OL,13,C11 Ystad       11  2  1  8  241-299   5
 OL,14,F12 Kristiansta 11  0  0 11  226-306   0
 OL,15,G
 OL,16,G

@@ -5,23 +5,23 @@ PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,G
 OL,3,BBasket SBL
-OL,4,GUppsala      - Norrk|ping   X - XB19:04
-OL,5,C(X-X,X-X,X-X,X-X)
-OL,6,GS|dert{lje   - N{ssj|       X - XB19:04
-OL,7,C(X-X,X-X,X-X,X-X)
-OL,8,GK|ping       - Sloga Uppsal X - XB19:04
-OL,9,C(X-X,X-X,X-X,X-X)
-OL,10,GBor}s        - H|gsbo       X - XB19:04
-OL,11,C(X-X,X-X,X-X,X-X)
+OL,4,FUppsala      - Norrk|ping         80-94
+OL,5,C(18-27,29-23,23-25,10-19)
+OL,6,FS|dert{lje   - N{ssj|             73-56
+OL,7,C(30-16,12-10,16-11,15-19)
+OL,8,FK|ping       - Sloga Uppsal       75-80
+OL,9,C(15-17,21-23,24-21,15-19)
+OL,10,FBor}s        - H|gsbo             86-68
+OL,11,C(24-19,24-17,18-22,20-10)
 OL,12,G
 OL,13,BIshockey SDHL
-OL,14,GLink|ping    - F{rjestad    X - XB18:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GSDE          - Djurg}rden   X - XB18:00
-OL,17,C(X-X,X-X,X-X)
-OL,18,GFr|lunda     - HV71         X - XB19:00
-OL,19,C(X-X,X-X,X-X)
-OL,20,GModo         - Bryn{s       X - XB19:00
-OL,21,C(X-X,X-X,X-X)
+OL,14,FLink|ping    - F{rjestad            0-5
+OL,15,C(0-0,0-5,0-0)
+OL,16,FSDE          - Djurg}rden           2-1
+OL,17,C(0-0,0-1,1-0,1-0)
+OL,18,FFr|lunda     - HV71                 6-0
+OL,19,C(3-0,1-0,2-0)
+OL,20,FModo         - Bryn{s               4-5
+OL,21,C(1-2,2-2,1-1)
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

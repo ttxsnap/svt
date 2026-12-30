@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r onsdag
-OL,2,C     ^Tz4     S##################
-OL,3,^     Thu _TjGI norr molnigt men
-OL,4,^     Tz     Gannars klart till
-OL,5,^    T 5    Ghalvklart. Nollgrad-
-OL,6,^    Tj'     Gigt vid kusten, i
-OL,7,^   T`5      G|vrigt 5-15 minus.
+OL,1,        Tp}t      CPrognos f|r torsdag
+OL,2,C     ^Tz4     S###################
+OL,3,^     Thu _TjGMycket moln men med
+OL,4,^     Tz     Ggluggar i fj{llen.
+OL,5,^    T 5    Gs|derifr}n drar ett
+OL,6,^    Tj'     Gsn|v{der in. 0-15
+OL,7,^   T`5      Gminusgrader.
 OL,8,^   Tz5      G
-OL,9,^  WhT!  _WjGMest klart med lokal
-OL,10,^ W`~'       Gdimma. Nollgradigt
-OL,11,^ Wj?!        Gvid kusten, annars
-OL,12,^ Wj          G5-10 minus.
-OL,13,^ Q*W          G
-OL,14,^ Q W      _QjGKlart i norr, annars
-OL,15,^ Qj|0        Gmolnigt. Mot kv{llen
-OL,16,^ Qz        Gsn| och regn i v{st.
-OL,17,^ Q7        G-8 till +2 grader.
-OL,18,^SjQ'         G
-OL,19,^S"  `   _SjGRegn r|r sig |sterut
-OL,20,^ So7         Goch f|ljs av skurar.
-OL,21,^ S*55 !       GAnnars molnigt och
-OL,22,^  S/%!         G2-7 plusgrader.
-OL,23,^  Sj5            G
+OL,9,^  WhT!  _WjGTjockt med moln utom
+OL,10,^ W`~'       Gi fj{llen med klara
+OL,11,^ Wj?!        Gomr}den. Sn| sprider
+OL,12,^ Wj          Gsig |ver omr}det.
+OL,13,^ Q*W          G+3 till -8 grader.
+OL,14,^ Q W          G
+OL,15,^ Qj|0    _QjGMulet och l{tt regn
+OL,16,^ Qz        Geller sn|. I |ster
+OL,17,^ Q7        Gmer till kv{llen.
+OL,18,^SjQ'         G+5 till -5 grader.
+OL,19,^S"  `       G
+OL,20,^ So7     _SjGMest mulet och regn
+OL,21,^ S*55 !       Gi |ster. Senare sn|-
+OL,22,^  S/%!         Gbladnar regn p} v{g
+OL,23,^  Sj5            Gnorrut. 1-8 plus.
