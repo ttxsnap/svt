@@ -24,7 +24,7 @@ OL,18,G     FDerby       - Sheffield U   2-2
 OL,19,G     FBurnley     - Lincoln C     1-0
 OL,20,G     FBristol C   - Stoke         0-3
 OL,21,G     FBirmingham  - Cardiff       3-4
-OL,22,G     GSouthampton - West Ham
+OL,22,G     FSouthampton - West Ham      0-3
 OL,23,T]G        Spelschema f|ljer >>>
 PN,33702
 SC,0002
@@ -64,11 +64,11 @@ OL,4,B 2 Stoke         24 14  3  7  36-27  45
 OL,5,C 3 Wolverhampton 24 12  8  4  40-26  44
 OL,6,C 4 W Bromwich    24 12  7  5  34-26  43
 OL,7,C 5 Birmingham    24 11  6  7  42-30  39
-OL,8,C 6 Swansea       24 10  7  7  39-32  37
-OL,9,C 7 Norwich       24 10  6  8  46-34  36
-OL,10,C 8 Sheffield U   24  9  9  6  36-28  36
-OL,11,G 9 West Ham      23  9  8  6  45-29  35
-OL,12,G10 Southampton   23 11  6  6  41-29  35
+OL,8,C 6 West Ham      24 10  8  6  48-29  38
+OL,9,C 7 Swansea       24 10  7  7  39-32  37
+OL,10,C 8 Norwich       24 10  6  8  46-34  36
+OL,11,G 9 Sheffield U   24  9  9  6  36-28  36
+OL,12,G10 Southampton   24 11  6  7  41-32  35
 OL,13,G11 Wrexham       24  9  8  7  28-26  35
 OL,14,G12 QPR           24  8 10  6  34-29  34
 OL,15,G13 Bolton        24 10  3 11  38-44  33

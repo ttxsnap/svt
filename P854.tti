@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G           M]LSERVICE test
 OL,2,BIshockey NHL
-OL,3,GTampa Bay    - Nashville    X - XB01:00
-OL,4,C(X-X,X-X,X-X)
-OL,5,GNY Rangers   - Detroit      X - XB01:00
-OL,6,C(X-X,X-X,X-X)
-OL,7,GPittsburgh   - Carolina     X - XB01:00
-OL,8,C(X-X,X-X,X-X)
-OL,9,GOttawa       - Dallas       X - XB01:00
-OL,10,C(X-X,X-X,X-X)
-OL,11,GMontreal     - Columbus     X - XB01:00
-OL,12,C(X-X,X-X,X-X)
-OL,13,GCalgary      - San Jose     X - XB02:00
-OL,14,C(X-X,X-X,X-X)
-OL,15,GChicago      - Vegas        X - XB02:00
-OL,16,C(X-X,X-X,X-X)
-OL,17,GUtah         - New Jersey   X - XB03:00
-OL,18,C(X-X,X-X,X-X)
-OL,19,GColorado     - St Louis     X - XB03:00
-OL,20,C(X-X,X-X,X-X)
-OL,21,GSeattle      - Philadelphia X - XB03:40
-OL,22,C(X-X,X-X,X-X)
+OL,3,FTampa Bay    - Nashville            4-5
+OL,4,C(2-1,2-1,0-2,0-0,0-1)
+OL,5,FNY Rangers   - Detroit              5-4
+OL,6,C(3-1,2-2,0-1)
+OL,7,FPittsburgh   - Carolina             4-7
+OL,8,C(2-4,2-0,0-3)
+OL,9,FOttawa       - Dallas               5-2
+OL,10,C(4-1,0-0,1-1)
+OL,11,FMontreal     - Columbus             3-4
+OL,12,C(0-2,1-1,2-1)
+OL,13,FCalgary      - San Jose             5-1
+OL,14,C(2-0,3-1,0-0)
+OL,15,FChicago      - Vegas                2-5
+OL,16,C(1-0,0-2,1-3)
+OL,17,GUtah         - New Jersey   1 - 2B03:00
+OL,18,C(1-1,0-1,X-X)
+OL,19,GColorado     - St Louis     2 - 2B03:00
+OL,20,C(2-1,0-1,X-X)
+OL,21,GSeattle      - Philadelphia 1 - 0B03:40
+OL,22,C(0-0,1-0,X-X)
 OL,23,T]G M}lserviceindex 376 * Resultat 330

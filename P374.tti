@@ -10,7 +10,7 @@ OL,4,C27/12FUSA        - Tyskland    6-3
 OL,5,G     FSlovakien  -CSverige   F 2-5
 OL,6,C28/12FTyskland   - Finland     2-5
 OL,7,G     FSlovakien  - USA         3-4
-OL,8,C29/12GFinland    - USA
+OL,8,C29/12FFinland    - USA         1-2C  SD
 OL,9,C30/12CSverige   G- Tyskland
 OL,10,GG     Tyskland   - Slovakien
 OL,11,C31/12GFinland    - Slovakien
@@ -19,8 +19,8 @@ OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Finland    2  2  0  0  0  10-4     6
-OL,18,B 2 USA        2  2  0  0  0  10-6     6
+OL,17,B 1 USA        3  2  0  1  0  12-7     8
+OL,18,B 2 Finland    3  2  0  0  1  11-6     7
 OL,19,B 3 Sverige    2  1  1  0  0   7-7     3
 OL,20,B 4 Slovakien  2  0  2  0  0   5-9     0
 OL,21,C 5 Tyskland   2  0  2  0  0   5-11    0
@@ -38,7 +38,7 @@ OL,5,G     FLettland   - Tjeckien    1-4
 OL,6,C28/12FSchweiz    - Norge       3-2C  SD
 OL,7,C29/12FKanada     - Lettland    8-1
 OL,8,G     FSchweiz    - Tjeckien    1-4
-OL,9,C30/12GNorge      - Kanada
+OL,9,C30/12FNorge      - Kanada      1-7
 OL,10,GG     Norge      - Lettland
 OL,11,C31/12GLettland   - Schweiz
 OL,12,C1/1  GTjeckien   - Kanada
@@ -46,10 +46,10 @@ OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Tjeckien   3  3  0  0  0  16-5     9
-OL,18,B 2 Kanada     2  2  0  0  0  15-4     6
+OL,17,B 1 Kanada     3  3  0  0  0  22-5     9
+OL,18,B 2 Tjeckien   3  3  0  0  0  16-5     9
 OL,19,B 3 Schweiz    3  0  2  1  0   7-13    2
-OL,20,B 4 Norge      2  0  1  0  1   5-11    1
+OL,20,B 4 Norge      3  0  2  0  1   6-18    1
 OL,21,C 5 Lettland   2  0  2  0  0   2-12    0
 OL,22,G
 OL,23,T]G        Slutspel f|ljer >>>
