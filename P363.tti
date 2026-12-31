@@ -16,9 +16,9 @@ OL,10,G     FColorado   - St Louis    5-3
 OL,11,G     FUtah       - New Jersey  5-2
 OL,12,G     FSeattle    - Philadelph  3-1
 OL,13,G     FAnaheim    - Toronto     2-5
-OL,14,C30/12GNY Islande - Washington
-OL,15,GG     Florida    - Buffalo
-OL,16,GG     Boston     - Edmonton
+OL,14,C30/12FNY Islande - Washington  2-4
+OL,15,G     FFlorida    - Buffalo     4-3C STR
+OL,16,G     FBoston     - Edmonton    1-4
 OL,17,GG     Vancouver  - Seattle
 OL,18,GG     Los Angele - Toronto
 OL,19,G
@@ -34,20 +34,20 @@ OL,1,T]GISHOCKEY NHL, Eastern ConferencC 2/3
 OL,2,G
 OL,3,C           Atlantic Division
 OL,4,B 1 Ottawa       40 24 11  5 128-108  53
-OL,5,B 2 Florida      39 23 11  5 131-112  51
+OL,5,B 2 Florida      40 24 11  5 135-115  53
 OL,6,B 3 Montreal     41 20 13  8 120-123  48
 OL,7,G 4 Tampa Bay    40 20 14  6 122-126  46
-OL,8,G 5 Buffalo      39 20 14  5 128-128  45
-OL,9,G 6 Boston       39 21 17  1 132-122  43
+OL,8,G 5 Buffalo      40 20 14  6 131-132  46
+OL,9,G 6 Boston       40 21 18  1 133-126  43
 OL,10,G 7 Detroit      40 15 20  5 112-125  35
 OL,11,G 8 Toronto      41 13 21  7 115-138  33
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     39 30  6  3 164-85   63
 OL,15,B 2 New Jersey   41 27 14  0 156-120  54
-OL,16,B 3 NY Islanders 39 19 13  7 114-112  45
-OL,17,G 4 NY Rangers   40 21 16  3 115-125  45
-OL,18,G 5 Washington   36 21 15  0 131-118  42
+OL,16,B 3 NY Rangers   40 21 16  3 115-125  45
+OL,17,G 4 NY Islanders 40 19 14  7 116-116  45
+OL,18,G 5 Washington   37 22 15  0 135-120  44
 OL,19,G 6 Columbus     39 19 18  2 112-130  40
 OL,20,G 7 Philadelphia 41 15 19  7 110-129  37
 OL,21,G 8 Pittsburgh   39 15 21  3 121-142  33
@@ -70,7 +70,7 @@ OL,10,G 7 Winnipeg     41 20 16  5 124-130  45
 OL,11,G 8 Chicago      38 14 22  2  95-144  30
 OL,12,G
 OL,13,C           Pacific Division
-OL,14,B 1 Edmonton     41 28  9  4 147-112  60
+OL,14,B 1 Edmonton     42 29  9  4 151-113  62
 OL,15,B 2 Vegas        41 21  9 11 140-124  53
 OL,16,B 3 San Jose     43 21 19  3 127-156  45
 OL,17,G 4 Anaheim      41 19 19  3 146-149  41
