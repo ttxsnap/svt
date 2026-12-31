@@ -3,11 +3,11 @@ PN,42501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  30/12 14:15
+OL,1,D]GDalarna                  31/12 08:15
 OL,2,HB           IFBjurs}s     CFj{terv}len
 OL,3,HB           IFBerg & Sj|  C
-OL,4, Temperatur   F-8          CSt{ngt f s{s
-OL,5, V{der/Vind   FKlart/Lugnt C-/-
+OL,4, Temperatur   F0           CSt{ngt f s{s
+OL,5, V{der/Vind   FDimma/Svag  C-/-
 OL,6, Sn| i terr{ngF5/-         C-/-
 OL,7, Sn| nedfarterF90          C-
 OL,8, Nedfarter \/SF14/9        C-/-
@@ -17,9 +17,9 @@ OL,11, Information  F023-774177  C-
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFIdre Fj{ll  CKl{ppen
 OL,14,HB           IF            CSki Resort
-OL,15, Temperatur   F-4          C-9
-OL,16, V{der/Vind   FHalvklart/M.CKlart/Svag
-OL,17, Sn| i terr{ngF14/-        C10/-
+OL,15, Temperatur   F-4          C-3
+OL,16, V{der/Vind   FHalvklart/M.CMulet/Svag
+OL,17, Sn| i terr{ngF14/-        C9/-
 OL,18, Sn| nedfarterF70          C100
 OL,19, Nedfarter \/SF22/19       C24/17
 OL,20, Liftar \/S   F18/6        C18/3
@@ -30,11 +30,11 @@ PN,42502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  30/12 14:15
+OL,1,D]GDalarna                  31/12 08:15
 OL,2,HB           IFOrsa        CRomme Alpin
 OL,3,HB           IFGr|nklitt   C
-OL,4, Temperatur   F-6          C-4
-OL,5, V{der/Vind   FKlart/Lugnt CKlart/Lugnt
+OL,4, Temperatur   F-3          C0
+OL,5, V{der/Vind   FSn|/Lugnt   CMulet/Lugnt
 OL,6, Sn| i terr{ngF20/-        C0/-
 OL,7, Sn| nedfarterF85          C120
 OL,8, Nedfarter \/SF10/14       C34/0
@@ -44,12 +44,12 @@ OL,11, Information  F0250-46212  C0243-795800
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFS{fsen      CSkiStar
 OL,14,HB           IF            CS{len
-OL,15, Temperatur   F-6          C-5
-OL,16, V{der/Vind   FKlart/M}ttl.C-/Svag
-OL,17, Sn| i terr{ngF0/-         C16/2
+OL,15, Temperatur   F-6          C0
+OL,16, V{der/Vind   FKlart/M}ttl.CMulet/Svag
+OL,17, Sn| i terr{ngF0/-         C17/2
 OL,18, Sn| nedfarterF70          C88
 OL,19, Nedfarter \/SF7/12        C59/42
-OL,20, Liftar \/S   F5/2         C88/4
+OL,20, Liftar \/S   F5/2         C89/3
 OL,21, Snowb/L{ngdspFS/0 km      CS/2 km
 OL,22, Information  F0591-775000 C0771-840000
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
@@ -57,11 +57,11 @@ PN,42503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  30/12 14:15
+OL,1,D]GDalarna                  31/12 08:15
 OL,2,HB           IFSt|ten      C
 OL,3,HB           IFi S{len     C
-OL,4, Temperatur   F-11         C
-OL,5, V{der/Vind   FKlart/Svag  C
+OL,4, Temperatur   F-2          C
+OL,5, V{der/Vind   FSn|/Svag    C
 OL,6, Sn| i terr{ngF20/-        C
 OL,7, Sn| nedfarterF60          C
 OL,8, Nedfarter \/SF21/30       C

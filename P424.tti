@@ -2,12 +2,12 @@ DE,SVT1 HD
 PN,42400
 SC,0000
 PS,8100
-OL,1,D]G\vriga Norrland          30/12 14:15
+OL,1,D]G\vriga Norrland          31/12 08:15
 OL,2,HB           IFHassela     CJ{rvs|
 OL,3,HB           IFSki Resort  C
-OL,4, Temperatur   F-6          C-9
-OL,5, V{der/Vind   FHalvklart/M.CKlart/Svag
-OL,6, Sn| i terr{ngF8/-         C5/-
+OL,4, Temperatur   F-5          C-5
+OL,5, V{der/Vind   FSn|/M}ttlig CSn|/Svag
+OL,6, Sn| i terr{ngF8/-         C10/-
 OL,7, Sn| nedfarterF20          C80
 OL,8, Nedfarter \/SF7/13        C22/3
 OL,9, Liftar \/S   F5/3         C9/0
@@ -16,9 +16,9 @@ OL,11, Information  F0652-565600 C0651-41550
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFKungsberget C
 OL,14,HB           IF            C
-OL,15, Temperatur   F-7          C
-OL,16, V{der/Vind   FKlart/Svag  C
-OL,17, Sn| i terr{ngF0/-         C
+OL,15, Temperatur   F-1          C
+OL,16, V{der/Vind   FMulet/Svag  C
+OL,17, Sn| i terr{ngF5/-         C
 OL,18, Sn| nedfarterF70          C
 OL,19, Nedfarter \/SF13/11       C
 OL,20, Liftar \/S   F11/4        C
