@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GBANDY Allsvenskan herrar       C 1/2
-OL,2,C26/12FDjurg}rden  - Tellus        8-3
-OL,3,C30/12FKatrineholm - R{ttvik       2-2
-OL,4,G     FFalun       - Ljusdal       9-6
-OL,5,G     FLidk|ping   - Kung{lv       4-7
-OL,6,G     FTran}s      - \rebro        5-3
-OL,7,G     FTellus      - Boltic        4-7
-OL,8,G     FM|lndal     - N{ssj|        5-4
-OL,9,C31/12GMotala      - Djurg}rden
-OL,10,C2/1  GBoltic      - Katrineholm
-OL,11,G  G   N{ssj|      - Motala
-OL,12,G  G   \rebro      - Tellus
-OL,13,G  G   Kung{lv     - Falun
-OL,14,G  G   Ljusdal     - Lidk|ping
-OL,15,G  G   R{ttvik     - Tran}s
-OL,16,G  G   Djurg}rden  - M|lndal
-OL,17,C6/1  GTran}s      - N{ssj|
-OL,18,G  G   M|lndal     - Kung{lv
-OL,19,G  G   Lidk|ping   - Boltic
-OL,20,G  G   Falun       - R{ttvik
-OL,21,G  G   Katrineholm - \rebro
-OL,22,G  G   Motala      - Ljusdal
+OL,2,C30/12FKatrineholm - R{ttvik       2-2
+OL,3,G     FFalun       - Ljusdal       9-6
+OL,4,G     FLidk|ping   - Kung{lv       4-7
+OL,5,G     FTran}s      - \rebro        5-3
+OL,6,G     FTellus      - Boltic        4-7
+OL,7,G     FM|lndal     - N{ssj|        5-4
+OL,8,C31/12FMotala      - Djurg}rden    5-4
+OL,9,C2/1  GBoltic      - Katrineholm
+OL,10,G  G   N{ssj|      - Motala
+OL,11,G  G   \rebro      - Tellus
+OL,12,G  G   Kung{lv     - Falun
+OL,13,G  G   Ljusdal     - Lidk|ping
+OL,14,G  G   R{ttvik     - Tran}s
+OL,15,G  G   Djurg}rden  - M|lndal
+OL,16,C6/1  GTran}s      - N{ssj|
+OL,17,G  G   M|lndal     - Kung{lv
+OL,18,G  G   Lidk|ping   - Boltic
+OL,19,G  G   Falun       - R{ttvik
+OL,20,G  G   Katrineholm - \rebro
+OL,21,G  G   Motala      - Ljusdal
+OL,22,C9/1  GBoltic      - Motala
 OL,23,T]G          Tabell f|ljer >>>
 PN,36902
 SC,0002
@@ -40,13 +40,13 @@ OL,7,G 4 Ljusdal       14  8  3  3  82-55  19
 OL,8,G 5 Tran}s        14  8  1  5  56-59  17
 OL,9,G 6 Kung{lv       14  8  1  5  54-62  17
 OL,10,G 7 M|lndal       15  7  1  7  58-86  15
-OL,11,G 8 Motala        13  4  4  5  50-53  12
+OL,11,G 8 Motala        14  5  4  5  55-57  14
 OL,12,G 9 Tellus        14  4  2  8  70-78  10
 OL,13,G10 Katrineholm   14  4  2  8  52-69  10
 OL,14,G11 \rebro        15  4  1 10  71-83   9
 OL,15,C12 Lidk|ping     14  4  0 10  66-92   8
 OL,16,C13 Falun         14  2  3  9  45-78   7
-OL,17,F14 Djurg}rden    13  3  1  9  52-87   7
+OL,17,F14 Djurg}rden    14  3  1 10  56-92   7
 OL,18,G
 OL,19,G
 OL,20,G

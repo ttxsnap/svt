@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GBANDY Elitserien herrar        C 1/2
-OL,2,C26/12FVilla Lidk| - Frilles}s     6-2
-OL,3,C29/12F]by/Tjureda - Bolln{s       3-9
-OL,4,C30/12FFrilles}s   - Broberg       4-6
-OL,5,G     FEdsbyn      - V{nersborg    9-7
-OL,6,G     FGripen      - Sirius        5-5
-OL,7,G     FTillberga   - Vetlanda      3-11
-OL,8,G     FSandviken   - Villa Lidk|   3-3
-OL,9,C31/12GHammarby    - V{ster}s
-OL,10,C2/1  GEdsbyn      - Frilles}s
-OL,11,G  G   Vetlanda    - Gripen
-OL,12,G  G   Villa Lidk| - Broberg
-OL,13,G  G   Sirius      - ]by/Tjureda
-OL,14,G  G   V{ster}s    - Sandviken
-OL,15,G  G   V{nersborg  - Tillberga
-OL,16,G  G   Bolln{s     - Hammarby
-OL,17,C5/1  GV{nersborg  - V{ster}s
-OL,18,G  G   ]by/Tjureda - Villa Lidk|
-OL,19,G  G   Broberg     - Vetlanda
-OL,20,G  G   Hammarby    - Gripen
-OL,21,G  G   Sirius      - Bolln{s
-OL,22,C6/1  GTillberga   - Edsbyn
+OL,2,C29/12F]by/Tjureda - Bolln{s       3-9
+OL,3,C30/12FFrilles}s   - Broberg       4-6
+OL,4,G     FEdsbyn      - V{nersborg    9-7
+OL,5,G     FGripen      - Sirius        5-5
+OL,6,G     FTillberga   - Vetlanda      3-11
+OL,7,G     FSandviken   - Villa Lidk|   3-3
+OL,8,C31/12FHammarby    - V{ster}s      4-4
+OL,9,C2/1  GEdsbyn      - Frilles}s
+OL,10,G  G   Vetlanda    - Gripen
+OL,11,G  G   Villa Lidk| - Broberg
+OL,12,G  G   Sirius      - ]by/Tjureda
+OL,13,G  G   V{ster}s    - Sandviken
+OL,14,G  G   V{nersborg  - Tillberga
+OL,15,G  G   Bolln{s     - Hammarby
+OL,16,C5/1  GV{nersborg  - V{ster}s
+OL,17,G  G   ]by/Tjureda - Villa Lidk|
+OL,18,G  G   Broberg     - Vetlanda
+OL,19,G  G   Hammarby    - Gripen
+OL,20,G  G   Sirius      - Bolln{s
+OL,21,C6/1  GTillberga   - Edsbyn
+OL,22,G  G   Frilles}s   - Sandviken
 OL,23,T]G          Tabell f|ljer >>>
 PN,36802
 SC,0002
@@ -34,15 +34,15 @@ OL,1,T]GBANDY Elitserien herrar        C 2/2
 OL,2,G
 OL,3,F                  S  V  O  F  GM-IM   P
 OL,4,B 1 Villa Lidk|pi 16 14  1  1 124-55  29
-OL,5,B 2 Edsbyn        16 11  2  3 133-78  24
-OL,6,B 3 V{ster}s      15 12  0  3 106-51  24
+OL,5,B 2 V{ster}s      16 12  1  3 110-55  25
+OL,6,B 3 Edsbyn        16 11  2  3 133-78  24
 OL,7,B 4 Vetlanda      16 11  1  4  98-82  23
 OL,8,B 5 Bolln{s       16 10  1  5 106-73  21
 OL,9,B 6 Sandviken     16  8  3  5  92-68  19
 OL,10,C 7 Gripen        16  8  3  5  79-70  19
 OL,11,C 8 Sirius        16  8  2  6  70-69  18
 OL,12,C 9 Broberg       16  6  2  8  70-89  14
-OL,13,C10 Hammarby      15  5  1  9  62-71  11
+OL,13,C10 Hammarby      16  5  2  9  66-75  12
 OL,14,G11 V{nersborg    16  3  2 11  63-102  8
 OL,15,C12 ]by/Tjureda   16  2  2 12  62-109  6
 OL,16,C13 Frilles}s     16  2  0 14  60-104  4

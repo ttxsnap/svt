@@ -6,23 +6,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r S{len
 OL,2,                                  G 1/4
 OL,3,FTorsdagG]ska och regn.
-OL,4,G0 grader. Sydost 2 m/s.
+OL,4,G0 grader. Sydost 1 m/s.
 OL,5,GSolen upp 09.21. Solen ned 14.58.
 OL,6,
 OL,7,FFredagGSn|.
-OL,8,G-2 grader. Nord 2 m/s.
+OL,8,G-2 grader. Nord 1 m/s.
 OL,9,GSolen upp 09.20. Solen ned 15.00.
 OL,10,
 OL,11,FL|rdagGMulet.
-OL,12,G-9 grader. V{st 1 m/s.
+OL,12,G-4 grader. Vindstilla.
 OL,13,GSolen upp 09.19. Solen ned 15.01.
 OL,14,
 OL,15,FS|ndagGHalvklart.
-OL,16,G-13 grader. Nordv{st 1 m/s.
+OL,16,G-12 grader. Nordv{st 2 m/s.
 OL,17,GSolen upp 09.19. Solen ned 15.03.
 OL,18,
 OL,19,FM}ndagGL{tt molnighet.
-OL,20,G-13 grader. V{st 1 m/s.
+OL,20,G-12 grader. V{st 1 m/s.
 OL,21,GSolen upp 09.18. Solen ned 15.05.
 OL,22,
 OL,23,D]GOrsa f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Orsa
 OL,2,                                  G 2/4
-OL,3,FTorsdagGDimma.
+OL,3,FTorsdagGMulet.
 OL,4,G0 grader. Ost 1 m/s.
 OL,5,GSolen upp 09.15. Solen ned 14.53.
 OL,6,

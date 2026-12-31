@@ -5,24 +5,24 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Str|mstad
 OL,2,                                  G 1/5
-OL,3,FTorsdagGL{tt regn.
-OL,4,G4 grader. Ost 5 m/s.
+OL,3,FTorsdagGSn|blandat regn.
+OL,4,G4 grader. Sydost 6 m/s.
 OL,5,GSolen upp 09.08. Solen ned 15.28.
 OL,6,
-OL,7,FFredagGL{tt regn.
+OL,7,FFredagGSn|blandat regn.
 OL,8,G3 grader. Ost 4 m/s.
 OL,9,GSolen upp 09.08. Solen ned 15.29.
 OL,10,
 OL,11,FL|rdagGSn|blandat regn.
-OL,12,G2 grader. Nordost 3 m/s.
+OL,12,G2 grader. Ost 4 m/s.
 OL,13,GSolen upp 09.07. Solen ned 15.30.
 OL,14,
-OL,15,FS|ndagGMulet.
+OL,15,FS|ndagGHalvklart.
 OL,16,G0 grader. Nord 3 m/s.
 OL,17,GSolen upp 09.07. Solen ned 15.32.
 OL,18,
-OL,19,FM}ndagGSol.
-OL,20,G-1 grader. Nordost 2 m/s.
+OL,19,FM}ndagGMulet.
+OL,20,G1 grader. Ost 3 m/s.
 OL,21,GSolen upp 09.06. Solen ned 15.33.
 OL,22,
 OL,23,D]GV{nersborg f|ljer automatiskt >>
@@ -32,7 +32,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r V{nersborg
 OL,2,                                  G 2/5
-OL,3,FTorsdagGMulet.
+OL,3,FTorsdagGL{tt regn.
 OL,4,G2 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.59. Solen ned 15.28.
 OL,6,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Sk|vde
 OL,2,                                  G 3/5
-OL,3,FTorsdagGMulet.
+OL,3,FTorsdagGSn|blandat regn.
 OL,4,G2 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.53. Solen ned 15.21.
 OL,6,
@@ -86,7 +86,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Motala
 OL,2,                                  G 4/5
-OL,3,FTorsdagGMulet.
+OL,3,FTorsdagGSn|blandat regn.
 OL,4,G2 grader. Ost 3 m/s.
 OL,5,GSolen upp 08.49. Solen ned 15.15.
 OL,6,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Norrk|ping
 OL,2,                                  G 5/5
-OL,3,FTorsdagGMulet.
+OL,3,FTorsdagGSn|blandat regn.
 OL,4,G2 grader. Ost 2 m/s.
 OL,5,GSolen upp 08.45. Solen ned 15.10.
 OL,6,

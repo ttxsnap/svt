@@ -3,12 +3,12 @@ PN,42301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      31/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      31/12 14:15
 OL,2,HB           IFBydalsfj{lleCFun{sdalen
 OL,3,HB           IFn           C
-OL,4, Temperatur   F-3          C-11
+OL,4, Temperatur   F-9          C-11
 OL,5, V{der/Vind   FSn|/Svag    CMulet/Svag
-OL,6, Sn| i terr{ngF16/-        C30/-
+OL,6, Sn| i terr{ngF18/-        C30/-
 OL,7, Sn| nedfarterF70          C60
 OL,8, Nedfarter \/SF20/33       C14/4
 OL,9, Liftar \/S   F10/6        C5/0
@@ -19,7 +19,7 @@ OL,13,HB           IFLofsdalen   CRamundberget
 OL,14,HB           IF            C
 OL,15, Temperatur   F-8          C-10
 OL,16, V{der/Vind   FKlart/Lugnt CSn|/Svag
-OL,17, Sn| i terr{ngF25/-        C43/-
+OL,17, Sn| i terr{ngF25/-        C44/-
 OL,18, Sn| nedfarterF60          C50
 OL,19, Nedfarter \/SF13/12       C32/18
 OL,20, Liftar \/S   F7/2         C10/0
@@ -30,15 +30,15 @@ PN,42302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      31/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      31/12 14:15
 OL,2,HB           IFSkiStar ]re CSkiStar
 OL,3,HB           IF            CVemdalen
-OL,4, Temperatur   F-10         C-6
+OL,4, Temperatur   F-8          C-6
 OL,5, V{der/Vind   FMulet/Svag  CMulet/Svag
 OL,6, Sn| i terr{ngF41/1        C25/1
 OL,7, Sn| nedfarterF107         C80
-OL,8, Nedfarter \/SF52/37       C49/13
-OL,9, Liftar \/S   F41/5        C39/5
+OL,8, Nedfarter \/SF53/36       C49/13
+OL,9, Liftar \/S   F41/5        C40/4
 OL,10, Snowb/L{ngdspFS/16 km     CS/3 km
 OL,11, Information  F0771-840000 C0771-840000
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -57,7 +57,7 @@ PN,42303
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GJ{mtland/H{rjedalen      31/12 08:15
+OL,1,D]GJ{mtland/H{rjedalen      31/12 14:15
 OL,2,HB           IFT{nndalen   CTrillevallen
 OL,3,HB           IF            C
 OL,4, Temperatur   F-9          C-7
