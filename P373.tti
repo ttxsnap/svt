@@ -11,7 +11,7 @@ OL,5,G     FChicago   - Boston    100-115
 OL,6,G     FUtah      - New York  111-115
 OL,7,G     FPhoenix   - Philadelp 123-117
 OL,8,G     FGolden St - Houston   106-105
-OL,9,G     GCharlotte - San Anton
+OL,9,G     FCharlotte - San Anton  93-115
 OL,10,G     GIndiana   - Orlando
 OL,11,G     GCleveland - LA Clippe
 OL,12,G     GAtlanta   - Milwaukee
@@ -42,7 +42,7 @@ OL,9,B 6 Orlando               32 17 15  .531
 OL,10,C 7 New York              33 17 16  .515
 OL,11,C 8 Cleveland             33 15 18  .455
 OL,12,C 9 Indiana               33 15 18  .455
-OL,13,C10 Charlotte             32 14 18  .438
+OL,13,C10 Charlotte             33 14 19  .424
 OL,14,G11 Toronto               33 14 19  .424
 OL,15,G12 Chicago               33 13 20  .394
 OL,16,G13 Brooklyn              33 12 21  .364
@@ -60,7 +60,7 @@ CT,8,T
 OL,1,T]GBASKET NBA, Western Conference C 3/5
 OL,2,G
 OL,3,C            Western Conference
-OL,4,B 1 San Antonio           35 29  6  .829
+OL,4,B 1 San Antonio           36 30  6  .833
 OL,5,B 2 LA Lakers             33 25  8  .758
 OL,6,B 3 Houston               33 22 11  .667
 OL,7,B 4 Minnesota             34 22 12  .647

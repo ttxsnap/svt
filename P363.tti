@@ -10,10 +10,10 @@ OL,4,G     FFlorida    - Buffalo     4-3C STR
 OL,5,G     FBoston     - Edmonton    1-4
 OL,6,G     FVancouver  - Seattle     3-1
 OL,7,G     FLos Angele - Toronto     3-2
-OL,8,C31/12GDetroit    - Carolina
-OL,9,GG     Columbus   - Washington
-OL,10,GG     Ottawa     - Pittsburgh
-OL,11,GG     Tampa Bay  - Montreal
+OL,8,C31/12FDetroit    - Carolina    3-5
+OL,9,G     FColumbus   - Washington  3-8
+OL,10,G     FOttawa     - Pittsburgh  6-3
+OL,11,G     FTampa Bay  - Montreal    1-4
 OL,12,GG     Vegas      - St Louis
 OL,13,GG     Utah       - Colorado
 OL,14,GG     Calgary    - Winnipeg
@@ -33,24 +33,24 @@ CT,8,T
 OL,1,T]GISHOCKEY NHL, Eastern ConferencC 2/3
 OL,2,G
 OL,3,C           Atlantic Division
-OL,4,B 1 Ottawa       40 24 11  5 128-108  53
+OL,4,B 1 Ottawa       41 25 11  5 134-111  55
 OL,5,B 2 Florida      40 24 11  5 135-115  53
-OL,6,B 3 Montreal     41 20 13  8 120-123  48
-OL,7,G 4 Tampa Bay    40 20 14  6 122-126  46
-OL,8,G 5 Buffalo      40 20 14  6 131-132  46
+OL,6,B 3 Montreal     42 21 13  8 124-124  50
+OL,7,G 4 Buffalo      40 20 14  6 131-132  46
+OL,8,G 5 Tampa Bay    41 20 15  6 123-130  46
 OL,9,G 6 Boston       40 21 18  1 133-126  43
-OL,10,G 7 Detroit      40 15 20  5 112-125  35
+OL,10,G 7 Detroit      41 15 21  5 115-130  35
 OL,11,G 8 Toronto      42 13 22  7 117-141  33
 OL,12,G
 OL,13,C         Metropolitan Division
-OL,14,B 1 Carolina     39 30  6  3 164-85   63
+OL,14,B 1 Carolina     40 31  6  3 169-88   65
 OL,15,B 2 New Jersey   41 27 14  0 156-120  54
-OL,16,B 3 NY Rangers   40 21 16  3 115-125  45
-OL,17,G 4 NY Islanders 40 19 14  7 116-116  45
-OL,18,G 5 Washington   37 22 15  0 135-120  44
-OL,19,G 6 Columbus     39 19 18  2 112-130  40
+OL,16,B 3 Washington   38 23 15  0 143-123  46
+OL,17,G 4 NY Rangers   40 21 16  3 115-125  45
+OL,18,G 5 NY Islanders 40 19 14  7 116-116  45
+OL,19,G 6 Columbus     40 19 19  2 115-138  40
 OL,20,G 7 Philadelphia 41 15 19  7 110-129  37
-OL,21,G 8 Pittsburgh   39 15 21  3 121-142  33
+OL,21,G 8 Pittsburgh   40 15 22  3 124-148  33
 OL,22,G
 OL,23,T]GTabell Western Conference f|ljer >>>
 PN,36303
