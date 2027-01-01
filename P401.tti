@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,40100
 SC,0000
 PS,8100
-OL,1,        Tp}t      CPrognos f|r torsdag
-OL,2,C     ^Tz4     S###################
+OL,1,        Tp}t      CPrognos f|r l|rdag
+OL,2,C     ^Tz4     S##################
 OL,3,^     Thu _TjGMycket moln men med
 OL,4,^     Tz     Ggluggar i fj{llen.
-OL,5,^    T 5    Gs|derifr}n drar ett
-OL,6,^    Tj'     Gsn|v{der in. 0-15
-OL,7,^   T`5      Gminusgrader.
+OL,5,^    T 5    GSn| i |ster som
+OL,6,^    Tj'     Gavtar. 1-15 minus-
+OL,7,^   T`5      Ggrader.
 OL,8,^   Tz5      G
-OL,9,^  WhT!  _WjGTjockt med moln utom
-OL,10,^ W`~'       Gi fj{llen med klara
-OL,11,^ Wj?!        Gomr}den. Sn| sprider
-OL,12,^ Wj          Gsig |ver omr}det.
-OL,13,^ Q*W          G+3 till -8 grader.
-OL,14,^ Q W          G
-OL,15,^ Qj|0    _QjGMulet och l{tt regn
-OL,16,^ Qz        Geller sn|. I |ster
-OL,17,^ Q7        Gmer till kv{llen.
-OL,18,^SjQ'         G+5 till -5 grader.
+OL,9,^  WhT!  _WjGMest molnigt. Sn|
+OL,10,^ W`~'       Goch lite bl}sigt i
+OL,11,^ Wj?!        G|ster. 0 till -10
+OL,12,^ Wj          G
+OL,13,^ Q*W      _QjGMest mulet men i
+OL,14,^ Q W          Gnorr lite gluggar i
+OL,15,^ Qj|0        Gmolnen. L{tt sn| p}
+OL,16,^ Qz        Gsina h}ll fr|mst i
+OL,17,^ Q7        G|ster. +2 till -10
+OL,18,^SjQ'         Ggrader.
 OL,19,^S"  `       G
-OL,20,^ So7     _SjGMest mulet och regn
-OL,21,^ S*55 !       Gi |ster. Senare sn|-
-OL,22,^  S/%!         Gbladnar regn p} v{g
-OL,23,^  Sj5            Gnorrut. 1-8 plus.
+OL,20,^ So7     _SjGMest mulet och bl|t-
+OL,21,^ S*55 !       Gsn| i sydost. Lokalt
+OL,22,^  S/%!         Gl{tt sn| i |vrigt.
+OL,23,^  Sj5            G0-5 grader.

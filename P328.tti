@@ -4,7 +4,115 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 1/8
+OL,2,G                                 G 1/12
+OL,3,BIshockey NHL
+OL,4,GAnaheim        - New Jersey       0 - 0
+OL,5,C(0-0,X-X,X-X)
+OL,6,G
+OL,7,CF|rsta:G
+OL,8,G
+OL,9,CSkott:G7-11 (7-11)
+OL,10,CUtv,G
+OL,11,CDomare:GKyle Rehman,Corey Syvret
+OL,12,CPublik:G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32802
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,G                                 G 2/12
+OL,3,BIshockey NHL
+OL,4,GSan Jose       - Philadelphia     0 - 1
+OL,5,C(0-1,X-X,X-X)
+OL,6,G
+OL,7,CF|rsta:G0-1 (12.43) Noah Cates (Benoit/
+OL,8,GMichkov)
+OL,9,G
+OL,10,CSkott:G1-11 (1-11)
+OL,11,CUtv,GSJS: 1x2
+OL,12,CDomare:GCody Beach,Pierre Lambert
+OL,13,CPublik:G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32803
+SC,0003
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,G                                 G 3/12
+OL,3,BIshockey NHL
+OL,4,GChicago        - Boston           3 - 1
+OL,5,C(0-0,3-1,X-X)
+OL,6,G
+OL,7,CF|rsta:G
+OL,8,CAndra:G1-0 (20.42) Patrick Kane (
+OL,9,GTer{v{inen/Del), 1-1 (23.47) Marat
+OL,10,GKhusnutdinov (Jokiharju), 2-1 (26.08)
+OL,11,GOliver Moore (Nazar), 3-1 (31.57)
+OL,12,GOliver Moore (Nazar/Donato)
+OL,13,G
+OL,14,CSkott:G23-19 (7-7,16-12)
+OL,15,CUtv,GCHI: 2x2 BOS: 1x2
+OL,16,CDomare:GStephen Hiff,TJ Luxmore
+OL,17,CPublik:G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32804
+SC,0004
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,BIshockey NHL                     G 4/12
+OL,3,GNashville      - Florida          3 - 3
+OL,4,C(3-2,0-0,0-1,0-0)
+OL,5,CF|rsta:G1-0 (3.27) Vitali Pinchuk (
+OL,6,GNiederreiter/Schaefer), 1-1 (3.44)
+OL,7,GCarter Verhaeghe (Tkachuk/Mikkola),
+OL,8,G2-1 (5.01) Nils H|glander (Wright/
+OL,9,GStruble), 2-2 (12.10) Anton Lundell (
+OL,10,GMarchand), 3-2 5/4 (19.53) Alexander
+OL,11,GKerfoot (Josi/Forsberg)
+OL,12,CAndra:G
+OL,13,CTredje:G3-3 (42.59) Matthew Tkachuk (
+OL,14,GVerhaeghe/Bennett)
+OL,15,CFj{rde:G
+OL,16,G
+OL,17,CSkott:G26-38 (10-12,9-9,4-14,3-3)
+OL,18,CUtv,GNSH: 5x2 FLA: 5x2
+OL,19,CDomare:GFurman South,Brandon Blandina
+OL,20,CPublik:G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,32805
+SC,0005
+PS,8100
+CT,8,T
+OL,1,T]G         NHL-matchen fakta
+OL,2,BIshockey NHL                     G 5/12
 OL,3,FDallas          - NY Rangers        4-5
 OL,4,C(1-2,3-1,0-2)
 OL,5,CF|rsta:G1-0 (3.15) Wyatt Johnston (
@@ -26,12 +134,12 @@ OL,20,CUtv,GDAL: 4x2 NYR: 4x2
 OL,21,CDomare:GFrancis Charron,Brandon Schrade
 OL,22,CPublik:G
 OL,23,T]G
-PN,32802
-SC,0002
+PN,32806
+SC,0006
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 2/8
+OL,2,BIshockey NHL                     G 6/12
 OL,3,FCalgary         - Winnipeg          5-2
 OL,4,C(2-0,1-0,2-2)
 OL,5,G
@@ -53,12 +161,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32803
-SC,0003
+PN,32807
+SC,0007
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 3/8
+OL,2,BIshockey NHL                     G 7/12
 OL,3,FUtah            - Colorado          2-1
 OL,4,C(0-0,0-1,2-0)
 OL,5,G
@@ -80,12 +188,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32804
-SC,0004
+PN,32808
+SC,0008
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 4/8
+OL,2,BIshockey NHL                     G 8/12
 OL,3,FVegas           - St Louis          2-4
 OL,4,C(2-1,0-2,0-1)
 OL,5,G
@@ -107,12 +215,12 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,32805
-SC,0005
+PN,32809
+SC,0009
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 5/8
+OL,2,BIshockey NHL                     G 9/12
 OL,3,FDetroit         - Carolina          3-5
 OL,4,C(1-3,1-0,1-2)
 OL,5,CF|rsta:G0-1 (6.51) Jaccob Slavin (
@@ -134,12 +242,12 @@ OL,20,CDomare:GRiley Brace,Jon McIsaac
 OL,21,CPublik:G
 OL,22,G
 OL,23,T]G
-PN,32806
-SC,0006
+PN,32810
+SC,0010
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 6/8
+OL,2,BIshockey NHL                     G10/12
 OL,3,FColumbus        - Washington        3-8
 OL,4,C(2-2,1-4,0-2)
 OL,5,CF|rsta:G0-1 (0.26) Pierre-Luc Dubois (
@@ -161,12 +269,12 @@ OL,20,CUtv,GCBJ: 2x2 WSH: 2x2
 OL,21,CDomare:GCarter Sandlak,Gord Dwyer
 OL,22,CPublik:G
 OL,23,T]G
-PN,32807
-SC,0007
+PN,32811
+SC,0011
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 7/8
+OL,2,BIshockey NHL                     G11/12
 OL,3,FOttawa          - Pittsburgh        6-3
 OL,4,C(3-0,2-0,1-3)
 OL,5,CF|rsta:G1-0 (12.13) Claude Giroux (
@@ -188,12 +296,12 @@ OL,20,CUtv,GOTT: 5x2 PIT: 3x2
 OL,21,CDomare:GGraham Skilliter,Morgan MacPhee
 OL,22,CPublik:G
 OL,23,T]G
-PN,32808
-SC,0008
+PN,32812
+SC,0012
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,BIshockey NHL                     G 8/8
+OL,2,BIshockey NHL                     G12/12
 OL,3,FTampa Bay       - Montreal          1-4
 OL,4,C(1-1,0-2,0-1)
 OL,5,G

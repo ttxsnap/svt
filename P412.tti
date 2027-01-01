@@ -6,23 +6,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Jokkmokk
 OL,2,                                  G 1/6
 OL,3,FFredagGMulet.
-OL,4,G-6 grader. Nord 4 m/s.
+OL,4,G-8 grader. V{st 1 m/s.
 OL,5,GSolen upp 10.25. Solen ned 13.03.
 OL,6,
-OL,7,FL|rdagGSn|.
+OL,7,FL|rdagGMulet.
 OL,8,G-7 grader. V{st 1 m/s.
 OL,9,GSolen upp 10.23. Solen ned 13.06.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G-9 grader. Nordv{st 2 m/s.
+OL,12,G-10 grader. V{st 2 m/s.
 OL,13,GSolen upp 10.20. Solen ned 13.09.
 OL,14,
 OL,15,FM}ndagGMulet.
-OL,16,G-16 grader. V{st 1 m/s.
+OL,16,G-14 grader. V{st 1 m/s.
 OL,17,GSolen upp 10.18. Solen ned 13.13.
 OL,18,
 OL,19,FTisdagGMulet.
-OL,20,G-16 grader. Sydost 1 m/s.
+OL,20,G-16 grader. Ost 2 m/s.
 OL,21,GSolen upp 10.15. Solen ned 13.16.
 OL,22,
 OL,23,D]GKvikkjokk f|ljer automatiskt >>
@@ -33,23 +33,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kvikkjokk
 OL,2,                                  G 2/6
 OL,3,FFredagGMulet.
-OL,4,G-7 grader. Vindstilla.
+OL,4,G-10 grader. Nordv{st 1 m/s.
 OL,5,GSolen upp 10.45. Solen ned 12.59.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-10 grader. Nordv{st 1 m/s.
+OL,8,G-8 grader. Nordv{st 1 m/s.
 OL,9,GSolen upp 10.42. Solen ned 13.03.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G-10 grader. Nordv{st 1 m/s.
+OL,12,G-14 grader. Nordv{st 1 m/s.
 OL,13,GSolen upp 10.39. Solen ned 13.07.
 OL,14,
 OL,15,FM}ndagGHalvklart.
-OL,16,G-14 grader. Nordv{st 2 m/s.
+OL,16,G-4 grader. V{st 2 m/s.
 OL,17,GSolen upp 10.36. Solen ned 13.11.
 OL,18,
 OL,19,FTisdagGMulet.
-OL,20,G-14 grader. Vindstilla.
+OL,20,G-17 grader. Vindstilla.
 OL,21,GSolen upp 10.33. Solen ned 13.15.
 OL,22,
 OL,23,D]GKiruna f|ljer automatiskt >>
@@ -60,23 +60,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Kiruna
 OL,2,                                  G 3/6
 OL,3,FFredagGMulet.
-OL,4,G-9 grader. Nordost 3 m/s.
+OL,4,G-12 grader. Sydv{st 1 m/s.
 OL,5,GPolarnatt.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-9 grader. V{st 1 m/s.
+OL,8,G-10 grader. Vindstilla.
 OL,9,GSolen upp 11.24. Solen ned 12.01.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G-11 grader. Nordv{st 1 m/s.
+OL,12,G-13 grader. V{st 1 m/s.
 OL,13,GSolen upp 11.14. Solen ned 12.12.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G-19 grader. V{st 2 m/s.
+OL,15,FM}ndagGMulet.
+OL,16,G-16 grader. V{st 2 m/s.
 OL,17,GSolen upp 11.07. Solen ned 12.21.
 OL,18,
 OL,19,FTisdagGMulet.
-OL,20,G-13 grader. Syd 2 m/s.
+OL,20,G-14 grader. Syd 3 m/s.
 OL,21,GSolen upp 11.00. Solen ned 12.28.
 OL,22,
 OL,23,D]GRiksgr{nsen f|ljer automatiskt >>
@@ -87,7 +87,7 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Riksgr{nsen
 OL,2,                                  G 4/6
 OL,3,FFredagGHalvklart.
-OL,4,G-8 grader. Ost 5 m/s.
+OL,4,G-10 grader. Ost 2 m/s.
 OL,5,GPolarnatt.
 OL,6,
 OL,7,FL|rdagGHalvklart.
@@ -114,23 +114,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Pajala
 OL,2,                                  G 5/6
 OL,3,FFredagGSn|blandat regn.
-OL,4,G-6 grader. Nordost 4 m/s.
+OL,4,G-7 grader. Sydv{st 2 m/s.
 OL,5,GSolen upp 10.33. Solen ned 12.26.
 OL,6,
 OL,7,FL|rdagGSn|.
-OL,8,G-6 grader. Sydv{st 2 m/s.
+OL,8,G-7 grader. Sydv{st 2 m/s.
 OL,9,GSolen upp 10.30. Solen ned 12.30.
 OL,10,
-OL,11,FS|ndagGSn|.
-OL,12,G-3 grader. Ost 2 m/s.
+OL,11,FS|ndagGMulet.
+OL,12,G-8 grader. Nord 2 m/s.
 OL,13,GSolen upp 10.26. Solen ned 12.35.
 OL,14,
-OL,15,FM}ndagGL{tt molnighet.
-OL,16,G-19 grader. V{st 1 m/s.
+OL,15,FM}ndagGMulet.
+OL,16,G-17 grader. Nordv{st 1 m/s.
 OL,17,GSolen upp 10.23. Solen ned 12.39.
 OL,18,
-OL,19,FTisdagGSol.
-OL,20,G-22 grader. Syd 1 m/s.
+OL,19,FTisdagGL{tt molnighet.
+OL,20,G-23 grader. Syd 1 m/s.
 OL,21,GSolen upp 10.19. Solen ned 12.44.
 OL,22,
 OL,23,D]GHaparanda f|ljer automatiskt >>
@@ -140,8 +140,8 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Haparanda
 OL,2,                                  G 6/6
-OL,3,FFredagGSn|.
-OL,4,G-2 grader. Nordost 4 m/s.
+OL,3,FFredagGSn|blandat regn.
+OL,4,G0 grader. Syd 4 m/s.
 OL,5,GSolen upp 09.47. Solen ned 13.06.
 OL,6,
 OL,7,FL|rdagGSn|blandat regn.

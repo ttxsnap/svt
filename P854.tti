@@ -5,14 +5,14 @@ PS,8100
 OL,1,T]G           M]LSERVICE test
 OL,2,G
 OL,3,BIshockey NHL
-OL,4,GNashville    - Florida      X - XB20:00
-OL,5,C(X-X,X-X,X-X)
-OL,6,GChicago      - Boston       X - XB21:00
-OL,7,C(X-X,X-X,X-X)
-OL,8,GSan Jose     - Philadelphia X - XB22:00
-OL,9,C(X-X,X-X,X-X)
-OL,10,GAnaheim      - New Jersey   X - XB22:00
-OL,11,C(X-X,X-X,X-X)
+OL,4,GNashville    - Florida      3 - 3B20:00
+OL,5,C(3-2,0-0,0-1,0-0,0-0)
+OL,6,GChicago      - Boston       3 - 1B21:00
+OL,7,C(0-0,3-1,X-X)
+OL,8,GSan Jose     - Philadelphia 0 - 1B22:00
+OL,9,C(0-1,0-0,X-X)
+OL,10,GAnaheim      - New Jersey   0 - 0B22:00
+OL,11,C(0-0,X-X,X-X)
 OL,12,G
 OL,13,G
 OL,14,G

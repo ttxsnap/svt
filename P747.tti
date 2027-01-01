@@ -1,6 +1,6 @@
 DE,SVT1 HD
 PN,74701
-SC,0001
+SC,0000
 PS,8100
 CT,8,T
 OL,1,T]GRIDSPORT dressyr, VM
@@ -27,6 +27,33 @@ OL,21,G
 OL,22,G
 OL,23,T]G
 PN,74702
+SC,0001
+PS,8100
+CT,8,T
+OL,1,T]GRIDSPORT dressyr, VM
+OL,2,G
+OL,3,BDressyr Grand Prix-Lag Del 1     B11.08
+OL,4,G
+OL,5,F  1.GTyskland             GGERF   75,96
+OL,6,F  2.GStorbritannien       GGBRF   73,82
+OL,7,F  3.GAustralien           GAUSF   72,39
+OL,8,F  4.CSverige              CSWEF   72,38
+OL,9,F  5.GDanmark              GDENF   72,17
+OL,10,F  6.GPortugal             GPORF   71,40
+OL,11,F  7.G\sterrike            GAUTF   70,73
+OL,12,F  8.GUSA                  GUSAF   70,61
+OL,13,F  9.GKanada               GCANF   70,56
+OL,14,F 10.GBelgien              GBELF   69,69
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G
+PN,74703
 SC,0002
 PS,8100
 CT,8,T
@@ -53,7 +80,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74703
+PN,74704
 SC,0003
 PS,8100
 CT,8,T
@@ -80,7 +107,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74704
+PN,74705
 SC,0004
 PS,8100
 CT,8,T
@@ -107,7 +134,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74705
+PN,74706
 SC,0005
 PS,8100
 CT,8,T
@@ -134,7 +161,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74706
+PN,74707
 SC,0006
 PS,8100
 CT,8,T
@@ -161,7 +188,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74707
+PN,74708
 SC,0007
 PS,8100
 CT,8,T
@@ -188,7 +215,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74708
+PN,74709
 SC,0008
 PS,8100
 CT,8,T
@@ -215,7 +242,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74709
+PN,74710
 SC,0009
 PS,8100
 CT,8,T
@@ -242,7 +269,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74710
+PN,74711
 SC,0010
 PS,8100
 CT,8,T
@@ -269,7 +296,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74711
+PN,74712
 SC,0011
 PS,8100
 CT,8,T
@@ -296,7 +323,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74712
+PN,74713
 SC,0012
 PS,8100
 CT,8,T
@@ -323,7 +350,7 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74713
+PN,74714
 SC,0013
 PS,8100
 CT,8,T
