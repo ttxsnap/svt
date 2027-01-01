@@ -14,14 +14,14 @@ OL,8,C29/12FFinland    - USA         1-2C  SD
 OL,9,C30/12CSverige   F- Tyskland    2-1
 OL,10,G     FTyskland   - Slovakien   2-3C  SD
 OL,11,C31/12FFinland    - Slovakien   6-2
-OL,12,C1/1  GUSA        -CSverige
+OL,12,C1/1  FUSA        -CSverige   F 6-2
 OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Finland    4  3  0  0  1  17-8    10
-OL,18,B 2 USA        3  2  0  1  0  12-7     8
-OL,19,B 3 Sverige    3  2  1  0  0   9-8     6
+OL,17,B 1 USA        4  3  0  1  0  18-9    11
+OL,18,B 2 Finland    4  3  0  0  1  17-8    10
+OL,19,B 3 Sverige    4  2  2  0  0  11-14    6
 OL,20,B 4 Slovakien  4  0  3  1  0  10-17    2
 OL,21,C 5 Tyskland   4  0  3  0  1   8-16    1
 OL,22,G
@@ -60,10 +60,10 @@ CT,8,T
 OL,1,T]GISHOCKEY VM U-20 herrar slutspel
 OL,2,G                                 G 3/3
 OL,3,BKvartsfinal
-OL,4,C2/1  GA2         - B3
-OL,5,GG     B2         - A3
-OL,6,C3/1  GB1         - A4
-OL,7,GG     A1         - B4
+OL,4,C2/1  GFinland    - Schweiz
+OL,5,GG     Tjeckien   -CSverige
+OL,6,C3/1  GUSA        - Lettland
+OL,7,GG     Kanada     - Slovakien
 OL,8,BSemifinal
 OL,9,C4/1  G2:a plats  - 3:e plats
 OL,10,C5/1  G1:a plats  - 4:e plats

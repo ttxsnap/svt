@@ -3,11 +3,11 @@ PN,62101
 SC,0001
 PS,8100
 CT,8,T
-OL,1,A]GMTV4 Torsdag 31/12GGGGGGGGGGGGG1(2)
+OL,1,A]GMTV4 Fredag 1/1GGGGGGGGGGGGGGGG1(2)
 OL,2,
 OL,3,G06.15BThe other Bennet sister
 OL,4,G06.55BMistletoe murders
-OL,5,G07.55BNyhetsmorgon
+OL,5,G07.58BNyhetsmorgon
 OL,6,G12.00BBytt {r bytt VIP
 OL,7,G13.30BHalv }tta hos mig
 OL,8,G14.00BSjuksystrarna p} Fredenslund
@@ -18,26 +18,26 @@ OL,12,G17.25BThe other Bennet sister
 OL,13,G18.00BGrand designs Sverige
 OL,14,G19.00BNyheterna
 OL,15,G19.20BV{dret
-OL,16,G19.30BHalv }tta hos mig
-OL,17,G20.00BBingolotto
-OL,18,G22.00BNyheterna
-OL,19,G22.05BV{dret
-OL,20,G22.15BBingolotto
-OL,21,G00.15BThe rookie
-OL,22,G01.10BThe rookie
+OL,16,G19.30BPostkodmiljon{ren
+OL,17,G20.00BTV4:s ny}rskarameller
+OL,18,G22.00BNyheterna och sporten
+OL,19,G22.09BV{dret
+OL,20,G22.10BSvenska revyn
+OL,21,G00.45BEn runda till
+OL,22,G03.10BNora Sand
 OL,23,A]GReservation f|r {ndr. * Kanal 5 622
 PN,62102
 SC,0002
 PS,8100
 CT,8,T
-OL,1,A]GMTV4 Torsdag 31/12GGGGGGGGGGGGG2(2)
+OL,1,A]GMTV4 Fredag 1/1GGGGGGGGGGGGGGGG2(2)
 OL,2,
-OL,3,G02.10BTrigger point
-OL,4,G03.10BNora Sand
-OL,5,G04.15BNyheterna story: Nazistmarschen -
-OL,6,BBBBBBBmotst}ndarna och mordet
-OL,7,G05.10BPoliserna i v}ldsv}gen
-OL,8,G05.35-06.15BThe other Bennet sister
+OL,3,G04.10BNyheterna story: Sexf|rbrytaren
+OL,4,BBBBBBBoch presidenten
+OL,5,G05.10BPoliserna i v}ldsv}gen
+OL,6,G05.40-06.20BThe other Bennet sister
+OL,7,G
+OL,8,G
 OL,9,G
 OL,10,G
 OL,11,G

@@ -1,22 +1,50 @@
 DE,SVT1 HD
-PN,66400
-SC,0000
+PN,66401
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 22.00-22.30
-OL,2,G
-OL,3,BMBBBBBBBBBBBBBBDr|mlandet
+CT,8,T
+OL,1,D]GSVT1 kl 21.00-22.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBBTunna bl} linjen
 OL,4,
 OL,5,G
-OL,6,CCS{song 2.
-OL,7,GGCarina Bergfeldts och Farah Abadis
-OL,8,GGresa i Australien har kommit till
-OL,9,GGsitt slut i den dr|mmiga sm}staden
-OL,10,GGByron Bay. H{r har landets kulturelit
-OL,11,GGsina sommarresidens och surfarna
-OL,12,GGvallf{rdar hit. Men {r egentligen
-OL,13,GGallt s} vackert som det ser ut? Del 6
-OL,14,GGav 6.
-OL,15,GGHD. Textat sidan 199
+OL,6,CCSvensk dramaserie fr}n 2026. S{song
+OL,7,CC4.
+OL,8,GGJulafton. Jesses exfru och nya man {r
+OL,9,GGp} bes|k och den stora familjen
+OL,10,GGf|rbereder sig f|r att fira julen
+OL,11,GGtillsammans i lugn och ro. Men ett
+OL,12,GGolaga intr}ng {ndrar s{kerhetsl{get
+OL,13,GGdrastiskt och v}ra poliser kallas in
+OL,14,GGtill jobb, mitt under Kalle. JSara
+OL,15,GGoch Magnus f|rs|ker att h}lla
+OL,16,GGjulefriden levande, men n{r Magnus
+OL,17,GGf|r{ldrar kommer p} bes|k st}r inte
+OL,18,GGSara ut l{ngre och hon best{mmer sig
+OL,19,GGf|r att fatta ett drastiskt beslut.
+OL,20,GGJI rollerna: Amanda Jansson, Oscar
+OL,21,GGT|ringe, Per Lasson m.fl. Del 2 av 4.
+OL,22,CC([ven i SVT1 4/1 och 6/1)
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,66402
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT1 kl 21.00-22.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBBTunna bl} linjen
+OL,4,
+OL,5,G
+OL,6,GGHD. Textat sidan 199
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
 OL,16,G
 OL,17,G
 OL,18,G

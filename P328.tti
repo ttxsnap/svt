@@ -4,52 +4,52 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 1/8
-OL,3,BIshockey NHL
-OL,4,GDallas         - NY Rangers       4 - 3
-OL,5,C(1-2,3-1,X-X)
-OL,6,G
-OL,7,CF|rsta:G1-0 (3.15) Wyatt Johnston (
-OL,8,GHeiskanen/Benn), 1-1 5/4 (6.43) Alexis
-OL,9,GLafreniere (Fox/Perreault), 1-2
-OL,10,G(9.15) Tye Kartye (Morrow/Zibanejad)
-OL,11,CAndra:G1-3 5/4 (22.18) Gabriel Perreaul
-OL,12,G(Zibanejad/Miller), 2-3 5/4 (26.04)
-OL,13,GWyatt Johnston (Seguin/Benn), 3-3 5/4
-OL,14,G(35.18) Roope Hintz (Heiskanen/Johnston
-OL,15,G), 4-3 5/4 (38.47) Thomas Harley (
-OL,16,GPerron/Hryckowian)
-OL,17,G
-OL,18,CSkott:G23-15 (7-8,16-7)
-OL,19,CUtv,GDAL: 2x2 NYR: 4x2
-OL,20,CDomare:GFrancis Charron,Brandon Schrade
-OL,21,CPublik:G
-OL,22,G
+OL,2,BIshockey NHL                     G 1/8
+OL,3,FDallas          - NY Rangers        4-5
+OL,4,C(1-2,3-1,0-2)
+OL,5,CF|rsta:G1-0 (3.15) Wyatt Johnston (
+OL,6,GHeiskanen/Benn), 1-1 5/4 (6.43) Alexis
+OL,7,GLafreniere (Fox/Perreault), 1-2
+OL,8,G(9.15) Tye Kartye (Morrow/Zibanejad)
+OL,9,CAndra:G1-3 5/4 (22.18) Gabriel Perreaul
+OL,10,G(Zibanejad/Miller), 2-3 5/4 (26.04)
+OL,11,GWyatt Johnston (Seguin/Benn), 3-3 5/4
+OL,12,G(35.18) Roope Hintz (Heiskanen/Johnston
+OL,13,G), 4-3 5/4 (38.47) Thomas Harley (
+OL,14,GPerron/Hryckowian)
+OL,15,CTredje:G4-4 (40.36) Tye Kartye (Miller/
+OL,16,GGavrikov), 4-5 (43.11) Alexis Lafrenier
+OL,17,G(Perreault)
+OL,18,G
+OL,19,CSkott:G32-23 (7-8,16-7,9-8)
+OL,20,CUtv,GDAL: 4x2 NYR: 4x2
+OL,21,CDomare:GFrancis Charron,Brandon Schrade
+OL,22,CPublik:G
 OL,23,T]G
 PN,32802
 SC,0002
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 2/8
-OL,3,BIshockey NHL
-OL,4,FCalgary         - Winnipeg          5-2
-OL,5,C(2-0,1-0,2-2)
-OL,6,G
-OL,7,CF|rsta:G1-0 (0.49) Yegor Sharangovich (
-OL,8,GBacklund/Coronato), 2-0 (2.55) Mikael
-OL,9,GBacklund (Kuznetsov)
-OL,10,CAndra:G3-0 (22.19) Martin Pospisil
-OL,11,CTredje:G3-1 (42.13) Morgan Barron (
-OL,12,GPerfetti), 4-1 (51.52) Mikael Backlund
-OL,13,G(Middleton/Nemec), 4-2 (56.31) Mark
-OL,14,GScheifele (Connor/Pionk), 5-2 (58.07)
-OL,15,GYegor Sharangovich (Pospisil)
-OL,16,G
-OL,17,CSkott:G28-27 (13-10,7-10,8-7)
-OL,18,CUtv,GCGY: 2x5 2x2 WPG: 2x5 1x2
-OL,19,CDomare:GJustin Kea,Garrett Rank
-OL,20,CPublik:G
+OL,2,BIshockey NHL                     G 2/8
+OL,3,FCalgary         - Winnipeg          5-2
+OL,4,C(2-0,1-0,2-2)
+OL,5,G
+OL,6,CF|rsta:G1-0 (0.49) Yegor Sharangovich (
+OL,7,GBacklund/Coronato), 2-0 (2.55) Mikael
+OL,8,GBacklund (Kuznetsov)
+OL,9,CAndra:G3-0 (22.19) Martin Pospisil
+OL,10,CTredje:G3-1 (42.13) Morgan Barron (
+OL,11,GPerfetti), 4-1 (51.52) Mikael Backlund
+OL,12,G(Middleton/Nemec), 4-2 (56.29) Mark
+OL,13,GScheifele (Pionk/Connor), 5-2 (58.07)
+OL,14,GYegor Sharangovich (Pospisil)
+OL,15,G
+OL,16,CSkott:G28-27 (13-10,7-10,8-7)
+OL,17,CUtv,GCGY: 2x5 2x2 WPG: 2x5 1x2
+OL,18,CDomare:GJustin Kea,Garrett Rank
+OL,19,CPublik:G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
@@ -58,22 +58,22 @@ SC,0003
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 3/8
-OL,3,BIshockey NHL
-OL,4,FUtah            - Colorado          2-1
-OL,5,C(0-0,0-1,2-0)
-OL,6,G
-OL,7,CF|rsta:G
-OL,8,CAndra:G0-1 5/4 (24.07) Gabriel Landesko
-OL,9,G(Necas/MacKinnon)
-OL,10,CTredje:G1-1 (54.55) MacKenzie Weegar (
-OL,11,GCooley/Guenther), 2-1 (59.16) Vincent
-OL,12,GTrocheck (Sergachyov/Weegar)
-OL,13,G
-OL,14,CSkott:G30-30 (7-8,13-14,10-8)
-OL,15,CUtv,GUTA: 1x2 COL: 1x2
-OL,16,CDomare:GWes McCauley,Kendrick Nicholson
-OL,17,CPublik:G
+OL,2,BIshockey NHL                     G 3/8
+OL,3,FUtah            - Colorado          2-1
+OL,4,C(0-0,0-1,2-0)
+OL,5,G
+OL,6,CF|rsta:G
+OL,7,CAndra:G0-1 5/4 (24.07) Gabriel Landesko
+OL,8,G(Necas/MacKinnon)
+OL,9,CTredje:G1-1 (54.55) MacKenzie Weegar (
+OL,10,GCooley/Guenther), 2-1 (59.16) Vincent
+OL,11,GTrocheck (Sergachyov/Weegar)
+OL,12,G
+OL,13,CSkott:G30-30 (7-8,13-14,10-8)
+OL,14,CUtv,GUTA: 1x2 COL: 1x2
+OL,15,CDomare:GWes McCauley,Kendrick Nicholson
+OL,16,CPublik:G
+OL,17,G
 OL,18,G
 OL,19,G
 OL,20,G
@@ -85,25 +85,25 @@ SC,0004
 PS,8100
 CT,8,T
 OL,1,T]G         NHL-matchen fakta
-OL,2,G                                 G 4/8
-OL,3,BIshockey NHL
-OL,4,FVegas           - St Louis          2-4
-OL,5,C(2-1,0-2,0-1)
-OL,6,G
-OL,7,CF|rsta:G1-0 (1.06) Mitchell Marner (
-OL,8,GCoghlan/Karlsson), 1-1 (11.49) Connor
-OL,9,GMcMichael (Carlo), 2-1 (17.17) Braeden
-OL,10,GBowman (Eichel/Barbashev)
-OL,11,CAndra:G2-2 5/4 (24.09) Philip Broberg (
-OL,12,GThomas/Snuggerud), 2-3 (32.39) Dylan
-OL,13,GHolloway (Buchnevich)
-OL,14,CTredje:G2-4 (56.52) Aleksanteri Kaskim{
-OL,15,G(Carlo/Holloway)
-OL,16,G
-OL,17,CSkott:G22-30 (8-7,5-17,9-6)
-OL,18,CUtv,GVGK: 2x2 STL: 1x2
-OL,19,CDomare:GJean Hebert,Pierre Lambert
-OL,20,CPublik:G
+OL,2,BIshockey NHL                     G 4/8
+OL,3,FVegas           - St Louis          2-4
+OL,4,C(2-1,0-2,0-1)
+OL,5,G
+OL,6,CF|rsta:G1-0 (1.06) Mitchell Marner (
+OL,7,GCoghlan/Karlsson), 1-1 (11.49) Connor
+OL,8,GMcMichael (Carlo), 2-1 (17.17) Braeden
+OL,9,GBowman (Eichel/Barbashev)
+OL,10,CAndra:G2-2 5/4 (24.09) Philip Broberg (
+OL,11,GThomas/Snuggerud), 2-3 (32.39) Dylan
+OL,12,GHolloway (Buchnevich)
+OL,13,CTredje:G2-4 (56.52) Aleksanteri Kaskim{
+OL,14,G(Carlo/Holloway)
+OL,15,G
+OL,16,CSkott:G22-30 (8-7,5-17,9-6)
+OL,17,CUtv,GVGK: 2x2 STL: 1x2
+OL,18,CDomare:GJean Hebert,Pierre Lambert
+OL,19,CPublik:G
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G

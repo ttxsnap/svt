@@ -1,25 +1,53 @@
 DE,SVT1 HD
-PN,66300
-SC,0000
+PN,66301
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 21.30-22.00
-OL,2,G
-OL,3,BMBBBBBBBBBBBBB[lskade stad
+CT,8,T
+OL,1,D]GSVT2 kl 20.20-22.25
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBJag {r Ulla Winblad
 OL,4,
 OL,5,G
-OL,6,CCArkitekturserie fr}n 2026
-OL,7,GG[r det alltid b{st att bevara gamla
-OL,8,GGhus, eller finns det tillf{llen d}
-OL,9,GGdet {r b{ttre att riva och bygga
-OL,10,GGnytt? Ida Kukkapuro utforskar
-OL,11,GGHelsingfors lager av historia i det
-OL,12,GGs} kallade Ormhuset. Hon bes|ker
-OL,13,GGocks} stadshuset i Lahtis, ritat av
-OL,14,GGEliel Saarinen och nu p}nyttf|tt, och
-OL,15,GGm|ter de boende i Annala som sj{lva
-OL,16,GGhar tagit initiativ till att utveckla
-OL,17,GGsitt omr}de. Del 7 av 8.
-OL,18,GGHD.
+OL,6,CCOperakabar` fr}n Folkoperan.
+OL,7,GGAlla sj|ng om henne, }tr}dde och
+OL,8,GGskr{vlade om henne - men vem var hon?
+OL,9,GGDen unga Maria Christina Kiellstr|ms
+OL,10,GGcharm och slagf{rdighet ska ha
+OL,11,GGinspirerat trubaduren Carl Michael
+OL,12,GGBellman att dikta om hennes
+OL,13,GGlusts|kande alter ego Ulla Winblad.
+OL,14,GGFolkoperans hyllade
+OL,15,GGjubileumsf|rest{llning r|r sig fr}n
+OL,16,GG1700-talets skaml|sa skvaller {nda
+OL,17,GGfram till uppg|relsen med myten om
+OL,18,GGUlla Winblad. Skriven av Klas
+OL,19,GG\stergren med nykomponerad musik av
+OL,20,GGAndrea Tarrodi. I rollerna: Hanna
+OL,21,GGDorsin, Bj|rn Kjellman, Tessan-Maria
+OL,22,GGLehmussaari, Wiktor Sundqvist m.fl.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,66302
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT2 kl 20.20-22.25
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBJag {r Ulla Winblad
+OL,4,
+OL,5,G
+OL,6,GGRegi: Nora Nilsson. Folkoperans
+OL,7,GGorkester leds av Gudrun Dahlkvist.
+OL,8,CC([ven i SVT2 3/1)
+OL,9,GGHD. Textat sidan 199
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
 OL,19,G
 OL,20,G
 OL,21,G
