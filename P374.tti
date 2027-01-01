@@ -13,16 +13,16 @@ OL,7,G     FSlovakien  - USA         3-4
 OL,8,C29/12FFinland    - USA         1-2C  SD
 OL,9,C30/12CSverige   F- Tyskland    2-1
 OL,10,G     FTyskland   - Slovakien   2-3C  SD
-OL,11,C31/12GFinland    - Slovakien
+OL,11,C31/12FFinland    - Slovakien   6-2
 OL,12,C1/1  GUSA        -CSverige
 OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 USA        3  2  0  1  0  12-7     8
-OL,18,B 2 Finland    3  2  0  0  1  11-6     7
+OL,17,B 1 Finland    4  3  0  0  1  17-8    10
+OL,18,B 2 USA        3  2  0  1  0  12-7     8
 OL,19,B 3 Sverige    3  2  1  0  0   9-8     6
-OL,20,B 4 Slovakien  3  0  2  1  0   8-11    2
+OL,20,B 4 Slovakien  4  0  3  1  0  10-17    2
 OL,21,C 5 Tyskland   4  0  3  0  1   8-16    1
 OL,22,G
 OL,23,T]G         Grupp B f|ljer >>>
@@ -41,13 +41,13 @@ OL,8,G     FSchweiz    - Tjeckien    1-4
 OL,9,C30/12FNorge      - Kanada      1-7
 OL,10,G     FNorge      - Lettland    2-3
 OL,11,C31/12FLettland   - Schweiz     3-7
-OL,12,C1/1  GTjeckien   - Kanada
+OL,12,C1/1  FTjeckien   - Kanada      1-5
 OL,13,G
 OL,14,G
 OL,15,G
 OL,16,G
-OL,17,B 1 Kanada     3  3  0  0  0  22-5     9
-OL,18,B 2 Tjeckien   3  3  0  0  0  16-5     9
+OL,17,B 1 Kanada     4  4  0  0  0  27-6    12
+OL,18,B 2 Tjeckien   4  3  1  0  0  17-10    9
 OL,19,B 3 Schweiz    4  1  2  1  0  14-16    5
 OL,20,B 4 Lettland   4  1  3  0  0   8-21    3
 OL,21,C 5 Norge      4  0  3  0  1   8-21    1

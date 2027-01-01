@@ -14,9 +14,9 @@ OL,8,C31/12FDetroit    - Carolina    3-5
 OL,9,G     FColumbus   - Washington  3-8
 OL,10,G     FOttawa     - Pittsburgh  6-3
 OL,11,G     FTampa Bay  - Montreal    1-4
-OL,12,GG     Vegas      - St Louis
-OL,13,GG     Utah       - Colorado
-OL,14,GG     Calgary    - Winnipeg
+OL,12,G     FVegas      - St Louis    2-4
+OL,13,G     FUtah       - Colorado    2-1
+OL,14,G     FCalgary    - Winnipeg    5-2
 OL,15,GG     Dallas     - NY Rangers
 OL,16,G
 OL,17,G
@@ -61,22 +61,22 @@ OL,1,T]GISHOCKEY NHL, Western ConferencC 3/3
 OL,2,G
 OL,3,C           Central Division
 OL,4,B 1 Minnesota    41 25  9  7 141-113  57
-OL,5,B 2 Colorado     38 23 10  5 147-109  51
+OL,5,B 2 Colorado     39 23 11  5 148-111  51
 OL,6,B 3 Nashville    40 21 10  9 130-119  51
-OL,7,G 4 Dallas       38 22 13  3 117-105  47
-OL,8,G 5 Utah         41 21 15  5 129-136  47
-OL,9,G 6 St Louis     41 21 16  4 137-136  46
-OL,10,G 7 Winnipeg     41 20 16  5 124-130  45
+OL,7,G 4 Utah         42 22 15  5 131-137  49
+OL,8,G 5 St Louis     42 22 16  4 141-138  48
+OL,9,G 6 Dallas       38 22 13  3 117-105  47
+OL,10,G 7 Winnipeg     42 20 17  5 126-135  45
 OL,11,G 8 Chicago      38 14 22  2  95-144  30
 OL,12,G
 OL,13,C           Pacific Division
 OL,14,B 1 Edmonton     42 29  9  4 151-113  62
-OL,15,B 2 Vegas        41 21  9 11 140-124  53
+OL,15,B 2 Vegas        42 21 10 11 142-128  53
 OL,16,B 3 San Jose     43 21 19  3 127-156  45
 OL,17,G 4 Anaheim      41 19 19  3 146-149  41
 OL,18,G 5 Los Angeles  38 18 17  3 120-121  39
 OL,19,G 6 Seattle      38 16 15  7 126-137  39
-OL,20,G 7 Calgary      40 16 20  4 101-140  36
+OL,20,G 7 Calgary      41 17 20  4 106-142  38
 OL,21,G 8 Vancouver    42  9 31  2 108-171  20
 OL,22,G
 OL,23,T]G         Matcher f|ljer >>>
