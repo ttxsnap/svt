@@ -5,29 +5,56 @@ PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
-OL,3,BTotalt - 8 av 27 Delt{vl (2026-12-14)
-OL,4,F  1.GJohannes H. Kl{bo      GNOR   G779
-OL,5,F  2.GLars Heggen            GNOR   G606
-OL,6,F  3.GDavide Graz            GITA   G486
-OL,7,F  4.GGus Schumacher         GUSA   G440
-OL,8,F  5.GMartin L. Nyenget      GNOR   G410
-OL,9,F  6.GHarald \stberg Amundse GNOR   G409
-OL,10,F  7.GAndreas Ree            GNOR   G400
-OL,11,F  8.GEmil Iversen           GNOR   G355
-OL,12,F  9.GMartino Carollo        GITA   G332
-OL,13,F 10.GTheo Schely            GFRA   G286
-OL,14,F 16.CLeo Johansson          CSWE   C233
-OL,15,F 36.CGustaf Berglund        CSWE   C149
-OL,16,F 37.CAnton Grahn            CSWE   C148
-OL,17,F 38.CGeorge Ersson          CSWE   C147
-OL,18,F 40.CEmil Danielsson        CSWE   C144
-OL,19,F 41.CWilliam Poromaa        CSWE   C143
-OL,20,F 44.CTruls Gisselman        CSWE   C138
-OL,21,F 50.CEdvin Anger            CSWE   C114
-OL,22,F 68.CAlvar Myhlback         CSWE    C72
+OL,3,BTDS Les Rousses (herrar)          01.01
+OL,4,BSprintti klassiskt - Slutst{llning
+OL,5,F  1.GJohannes H. Kl{bo    NOR   3:39.48
+OL,6,F  2.GErik Valnes          NOR   +  1.83
+OL,7,F  3.GJules Chappaz        FRA      2.44
+OL,8,F  4.GLars Heggen          NOR      4.31
+OL,9,F  5.GElia Barp            ITA      4.36
+OL,10,F  6.GBen Ogden            USA     12.23
+OL,11,F 34.CTruls Gisselman      SWE
+OL,12,F 55.CGustaf Berglund      SWE
+OL,13,F 57.CWilliam Poromaa      SWE
+OL,14,F 52.CLeo Johansson        SWE
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
 OL,23,T]G
 PN,73902
 SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GSKIDOR V{rldscupen, herrar
+OL,2,G
+OL,3,BTotalt - 9 av 27 Delt{vl (2027-01-01)
+OL,4,F  1.GJohannes H. Kl{bo      GNOR   G844
+OL,5,F  2.GLars Heggen            GNOR   G647
+OL,6,F  3.GDavide Graz            GITA   G520
+OL,7,F  4.GHarald \stberg Amundse GNOR   G441
+OL,8,F  5.GGus Schumacher         GUSA   G440
+OL,9,F  6.GMartin L. Nyenget      GNOR   G410
+OL,10,F  7.GAndreas Ree            GNOR   G408
+OL,11,F  8.GEmil Iversen           GNOR   G355
+OL,12,F  9.GMartino Carollo        GITA   G348
+OL,13,F 10.GMattis Stenshagen      GNOR   G318
+OL,14,F 17.CLeo Johansson          CSWE   C233
+OL,15,F 30.CAnton Grahn            CSWE   C180
+OL,16,F 37.CGeorge Ersson          CSWE   C163
+OL,17,F 38.CEmil Danielsson        CSWE   C163
+OL,18,F 40.CGustaf Berglund        CSWE   C149
+OL,19,F 41.CWilliam Poromaa        CSWE   C143
+OL,20,F 44.CTruls Gisselman        CSWE   C138
+OL,21,F 48.CEdvin Anger            CSWE   C127
+OL,22,F 69.CAlvar Myhlback         CSWE    C72
+OL,23,T]G
+PN,73903
+SC,0003
 PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
@@ -53,30 +80,30 @@ OL,20,F 63.CEdvin Anger            CSWE    C29
 OL,21,F 80.CAnton Grahn            CSWE    C10
 OL,22,F 83.CCalle Halfvarsson      CSWE     C9
 OL,23,T]G
-PN,73903
-SC,0003
+PN,73904
+SC,0004
 PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, herrar
 OL,2,G
-OL,3,BSprint - 3 av 10 Delt{vl (2026-12-12)
-OL,4,F  1.GLars Heggen            GNOR   G306
-OL,5,F  2.GJohannes H. Kl{bo      GNOR   G301
-OL,6,F  3.GValerio Grond          GSUI   G223
-OL,7,F  4.GLucas Chanavat         GFRA   G204
-OL,8,F  5.GHarald \stberg Amundse GNOR   G196
-OL,9,F  6.GOskar Opstad Vike      GNOR   G195
-OL,10,F  7.GSimone Mocellini       GITA   G187
-OL,11,F  8.GJules Chappaz          GFRA   G179
-OL,12,F  9.GDavide Graz            GITA   G177
-OL,13,F 10.GRoman Alder            GSUI   G168
-OL,14,F 14.CGeorge Ersson          CSWE   C147
-OL,15,F 17.CEmil Danielsson        CSWE   C140
-OL,16,F 18.CAnton Grahn            CSWE   C138
-OL,17,F 24.CEdvin Anger            CSWE    C85
-OL,18,F 30.COskar Algotsson        CSWE    C66
-OL,19,F 34.CErik Johansson         CSWE    C58
-OL,20,F 53.CMarcus Grate           CSWE    C22
-OL,21,F 59.CTruls Gisselman        CSWE    C16
-OL,22,F 62.CJohan Ekberg           CSWE    C14
+OL,3,BSprint - 4 av 10 Delt{vl (2027-01-01)
+OL,4,F  1.GJohannes H. Kl{bo      GNOR   G366
+OL,5,F  2.GLars Heggen            GNOR   G347
+OL,6,F  3.GValerio Grond          GSUI   G249
+OL,7,F  4.GHarald \stberg Amundse GNOR   G228
+OL,8,F  5.GJules Chappaz          GFRA   G224
+OL,9,F  6.GDavide Graz            GITA   G211
+OL,10,F  7.GSimone Mocellini       GITA   G209
+OL,11,F  8.GLucas Chanavat         GFRA   G205
+OL,12,F  9.GOskar Opstad Vike      GNOR   G195
+OL,13,F 10.GRoman Alder            GSUI   G175
+OL,14,F 11.CAnton Grahn            CSWE   C170
+OL,15,F 13.CGeorge Ersson          CSWE   C163
+OL,16,F 14.CEmil Danielsson        CSWE   C159
+OL,17,F 23.CEdvin Anger            CSWE    C98
+OL,18,F 33.COskar Algotsson        CSWE    C66
+OL,19,F 37.CErik Johansson         CSWE    C58
+OL,20,F 56.CMarcus Grate           CSWE    C22
+OL,21,F 61.CTruls Gisselman        CSWE    C16
+OL,22,F 63.CJohan Ekberg           CSWE    C14
 OL,23,T]G

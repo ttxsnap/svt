@@ -1,21 +1,49 @@
 DE,SVT1 HD
-PN,66000
-SC,0000
+PN,66001
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 19.55-20.00
-OL,2,G
-OL,3,BBBBBBBBDen ostoppbara gula yetin:
-OL,4,BBBBBBBBBBBBBVinterstas regler
+CT,8,T
+OL,1,D]GSVT2 kl 20.20-22.25
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBBJag {r Ulla Winblad
+OL,4,
 OL,5,G
-OL,6,CCEn n{rmare titt p} Vinterstas
-OL,7,CCj{tte-j{tte-j{tte-j{tterimliga
-OL,8,CCregler.
-OL,9,GGEn lite mer ing}ende titt p} n}gra av
-OL,10,GGVinterstas fullt rimliga regler,
-OL,11,GGf|rfattade av Borgm{stare Kr}m.
-OL,12,GGJFULLT rimliga. Allts},
-OL,13,GGj{tte-j{tte-j{tte-j{tterimliga.
-OL,14,GGHD. Textat sidan 199
+OL,6,CCOperakabar` fr}n Folkoperan.
+OL,7,GGAlla sj|ng om henne, }tr}dde och
+OL,8,GGskr{vlade om henne - men vem var hon?
+OL,9,GGDen unga Maria Christina Kiellstr|ms
+OL,10,GGcharm och slagf{rdighet ska ha
+OL,11,GGinspirerat trubaduren Carl Michael
+OL,12,GGBellman att dikta om hennes
+OL,13,GGlusts|kande alter ego Ulla Winblad.
+OL,14,GGFolkoperans hyllade
+OL,15,GGjubileumsf|rest{llning r|r sig fr}n
+OL,16,GG1700-talets skaml|sa skvaller {nda
+OL,17,GGfram till uppg|relsen med myten om
+OL,18,GGUlla Winblad. Skriven av Klas
+OL,19,GG\stergren med nykomponerad musik av
+OL,20,GGAndrea Tarrodi. I rollerna: Hanna
+OL,21,GGDorsin, Bj|rn Kjellman, Tessan-Maria
+OL,22,GGLehmussaari, Wiktor Sundqvist m.fl.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,66002
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT2 kl 20.20-22.25
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBBJag {r Ulla Winblad
+OL,4,
+OL,5,G
+OL,6,GGRegi: Nora Nilsson. Folkoperans
+OL,7,GGorkester leds av Gudrun Dahlkvist.
+OL,8,CC([ven i SVT2 3/1)
+OL,9,GGHD. Textat sidan 199
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
 OL,15,G
 OL,16,G
 OL,17,G

@@ -5,23 +5,23 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Str|mstad
 OL,2,                                  G 1/5
-OL,3,FFredagGSn|blandat regn.
-OL,4,G3 grader. Sydost 3 m/s.
+OL,3,FFredagGL{tt regn.
+OL,4,G3 grader. Ost 3 m/s.
 OL,5,GSolen upp 09.08. Solen ned 15.29.
 OL,6,
-OL,7,FL|rdagGHalvklart.
-OL,8,G3 grader. Ost 4 m/s.
+OL,7,FL|rdagGEnstaka sn|blandade regnskurar.
+OL,8,G1 grader. Nordost 3 m/s.
 OL,9,GSolen upp 09.07. Solen ned 15.30.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G2 grader. Nordost 1 m/s.
+OL,12,G1 grader. Ost 1 m/s.
 OL,13,GSolen upp 09.07. Solen ned 15.32.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G1 grader. Ost 2 m/s.
+OL,15,FM}ndagGSn|.
+OL,16,G1 grader. Nordost 3 m/s.
 OL,17,GSolen upp 09.06. Solen ned 15.33.
 OL,18,
-OL,19,FTisdagGMulet.
+OL,19,FTisdagGSn|blandat regn.
 OL,20,G2 grader. Sydost 7 m/s.
 OL,21,GSolen upp 09.06. Solen ned 15.35.
 OL,22,
@@ -113,7 +113,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Norrk|ping
 OL,2,                                  G 5/5
-OL,3,FFredagGSn|blandat regn.
+OL,3,FFredagGMulet.
 OL,4,G1 grader. Syd 2 m/s.
 OL,5,GSolen upp 08.45. Solen ned 15.12.
 OL,6,

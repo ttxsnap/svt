@@ -1,52 +1,24 @@
 DE,SVT1 HD
-PN,41601
-SC,0001
+PN,41600
+SC,0000
 PS,8100
-CT,8,T
-OL,1,D]GSj|varningar                    1(2)
-OL,2,D]GUppdaterad torsdag kl. 20.26   C 1/2
+OL,1,D]GSj|varningar                    1(1)
+OL,2,D]GUppdaterad fredag kl. 11.05
 OL,3,G
-OL,4,FSydv{stra \stersj|n
+OL,4,FSyd|stra \stersj|n
 OL,5,FGul - Kuling 14-17 m/s
-OL,6,G Sydv{st 14-17 m/s. Fredag f|rmiddag
-OL,7,G avtagande.
-OL,8,G 31 dec kl. 21.00 - 1 jan kl. 11.00
-OL,9,
-OL,10,FS|dra \stersj|n
-OL,11,FGul - Kuling 14-17 m/s
-OL,12,G Sydv{st 14-17 m/s. Sent fredag
-OL,13,G eftermiddag avtagande.
-OL,14,G 31 dec kl. 21.00 - 1 jan kl. 16.00
-OL,15,
-OL,16,FSyd|stra \stersj|n
-OL,17,FGul - Kuling 14-17 m/s
-OL,18,G Fredag f|rmiddag sydv{st 14-17 m/s.
-OL,19,G Fredag kv{ll avtagande.
-OL,20,G 31 dec kl. 21.00 - 1 jan kl. 18.00
-OL,21,G
-OL,22,
-OL,23,D]G V{derindex
-PN,41602
-SC,0002
-PS,8100
-CT,8,T
-OL,1,D]GSj|varningar                    2(2)
-OL,2,D]GUppdaterad torsdag kl. 20.26   C 2/2
-OL,3,G
-OL,4,FNorra \stersj|n
-OL,5,FGul - Kuling 14-17 m/s
-OL,6,G Fredag kv{ll p} |stra delen syd 14-17
-OL,7,G m/s. Natt mot l|rdag avtagande.
-OL,8,G 31 dec kl. 21.00 - 2 jan kl. 01.00
-OL,9,G
-OL,10,
+OL,6,G Sydv{st 14-17 m/s. Sent fredag
+OL,7,G eftermiddag avtagande. L|rdag morgon
+OL,8,G sydost 14-17 m/s. L|rdag eftermiddag
+OL,9,G avtagande.
+OL,10,G 1 jan kl. 12.00 - 2 jan kl. 12.00
 OL,11,
-OL,12,
-OL,13,
-OL,14,
-OL,15,
-OL,16,
-OL,17,
+OL,12,FNorra \stersj|n
+OL,13,FGul - Kuling 14-17 m/s
+OL,14,G Fredag kv{ll p} |stra delen syd 14-17
+OL,15,G m/s. Natt mot l|rdag avtagande.
+OL,16,G 31 dec kl. 21.00 - 1 jan kl. 12.00
+OL,17,G
 OL,18,
 OL,19,
 OL,20,

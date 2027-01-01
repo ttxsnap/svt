@@ -10,18 +10,18 @@ OL,4,G-2 grader. Nordv{st 2 m/s.
 OL,5,GSolen upp 09.20. Solen ned 15.00.
 OL,6,
 OL,7,FL|rdagGMulet.
-OL,8,G-11 grader. Nordv{st 1 m/s.
+OL,8,G-5 grader. Nordv{st 1 m/s.
 OL,9,GSolen upp 09.19. Solen ned 15.01.
 OL,10,
 OL,11,FS|ndagGMulet.
-OL,12,G-9 grader. Nordv{st 2 m/s.
+OL,12,G-10 grader. Nordv{st 2 m/s.
 OL,13,GSolen upp 09.19. Solen ned 15.03.
 OL,14,
-OL,15,FM}ndagGHalvklart.
-OL,16,G-10 grader. Nordv{st 2 m/s.
+OL,15,FM}ndagGMulet.
+OL,16,G-6 grader. Nordv{st 2 m/s.
 OL,17,GSolen upp 09.18. Solen ned 15.05.
 OL,18,
-OL,19,FTisdagGMulet.
+OL,19,FTisdagGHalvklart.
 OL,20,G-10 grader. Syd 2 m/s.
 OL,21,GSolen upp 09.17. Solen ned 15.07.
 OL,22,
@@ -59,7 +59,7 @@ PS,8100
 CT,8,T
 OL,1,D]GFemdygnsprognos f|r Borl{nge
 OL,2,                                  G 3/4
-OL,3,FFredagGSn|.
+OL,3,FFredagGMulet.
 OL,4,G-1 grader. V{st 2 m/s.
 OL,5,GSolen upp 09.05. Solen ned 14.58.
 OL,6,

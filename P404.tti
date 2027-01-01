@@ -5,21 +5,21 @@ PS,8100
 OL,1,D]GVarmast och kallast i Sverige
 OL,2,
 OL,3,
-OL,4,C  Varmast,Gfredag kl 10
-OL,5,G     5,0 Falsterbo
-OL,6,G     4,9 Skillinge
-OL,7,G     4,8 \stergarnsholm
-OL,8,G     4,6 Nidingen
-OL,9,G     4,3 Karlskrona
-OL,10,G     4,3 Utklippan
+OL,4,C  Varmast,Gfredag kl 16
+OL,5,G     4,9 Skillinge
+OL,6,G     4,9 Falsterbo
+OL,7,G     4,6 Helsingborg
+OL,8,G     4,6 Utklippan
+OL,9,G     4,5 Malm|
+OL,10,G     4,5 Nidingen
 OL,11,G
-OL,12,C  Kallast,Gfredag kl 10
-OL,13,G   -13,0 Karesuando
-OL,14,G   -12,9 Naimakka
-OL,15,G   -12,0 Tarfala
-OL,16,G   -11,3 Kiruna flygplats
-OL,17,G   -10,9 Rensj|n
-OL,18,G   -10,9 Katterj}kk
+OL,12,C  Kallast,Gfredag kl 16
+OL,13,G   -14,2 Tarfala
+OL,14,G   -10,8 Naimakka
+OL,15,G   -10,8 Katterj}kk
+OL,16,G   -10,3 Karesuando
+OL,17,G    -9,3 Kiruna flygplats
+OL,18,G    -9,1 Latnivaara
 OL,19,G
 OL,20,G
 OL,21,G  Uppdateras varje timme.

@@ -5,26 +5,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL, Championship          C 1/4
 OL,2,G
-OL,3,C26/12FStoke       - Wrexham       1-2
-OL,4,G     FQPR         - Bristol C     1-1
-OL,5,G     FPreston     - Derby         1-1
-OL,6,G     FPortsmouth  - Watford       4-4
-OL,7,G     FLincoln C   - W Bromwich    0-0
-OL,8,G     FCharlton    - Southampton   2-1
-OL,9,G     FCardiff     - Millwall      0-1
-OL,10,G     FBlackburn   - Birmingham    0-2
-OL,11,C29/12FWrexham     - Blackburn     0-1
-OL,12,G     FW Bromwich  - Preston       0-6
-OL,13,G     FWatford     - Wolverhampt   0-0
-OL,14,G     FSwansea     - QPR           2-2
-OL,15,G     FNorwich     - Charlton      1-0
-OL,16,G     FMillwall    - Portsmouth    4-2
-OL,17,G     FMiddlesbrou - Bolton        3-2
-OL,18,G     FDerby       - Sheffield U   2-2
-OL,19,G     FBurnley     - Lincoln C     1-0
-OL,20,G     FBristol C   - Stoke         0-3
-OL,21,G     FBirmingham  - Cardiff       3-4
-OL,22,G     FSouthampton - West Ham      0-3
+OL,3,C29/12FSwansea     - QPR           2-2
+OL,4,G     FNorwich     - Charlton      1-0
+OL,5,G     FMillwall    - Portsmouth    4-2
+OL,6,G     FMiddlesbrou - Bolton        3-2
+OL,7,G     FDerby       - Sheffield U   2-2
+OL,8,G     FBurnley     - Lincoln C     1-0
+OL,9,G     FBristol C   - Stoke         0-3
+OL,10,G     FBirmingham  - Cardiff       3-4
+OL,11,G     FSouthampton - West Ham      0-3
+OL,12,C1/1  FMillwall    - Wolverhampt   2-0
+OL,13,G     GBristol C   - West Ham
+OL,14,G     GWrexham     - Bolton
+OL,15,G     GW Bromwich  - Stoke
+OL,16,G     GWatford     - QPR
+OL,17,G     GSwansea     - Charlton
+OL,18,G     GSouthampton - Cardiff
+OL,19,G     GNorwich     - Lincoln C
+OL,20,G     GMiddlesbrou - Preston
+OL,21,G     GDerby       - Blackburn
+OL,22,G     GBirmingham  - Portsmouth
 OL,23,T]G        Spelschema f|ljer >>>
 PN,33702
 SC,0002
@@ -32,26 +32,26 @@ PS,8100
 CT,8,T
 OL,1,T]GFOTBOLL, Championship          C 2/4
 OL,2,G
-OL,3,C1/1  GMillwall    - Wolverhampt
-OL,4,G     GBirmingham  - Portsmouth
-OL,5,G     GBristol C   - West Ham
-OL,6,G     GDerby       - Blackburn
-OL,7,G     GMiddlesbrou - Preston
-OL,8,G     GNorwich     - Lincoln C
-OL,9,G     GSouthampton - Cardiff
-OL,10,G     GSwansea     - Charlton
-OL,11,G     GWatford     - QPR
-OL,12,G     GW Bromwich  - Stoke
-OL,13,G     GWrexham     - Bolton
-OL,14,G     GBurnley     - Sheffield U
-OL,15,C15/1 GWest Ham    - Swansea
-OL,16,C16/1 GQPR         - Birmingham
-OL,17,G     GStoke       - Derby
-OL,18,G     GWolverhampt - Burnley
-OL,19,G     GBlackburn   - W Bromwich
-OL,20,G     GBolton      - Southampton
-OL,21,G     GCardiff     - Middlesbrou
-OL,22,G     GLincoln C   - Millwall
+OL,3,C1/1  GBurnley     - Sheffield U
+OL,4,C15/1 GWest Ham    - Swansea
+OL,5,C16/1 GQPR         - Birmingham
+OL,6,G     GStoke       - Derby
+OL,7,G     GWolverhampt - Burnley
+OL,8,G     GBlackburn   - W Bromwich
+OL,9,G     GBolton      - Southampton
+OL,10,G     GCardiff     - Middlesbrou
+OL,11,G     GLincoln C   - Millwall
+OL,12,G     GPortsmouth  - Norwich
+OL,13,G     GPreston     - Wrexham
+OL,14,G     GSheffield U - Bristol C
+OL,15,C17/1 GCharlton    - Watford
+OL,16,C22/1 GPreston     - Stoke
+OL,17,C23/1 GBirmingham  - Lincoln C
+OL,18,G     GQPR         - Southampton
+OL,19,G     GW Bromwich  - West Ham
+OL,20,G     GBlackburn   - Swansea
+OL,21,G     GBristol C   - Bolton
+OL,22,G     GCharlton    - Middlesbrou
 OL,23,T]G          Tabell f|ljer >>>
 PN,33703
 SC,0003
@@ -61,7 +61,7 @@ OL,1,T]GFOTBOLL England, Championship  C 3/4
 OL,2,G
 OL,3,B 1 Middlesbrough 24 14  6  4  44-27  48
 OL,4,B 2 Stoke         24 14  3  7  36-27  45
-OL,5,C 3 Wolverhampton 24 12  8  4  40-26  44
+OL,5,C 3 Wolverhampton 25 12  8  5  40-28  44
 OL,6,C 4 W Bromwich    24 12  7  5  34-26  43
 OL,7,C 5 Birmingham    24 11  6  7  42-30  39
 OL,8,C 6 West Ham      24 10  8  6  48-29  38
@@ -71,10 +71,10 @@ OL,11,G 9 Sheffield U   24  9  9  6  36-28  36
 OL,12,G10 Southampton   24 11  6  7  41-32  35
 OL,13,G11 Wrexham       24  9  8  7  28-26  35
 OL,14,G12 QPR           24  8 10  6  34-29  34
-OL,15,G13 Bolton        24 10  3 11  38-44  33
-OL,16,G14 Blackburn     24  9  5 10  32-36  32
-OL,17,G15 Cardiff       24  8  7  9  44-45  31
-OL,18,G16 Millwall      24  8  6 10  35-38  30
+OL,15,G13 Millwall      25  9  6 10  37-38  33
+OL,16,G14 Bolton        24 10  3 11  38-44  33
+OL,17,G15 Blackburn     24  9  5 10  32-36  32
+OL,18,G16 Cardiff       24  8  7  9  44-45  31
 OL,19,G17 Portsmouth    24  8  6 10  29-32  30
 OL,20,G18 Charlton      24  7  7 10  24-33  28
 OL,21,G
