@@ -13,11 +13,11 @@ OL,7,G     FVegas      - St Louis    2-4
 OL,8,G     FUtah       - Colorado    2-1
 OL,9,G     FCalgary    - Winnipeg    5-2
 OL,10,G     FDallas     - NY Rangers  4-5
-OL,11,C1/1  GNashville  - Florida
-OL,12,GG     Chicago    - Boston
-OL,13,GG     Anaheim    - New Jersey
-OL,14,GG     San Jose   - Philadelph
-OL,15,GG     Pittsburgh - Minnesota
+OL,11,C1/1  FNashville  - Florida     4-3C STR
+OL,12,G     FChicago    - Boston      3-2
+OL,13,G     FAnaheim    - New Jersey  3-1
+OL,14,G     FSan Jose   - Philadelph  1-2
+OL,15,G     FPittsburgh - Minnesota   2-5
 OL,16,G
 OL,17,G
 OL,18,G
@@ -34,23 +34,23 @@ OL,1,T]GISHOCKEY NHL, Eastern ConferencC 2/3
 OL,2,G
 OL,3,C           Atlantic Division
 OL,4,B 1 Ottawa       41 25 11  5 134-111  55
-OL,5,B 2 Florida      40 24 11  5 135-115  53
+OL,5,B 2 Florida      41 24 11  6 138-119  54
 OL,6,B 3 Montreal     42 21 13  8 124-124  50
 OL,7,G 4 Buffalo      40 20 14  6 131-132  46
 OL,8,G 5 Tampa Bay    41 20 15  6 123-130  46
-OL,9,G 6 Boston       40 21 18  1 133-126  43
+OL,9,G 6 Boston       41 21 19  1 135-129  43
 OL,10,G 7 Detroit      41 15 21  5 115-130  35
 OL,11,G 8 Toronto      42 13 22  7 117-141  33
 OL,12,G
 OL,13,C         Metropolitan Division
 OL,14,B 1 Carolina     40 31  6  3 169-88   65
-OL,15,B 2 New Jersey   41 27 14  0 156-120  54
+OL,15,B 2 New Jersey   42 27 15  0 157-123  54
 OL,16,B 3 NY Rangers   41 22 16  3 120-129  47
 OL,17,G 4 Washington   38 23 15  0 143-123  46
 OL,18,G 5 NY Islanders 40 19 14  7 116-116  45
 OL,19,G 6 Columbus     40 19 19  2 115-138  40
-OL,20,G 7 Philadelphia 41 15 19  7 110-129  37
-OL,21,G 8 Pittsburgh   40 15 22  3 124-148  33
+OL,20,G 7 Philadelphia 42 16 19  7 112-130  39
+OL,21,G 8 Pittsburgh   41 15 23  3 126-153  33
 OL,22,G
 OL,23,T]GTabell Western Conference f|ljer >>>
 PN,36303
@@ -60,20 +60,20 @@ CT,8,T
 OL,1,T]GISHOCKEY NHL, Western ConferencC 3/3
 OL,2,G
 OL,3,C           Central Division
-OL,4,B 1 Minnesota    41 25  9  7 141-113  57
-OL,5,B 2 Colorado     39 23 11  5 148-111  51
-OL,6,B 3 Nashville    40 21 10  9 130-119  51
+OL,4,B 1 Minnesota    42 26  9  7 146-115  59
+OL,5,B 2 Nashville    41 22 10  9 134-122  53
+OL,6,B 3 Colorado     39 23 11  5 148-111  51
 OL,7,G 4 Utah         42 22 15  5 131-137  49
 OL,8,G 5 St Louis     42 22 16  4 141-138  48
 OL,9,G 6 Dallas       39 22 14  3 121-110  47
 OL,10,G 7 Winnipeg     42 20 17  5 126-135  45
-OL,11,G 8 Chicago      38 14 22  2  95-144  30
+OL,11,G 8 Chicago      39 15 22  2  98-146  32
 OL,12,G
 OL,13,C           Pacific Division
 OL,14,B 1 Edmonton     42 29  9  4 151-113  62
 OL,15,B 2 Vegas        42 21 10 11 142-128  53
-OL,16,B 3 San Jose     43 21 19  3 127-156  45
-OL,17,G 4 Anaheim      41 19 19  3 146-149  41
+OL,16,B 3 San Jose     44 21 20  3 128-158  45
+OL,17,G 4 Anaheim      42 20 19  3 149-150  43
 OL,18,G 5 Los Angeles  38 18 17  3 120-121  39
 OL,19,G 6 Seattle      38 16 15  7 126-137  39
 OL,20,G 7 Calgary      41 17 20  4 106-142  38
