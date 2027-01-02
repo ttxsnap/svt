@@ -3,25 +3,25 @@ PN,37700
 SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
-OL,2,G
-OL,3,BFotboll Premier League
-OL,4,FLeeds        - Everton              3-1
-OL,5,G
-OL,6,BFotboll Championship
-OL,7,FMillwall     - Wolverhampto         2-0
-OL,8,FSouthampton  - Cardiff              2-1
-OL,9,FWrexham      - Bolton               1-2
-OL,10,FW Bromwich   - Stoke                1-0
-OL,11,FWatford      - QPR                  0-1
-OL,12,FSwansea      - Charlton             3-1
-OL,13,FBirmingham   - Portsmouth           2-1
-OL,14,FNorwich      - Lincoln C            3-0
-OL,15,FMiddlesbroug - Preston              7-1
-OL,16,FDerby        - Blackburn            1-1
-OL,17,FBristol C    - West Ham             1-2
-OL,18,FBurnley      - Sheffield U          4-2
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
+OL,2,BIshockey VM U-20 kvartsfinal
+OL,3,GFinland      - Schweiz      X - XB19:00
+OL,4,C(X-X,X-X,X-X)
+OL,5,GTjeckien     - Sverige      X - XB21:30
+OL,6,C(X-X,X-X,X-X)
+OL,7,GUSA          - Lettland     X - XB00:00
+OL,8,C(X-X,X-X,X-X)
+OL,9,GKanada       - Slovakien    X - XB02:30
+OL,10,C(X-X,X-X,X-X)
+OL,11,BBandy Elitserien
+OL,12,GEdsbyn    - Frilles}s X - XC(X-X)B14:00
+OL,13,GVetlanda  - Gripen    X - XC(X-X)B15:00
+OL,14,GVilla Lid - Broberg   X - XC(X-X)B15:00
+OL,15,GSirius    - ]by/Tjure X - XC(X-X)B15:00
+OL,16,GV{ster}s  - Sandviken X - XC(X-X)B15:00
+OL,17,GV{nersbor - Tillberga X - XC(X-X)B17:00
+OL,18,GBolln{s   - Hammarby  X - XC(X-X)B19:00
+OL,19,BBandy Elitserien damer
+OL,20,GHammarby  - V{nersbor X - XC(X-X)B15:00
+OL,21,GM|lndal   - Sandviken X - XC(X-X)B16:00
+OL,22,GVilla Lid - Skir|     X - XC(X-X)B17:30
 OL,23,T]G M}lserviceindex 376 * Resultat 330

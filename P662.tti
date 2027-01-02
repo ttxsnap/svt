@@ -1,26 +1,54 @@
 DE,SVT1 HD
-PN,66200
-SC,0000
+PN,66201
+SC,0001
 PS,8100
-OL,1,D]GSVT1 kl 22.05-00.00
-OL,2,G
-OL,3,BMBBBBBBBBBBBBBHypnotis|ren
-OL,4,
+CT,8,T
+OL,1,D]GSVT1 kl 21.00-22.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BBBBSeriestart: Charles Dickens: A tale
+OL,4,BBBBBBBBBBBBBBBof two cities
 OL,5,G
-OL,6,CCSvensk thriller fr}n 2012.
-OL,7,GGEn familj i Stockholm blir brutalt
-OL,8,GGm|rdad, men deras 15-}riga son
-OL,9,GG|verlever. Han {r sv}rt traumatiserad
-OL,10,GGoch om|jlig att f|rh|ra, och hans
-OL,11,GG{ldre syster saknas. Polisen
-OL,12,GGmisst{nker att den traumatiserade
-OL,13,GGpojken har nyckeln till att l|sa
-OL,14,GGbrottet och ber hypnotis|ren Erik att
-OL,15,GGhj{lpa till med utredningen. Regi:
-OL,16,GGLasse Hallstr|m. I rollerna: Tobias
-OL,17,GGZilliacus, Mikael Persbrandt, Lena
-OL,18,GGOlin m.fl.
-OL,19,GGHD. Textat sidan 199
+OL,6,CCEn ber{ttelse om k{rlek och h{mnd,
+OL,7,CCbaserad p} Charles Dickens klassiker.
+OL,8,GGLondon, 1782. Lucie Manette f}r ett
+OL,9,GGmystiskt meddelande om att hennes
+OL,10,GGpappa, som hon trott varit d|d i
+OL,11,GGarton }r, kanske lever. Hennes enda
+OL,12,GGledtr}d {r fransmannen Charles
+OL,13,GGDarnay, som snart grips f|r
+OL,14,GGf|rr{deri. Lucie ber den skicklige
+OL,15,GGmen alkoholiserade advokaten Sydney
+OL,16,GGCarton om hj{lp. Samtidigt sprider en
+OL,17,GGgrym markis skr{ck i Paris. I
+OL,18,GGrollerna: Kit Harington, Fran ois
+OL,19,GGCivil, Mirren Mack, Sharon
+OL,20,GGDuncan-Brewster, Roxane Duran m.fl.
+OL,21,GGDel 1 av 4.
+OL,22,CC([ven i SVT1 5/1)
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,66202
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT1 kl 21.00-22.00
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BBBBSeriestart: Charles Dickens: A tale
+OL,4,BBBBBBBBBBBBBBBof two cities
+OL,5,G
+OL,6,GGHD.
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
+OL,12,G
+OL,13,G
+OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
 OL,20,G
 OL,21,G
 OL,22,G

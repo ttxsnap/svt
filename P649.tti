@@ -1,18 +1,46 @@
 DE,SVT1 HD
-PN,64900
-SC,0000
+PN,64901
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 19.35-19.55
-OL,2,G
-OL,3,BMBBBBBBBBBBBBBBBBackstage
+CT,8,T
+OL,1,D]GSVT1 kl 19.00-19.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BMBBBBBBBBBWhiskey on the rocks
 OL,4,
 OL,5,G
-OL,6,GGEn grupp talangfulla ton}ringar
-OL,7,GGf|rs|ker uppfylla sina dr|mmar om att
-OL,8,GGbli superstj{rnor. F|lj de blivande
-OL,9,GGstj{rnorna i med- och motg}ng p} den
-OL,10,GGber|mda Keaton School of the Arts.
-OL,11,GGHD. Textat sidan 199
+OL,6,CCSvensk satirserie fr}n 2024.
+OL,7,GGStatsminister Thorbj|rn F{lldin
+OL,8,GGh}ller en presskonferens p}
+OL,9,GGRegeringskansliet i Stockholm. N{r
+OL,10,GGhan informerar om att ub}ten {r
+OL,11,GGk{rnvapenbestyckad h}ller v{rlden
+OL,12,GGandan. Kan statsministern och den
+OL,13,GGsovjetiska ambassad|ren tillsammans
+OL,14,GGl|sa den gordiska knuten genom
+OL,15,GGdiplomati? Och kommer man hinna f}
+OL,16,GGloss ub}ten innan den ryska flottan
+OL,17,GGunder ledning av amiral Kalinin, NATO
+OL,18,GGeller f|r den delen |verbef{lhavaren
+OL,19,GGB|rje Lagercrantz hinner f|re? I
+OL,20,GGrollerna: Rolf Lassg}rd, Anders
+OL,21,GGMossling, Niklas Engdahl m.fl. Del 6
+OL,22,GGav 6.
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,64902
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT1 kl 19.00-19.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BMBBBBBBBBBWhiskey on the rocks
+OL,4,
+OL,5,G
+OL,6,CC([ven i SVT1 3/1 och 10/1)
+OL,7,GGHD. Textat sidan 199
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
 OL,12,G
 OL,13,G
 OL,14,G

@@ -5,22 +5,22 @@ PS,8100
 CT,8,T
 OL,1,T]GBASKET NBA                     C 1/5
 OL,2,G
-OL,3,C31/12FCharlotte - San Anton  93-115
-OL,4,G     FIndiana   - Orlando   110-135
-OL,5,G     FCleveland - LA Clippe 135-123
-OL,6,G     FAtlanta   - Milwaukee 128-111
-OL,7,G     FMinnesota - Denver    114-123
-OL,8,C1/1  FSacrament - Brooklyn  105-129
-OL,9,G     FOklahoma  - Miami     114-109
-OL,10,G     FNew Orlea - LA Lakers 111-116
-OL,11,G     FPhoenix   - New York  121-102
-OL,12,G     FWashingto - San Anton 101-120
-OL,13,C2/1  FToronto   - LA Clippe 130-95
-OL,14,G     FDetroit   - Orlando   119-104
-OL,15,G     FMilwaukee - Philadelp 101-113
-OL,16,G     FHouston   - Dallas    104-114
-OL,17,G     GUtah      - Boston
-OL,18,G
+OL,3,C1/1  FWashingto - San Anton 101-120
+OL,4,C2/1  FToronto   - LA Clippe 130-95
+OL,5,G     FDetroit   - Orlando   119-104
+OL,6,G     FMilwaukee - Philadelp 101-113
+OL,7,G     FHouston   - Dallas    104-114
+OL,8,G     FUtah      - Boston    107-121
+OL,9,G     GCharlotte - Cleveland
+OL,10,G     GDenver    - New York
+OL,11,C3/1  GIndiana   - Minnesota
+OL,12,G     GNew Orlea - Miami
+OL,13,G     GAtlanta   - Dallas
+OL,14,G     GChicago   - LA Lakers
+OL,15,G     GOklahoma  - Utah
+OL,16,G     GGolden St - Brooklyn
+OL,17,G     GPhoenix   - Sacrament
+OL,18,G     GPortland  - Boston
 OL,19,G
 OL,20,G
 OL,21,G
@@ -33,7 +33,7 @@ CT,8,T
 OL,1,T]GBASKET NBA, Eastern Conference C 2/5
 OL,2,G
 OL,3,C            Eastern Conference
-OL,4,B 1 Boston                33 25  8  .758
+OL,4,B 1 Boston                34 26  8  .765
 OL,5,B 2 Philadelphia          35 23 12  .657
 OL,6,B 3 Detroit               34 21 13  .618
 OL,7,B 4 Atlanta               33 20 13  .606
@@ -71,7 +71,7 @@ OL,11,C 8 Oklahoma              34 20 14  .588
 OL,12,C 9 Portland              33 18 15  .545
 OL,13,C10 Phoenix               34 18 16  .529
 OL,14,G11 Golden State          34 17 17  .500
-OL,15,G12 Utah                  34  9 25  .265
+OL,15,G12 Utah                  35  9 26  .257
 OL,16,G13 New Orleans           36  8 28  .222
 OL,17,G14 LA Clippers           34  6 28  .176
 OL,18,G15 Sacramento            32  4 28  .125

@@ -2,26 +2,26 @@ DE,SVT1 HD
 PN,38000
 SC,0000
 PS,8100
-OL,1,G
-OL,2,G
-OL,3,G
-OL,4,G
-OL,5,G
-OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
-OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
+OL,1,T]G             M]LSERVICE
+OL,2,BFotboll Premier League
+OL,3,GBrighton     - Man United   X - XB13:30
+OL,4,GArsenal      - Ipswich      X - XB16:00
+OL,5,GBrentford    - Crystal P    X - XB16:00
+OL,6,GLiverpool    - Coventry     X - XB16:00
+OL,7,GNottingham   - Fulham       X - XB16:00
+OL,8,GSunderland   - Hull         X - XB16:00
+OL,9,GBournemouth  - Aston Villa  X - XB18:30
+OL,10,BFotboll Serie A
+OL,11,GCagliari     - Genoa        X - XB12:30
+OL,12,GFiorentina   - Lazio        X - XB15:00
+OL,13,GTorino       - Venezia      X - XB15:00
+OL,14,GRoma         - Frosinone    X - XB18:00
+OL,15,GMonza        - Milan        X - XB20:45
+OL,16,BFotboll Ligue 1
+OL,17,GBrest        - Marseille    X - XB17:00
+OL,18,GLorient      - Auxerre      X - XB21:00
+OL,19,GMonaco       - Nice         X - XB21:00
+OL,20,GToulouse     - Angers       X - XB21:00
+OL,21,GTroyes       - Rennes       X - XB21:00
 OL,22,G
 OL,23,T]G M}lserviceindex 376 * Resultat 330

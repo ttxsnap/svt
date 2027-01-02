@@ -3,7 +3,7 @@ PN,61301
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn S|ndag 3/1GGGGGGGGGGG1(2)
+OL,1,D]GMSVT Barn M}ndag 4/1GGGGGGGGGGG1(2)
 OL,2,
 OL,3,G06.00BGreta GrisCHDFT 199
 OL,4,G06.05BBlueyCHDFT 199
@@ -18,32 +18,32 @@ OL,12,G07.15BGreta GrisCHDFT 199
 OL,13,G07.20BCharlie och LolaFT 199
 OL,14,G07.30BHeja! Heja! Billy BilssonCHD
 OL,15,FFFFFFFT 199
-OL,16,G07.40BSpidey och hans fantastiska
-OL,17,BBBBBBBv{nnerCHDFT 199
-OL,18,G08.05BPAW PatrolCHDFT 199
-OL,19,G08.15BAstronellaCHDFT 199
-OL,20,G08.25BPAW PatrolCHDFT 199
-OL,21,G08.50BHeidiCHDFT 199
-OL,22,G09.10BMormor och jagCHDFT 199
+OL,16,G07.40BDoktor McStuffinsCHDFT 199
+OL,17,G08.00BAstronellaCHDFT 199
+OL,18,G08.15BPAW PatrolCHDFT 199
+OL,19,G08.25BPippi L}ngstrumpCHDFT 199
+OL,20,G08.55BHeidiCHDFT 199
+OL,21,G09.15BFamiljen WeasyCHD
+OL,22,G09.25BB{sta platsenCHDFT 199
 OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
 PN,61302
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GMSVT Barn S|ndag 3/1GGGGGGGGGGG2(2)
+OL,1,D]GMSVT Barn M}ndag 4/1GGGGGGGGGGG2(2)
 OL,2,
-OL,3,G09.25BLevla med LauraCHDFT 199
-OL,4,G09.30BLevla med LauraCHDFT 199
-OL,5,G09.35BLevla med LauraCHDFT 199
-OL,6,G09.40BBandet (me{nkieli)CHDFT 199
-OL,7,G09.55BDjupetCHDFT 199
-OL,8,G10.20BRanchenFT 199
-OL,9,G10.40BAndys safari{ventyrCHDFT 199
-OL,10,G10.55-11.00BTv} sm} f}glarCHD
-OL,11,G05.35BKlassenCHDFT 199
-OL,12,G05.45BKlassenCHDFT 199
-OL,13,G05.55-06.00BBluey kortfilmerCHDFT 199
-OL,14,G
+OL,3,G09.40BHumlan Djojj - finskaCURCHD
+OL,4,G09.45BHumlan Djojj - finskaCURCHD
+OL,5,G09.50BDjupetCHDFT 199
+OL,6,G10.10BRanchenFT 199
+OL,7,G10.35BAndys safari{ventyrCHDFT 199
+OL,8,G10.45-11.00BV}fflanCHDFT 199
+OL,9,G04.40BPAW PatrolCHDFT 199
+OL,10,G05.05BKlassenCHDFT 199
+OL,11,G05.15BKlassenCHDFT 199
+OL,12,G05.25BLizettes vloggCHDFT 199
+OL,13,G05.35BLizettes vloggCHDFT 199
+OL,14,G05.45-05.50BBluey kortfilmerCHDFT 199
 OL,15,G
 OL,16,G
 OL,17,G
