@@ -1,18 +1,46 @@
 DE,SVT1 HD
-PN,65800
-SC,0000
+PN,65801
+SC,0001
 PS,8100
-OL,1,D]GSVT24 kl 19.20-19.35
-OL,2,G
-OL,3,BMBBBBBBBBBBDe tre musket|rerna
-OL,4,
+CT,8,T
+OL,1,D]GSVT1 kl 21.30-22.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG1(2)
+OL,3,BBBBSeriestart: Charles Dickens: A tale
+OL,4,BBBBBBBBBBBBBBBof two cities
 OL,5,G
-OL,6,CCMusket|rerna beskyddar kungariket
-OL,7,CCfr}n skumma planer!
-OL,8,GGDe {r unga, de {r modiga, de {r
-OL,9,GGstarka! Musket|rerna beskyddar
-OL,10,GGkungariket fr}n skumma planer!
-OL,11,GGHD. Textat sidan 199
+OL,6,CCEn ber{ttelse om k{rlek och h{mnd,
+OL,7,CCbaserad p} Charles Dickens klassiker.
+OL,8,GGLondon, 1782. Lucie Manette f}r ett
+OL,9,GGmystiskt meddelande om att hennes
+OL,10,GGpappa, som hon trott varit d|d i
+OL,11,GGarton }r, kanske lever. Hennes enda
+OL,12,GGledtr}d {r fransmannen Charles
+OL,13,GGDarnay, som snart grips f|r
+OL,14,GGf|rr{deri. Lucie ber den skicklige
+OL,15,GGmen alkoholiserade advokaten Sydney
+OL,16,GGCarton om hj{lp. Samtidigt sprider en
+OL,17,GGgrym markis skr{ck i Paris. I
+OL,18,GGrollerna: Kit Harington, Fran ois
+OL,19,GGCivil, Mirren Mack, Sharon
+OL,20,GGDuncan-Brewster, Roxane Duran m.fl.
+OL,21,GGDel 1 av 4.
+OL,22,CC([ven i SVT1 5/1)
+OL,23,D]GIndex 600 TV-guide 650 Inneh}ll 700
+PN,65802
+SC,0002
+PS,8100
+CT,8,T
+OL,1,D]GSVT1 kl 21.30-22.30
+OL,2,GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG2(2)
+OL,3,BBBBSeriestart: Charles Dickens: A tale
+OL,4,BBBBBBBBBBBBBBBof two cities
+OL,5,G
+OL,6,GGHD.
+OL,7,G
+OL,8,G
+OL,9,G
+OL,10,G
+OL,11,G
 OL,12,G
 OL,13,G
 OL,14,G

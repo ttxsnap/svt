@@ -4,12 +4,12 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BIshockey SHL
-OL,3,GDjurg}rden   - Malm|        X - XB15:15
-OL,4,C(X-X,X-X,X-X)
-OL,5,GF{rjestad    - Timr}        X - XB15:15
-OL,6,C(X-X,X-X,X-X)
-OL,7,GLule}        - Bj|rkl|ven   X - XB15:15
-OL,8,C(X-X,X-X,X-X)
+OL,3,GDjurg}rden   - Malm|        1 - 3B15:15
+OL,4,C(1-1,0-2,0-0)
+OL,5,GF{rjestad    - Timr}        2 - 1B15:15
+OL,6,C(1-0,1-1,0-0)
+OL,7,GLule}        - Bj|rkl|ven   2 - 2B15:15
+OL,8,C(2-0,0-2,X-X)
 OL,9,GLink|ping    - Fr|lunda     X - XB18:00
 OL,10,C(X-X,X-X,X-X)
 OL,11,GR|gle        - Bryn{s       X - XB18:00

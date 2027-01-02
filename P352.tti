@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY SSL, herrar          C 1/2
-OL,2,C19/12FVisby      - Dalen        5-11
-OL,3,G     FKalmarsund - J|nk|ping    7-6CSTR
-OL,4,G     FV{xj|      - Link|ping    4-3 CSD
-OL,5,C26/12FV{xj|      - Storvreta    4-3
-OL,6,G     FMullsj|    - Kalmarsund   4-3CSTR
-OL,7,G     FVisby      - Warberg      2-9
-OL,8,C27/12FDalen      - Pixbo        2-5
-OL,9,G     FJ|nk|ping  - AIK          6-11
-OL,10,G     FLink|ping  - Nykvarn      3-2CSTR
-OL,11,G     FFalun      - Lund        11-3
-OL,12,C2/1  GAIK        - Falun
-OL,13,G     GWarberg    - Mullsj|
-OL,14,G     GKalmarsund - Visby
-OL,15,G     GNykvarn    - V{xj|
-OL,16,C3/1  GStorvreta  - J|nk|ping
-OL,17,G     GDalen      - Lund
-OL,18,G     GPixbo      - Link|ping
-OL,19,C8/1  GNykvarn    - AIK
-OL,20,C9/1  GPixbo      - Lund
-OL,21,G     GV{xj|      - Falun
-OL,22,G     GKalmarsund - Link|ping
+OL,2,C26/12FMullsj|    - Kalmarsund   4-3CSTR
+OL,3,G     FVisby      - Warberg      2-9
+OL,4,C27/12FDalen      - Pixbo        2-5
+OL,5,G     FJ|nk|ping  - AIK          6-11
+OL,6,G     FLink|ping  - Nykvarn      3-2CSTR
+OL,7,G     FFalun      - Lund        11-3
+OL,8,C2/1  GAIK        - Falun
+OL,9,G     GWarberg    - Mullsj|
+OL,10,G     GKalmarsund - Visby
+OL,11,G     GNykvarn    - V{xj|
+OL,12,C3/1  GStorvreta  - J|nk|ping
+OL,13,G     GDalen      - Lund
+OL,14,G     GPixbo      - Link|ping
+OL,15,C8/1  GNykvarn    - AIK
+OL,16,C9/1  GPixbo      - Lund
+OL,17,G     GV{xj|      - Falun
+OL,18,G     GKalmarsund - Link|ping
+OL,19,G     GVisby      - Mullsj|
+OL,20,C10/1 GStorvreta  - Warberg
+OL,21,G     GJ|nk|ping  - Dalen
+OL,22,C15/1 GWarberg    - J|nk|ping
 OL,23,T]G          Tabell f|ljer >>>
 PN,35202
 SC,0002

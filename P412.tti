@@ -87,23 +87,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Riksgr{nsen
 OL,2,                                  G 4/6
 OL,3,FL|rdagGMulet.
-OL,4,G-11 grader. Ost 2 m/s.
+OL,4,G-11 grader. Nordost 2 m/s.
 OL,5,GPolarnatt.
 OL,6,
-OL,7,FS|ndagGHalvklart.
-OL,8,G-10 grader. Ost 4 m/s.
+OL,7,FS|ndagGMulet.
+OL,8,G-12 grader. Sydost 3 m/s.
 OL,9,GPolarnatt.
 OL,10,
-OL,11,FM}ndagGMulet.
-OL,12,G-6 grader. Sydv{st 2 m/s.
+OL,11,FM}ndagGSn|.
+OL,12,G-3 grader. Sydost 4 m/s.
 OL,13,GPolarnatt.
 OL,14,
 OL,15,FTisdagGMulet.
-OL,16,G-10 grader. Sydost 3 m/s.
+OL,16,G-9 grader. Sydost 3 m/s.
 OL,17,GPolarnatt.
 OL,18,
 OL,19,FOnsdagGMulet.
-OL,20,G-11 grader. Ost 4 m/s.
+OL,20,G-6 grader. Sydost 5 m/s.
 OL,21,GPolarnatt.
 OL,22,
 OL,23,D]GPajala f|ljer automatiskt >>
@@ -114,18 +114,18 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Pajala
 OL,2,                                  G 5/6
 OL,3,FL|rdagGSn|.
-OL,4,G-13 grader. Syd 1 m/s.
+OL,4,G-11 grader. Sydv{st 1 m/s.
 OL,5,GSolen upp 10.30. Solen ned 12.30.
 OL,6,
 OL,7,FS|ndagGMulet.
-OL,8,G-13 grader. Nordv{st 2 m/s.
+OL,8,G-9 grader. Nordv{st 2 m/s.
 OL,9,GSolen upp 10.26. Solen ned 12.35.
 OL,10,
 OL,11,FM}ndagGMulet.
-OL,12,G-14 grader. Nordv{st 1 m/s.
+OL,12,G-17 grader. V{st 1 m/s.
 OL,13,GSolen upp 10.23. Solen ned 12.39.
 OL,14,
-OL,15,FTisdagGMulet.
+OL,15,FTisdagGHalvklart.
 OL,16,G-24 grader. Vindstilla.
 OL,17,GSolen upp 10.19. Solen ned 12.44.
 OL,18,
@@ -141,23 +141,23 @@ CT,8,T
 OL,1,D]GFemdygnsprognos f|r Haparanda
 OL,2,                                  G 6/6
 OL,3,FL|rdagGSn|blandat regn.
-OL,4,G0 grader. Syd 2 m/s.
+OL,4,G-1 grader. Sydv{st 1 m/s.
 OL,5,GSolen upp 09.46. Solen ned 13.08.
 OL,6,
 OL,7,FS|ndagGMulet.
-OL,8,G-1 grader. Nordost 4 m/s.
+OL,8,G-2 grader. Nordost 3 m/s.
 OL,9,GSolen upp 09.44. Solen ned 13.11.
 OL,10,
-OL,11,FM}ndagGHalvklart.
-OL,12,G-6 grader. Nordv{st 2 m/s.
+OL,11,FM}ndagGMulet.
+OL,12,G-6 grader. Sydv{st 2 m/s.
 OL,13,GSolen upp 09.42. Solen ned 13.14.
 OL,14,
-OL,15,FTisdagGMulet.
-OL,16,G-4 grader. Sydv{st 2 m/s.
+OL,15,FTisdagGHalvklart.
+OL,16,G-1 grader. Sydv{st 5 m/s.
 OL,17,GSolen upp 09.40. Solen ned 13.17.
 OL,18,
 OL,19,FOnsdagGMulet.
-OL,20,G-6 grader. Ost 2 m/s.
+OL,20,G-4 grader. Sydost 4 m/s.
 OL,21,GSolen upp 09.38. Solen ned 13.20.
 OL,22,
 OL,23,D]GJokkmokk f|ljer automatiskt >>

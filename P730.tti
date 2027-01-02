@@ -1,107 +1,53 @@
 DE,SVT1 HD
 PN,73001
-SC,0000
-PS,8100
-CT,8,T
-OL,1,T]GALPINT V{rldscupen
-OL,2,G
-OL,3,BKranjska Gora (herrar)           B02.01
-OL,4,BStorslalomB-E]k 1 Efter 44 av 69
-OL,5,E
-OL,6,G
-OL,7,F  1.GLoic Meillard         GSUIG  57.35
-OL,8,F  2.GHenrik Kristoffersen  GNORG  57.46
-OL,9,F  3.GFlavio Vitale         GFRAG  57.48
-OL,10,F  4.GMarco Schwarz         GAUTG  57.55
-OL,11,F  4.GAtle McGrath          GNORG  57.55
-OL,12,F  6.GFabian Gratz          GGERG  57.57
-OL,13,F  6.GSam Maes              GBELG  57.57
-OL,14,F  8.GLuca Aerni            GSUIG  57.62
-OL,15,F  9.GThibaut Favrot        GFRAG  57.64
-OL,16,F 10.GAnton Grammel         GGERG  57.65
-OL,17,F 24.CWilliam Hansson       CSWEC  58.05
-OL,18,F 34.CFabian Ax Swartz      CSWEC  58.82
-OL,19,F   G.G                      G   G
-OL,20,F(69)CLucas Kongsholm       CSWEC
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,73002
 SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BKranjska Gora (herrar)           B02.01
-OL,4,BStorslalomB-E]k 1 Efter 45 av 69
-OL,5,E
+OL,4,BStorslalomB-B]k 1 Slutst{llning
+OL,5,B
 OL,6,G
 OL,7,F  1.GLoic Meillard         GSUIG  57.35
 OL,8,F  2.GHenrik Kristoffersen  GNORG  57.46
 OL,9,F  3.GFlavio Vitale         GFRAG  57.48
 OL,10,F  4.GMarco Schwarz         GAUTG  57.55
 OL,11,F  4.GAtle McGrath          GNORG  57.55
-OL,12,F  6.GFabian Gratz          GGERG  57.57
-OL,13,F  6.GSam Maes              GBELG  57.57
+OL,12,F  6.GSam Maes              GBELG  57.57
+OL,13,F  6.GFabian Gratz          GGERG  57.57
 OL,14,F  8.GLuca Aerni            GSUIG  57.62
 OL,15,F  9.GThibaut Favrot        GFRAG  57.64
 OL,16,F 10.GAnton Grammel         GGERG  57.65
 OL,17,F 24.CWilliam Hansson       CSWEC  58.05
-OL,18,F 35.CFabian Ax Swartz      CSWEC  58.82
-OL,19,F   G.G                      G   G
-OL,20,F(69)CLucas Kongsholm       CSWEC
+OL,18,F 41.CFabian Ax Swartz      CSWEC  58.82
+OL,19,F 62.CLucas Kongsholm       CSWEC1:01.28
+OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,73003
+PN,73002
 SC,0002
 PS,8100
 CT,8,T
 OL,1,T]GALPINT V{rldscupen
 OL,2,G
 OL,3,BKranjska Gora (herrar)           B02.01
-OL,4,BStorslalomB-B]k 2 Inte startat
+OL,4,BStorslalomB-B]k 2 Slutst{llning
 OL,5,B
 OL,6,G
-OL,7,G
-OL,8,G
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
-OL,14,G
-OL,15,G
-OL,16,G
-OL,17,G
+OL,7,F  1.GDiego Orecchioni      GFRAG1:57.69
+OL,8,F  2.GLeo Anguenot          GFRAG1:57.77
+OL,9,F  3.GLucas Pinheiro        GBRAG1:57.81
+OL,10,F  4.GAnton Grammel         GGERG1:57.82
+OL,11,F  5.GMarco Schwarz         GAUTG1:57.84
+OL,12,F  6.GLoic Meillard         GSUIG1:57.95
+OL,13,F  7.GMarco Odermatt        GSUIG1:57.97
+OL,14,F  8.GJoshua Sturm          GAUTG1:58.02
+OL,15,F  9.GAtle McGrath          GNORG1:58.05
+OL,16,F  9.GLenz H{chler          GSUIG1:58.05
+OL,17,F    CWilliam Hansson       CSWEC    DNF
 OL,18,G
-OL,19,G
-OL,20,G
-OL,21,G
-OL,22,G
-OL,23,T]G
-PN,73004
-SC,0003
-PS,8100
-CT,8,T
-OL,1,T]GALPINT V{rldscupen
-OL,2,G
-OL,3,BDachstein West / Gosau (damer)   B29.12
-OL,4,BSlalomB-B]k 2 Slutst{llning
-OL,5,B
-OL,6,G
-OL,7,F  1.GMikaela Shiffrin      GUSAG1:50.69
-OL,8,F  2.GPaula Moltzan         GUSAG1:51.35
-OL,9,F  3.GZrinka Ljutic         GCROG1:51.42
-OL,10,F  4.CAnna Swenn-Larsson    CSWEC1:51.64
-OL,11,F  5.GLara Della Mea        GITAG1:51.84
-OL,12,F  6.GLara Colturi          GALBG1:51.85
-OL,13,F  7.GAndreja Slokar        GSLOG1:52.14
-OL,14,F  7.GKatharina Truppe      GAUTG1:52.14
-OL,15,F  9.GCaitlin McFarlane     GFRAG1:52.16
-OL,16,F 10.GAmelia Smart          GCANG1:52.44
-OL,17,F 26.CCornelia \hlund       CSWEC1:54.40
-OL,18,F    CHanna Aronsson Elfman CSWEC    DNF
 OL,19,G
 OL,20,G
 OL,21,G

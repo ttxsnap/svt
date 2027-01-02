@@ -1,21 +1,49 @@
 DE,SVT1 HD
-PN,39400
-SC,0000
+PN,39401
+SC,0001
 PS,8100
-OL,1,T]G             M]LSERVICE
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 1/2
 OL,2,G
 OL,3,BBandy Elitserien damer
-OL,4,GHammarby  - V{nersbor X - XC(X-X)B15:00
-OL,5,G
-OL,6,GM|lndal   - Sandviken X - XC(X-X)B16:00
-OL,7,G
-OL,8,GVilla Lid - Skir|     X - XC(X-X)B17:30
-OL,9,G
-OL,10,G
-OL,11,G
-OL,12,G
-OL,13,G
+OL,4,FHammarby      - V{nersborg    1-9C(1-5)
+OL,5,CHedberg 3          M.Friman 11
+OL,6,C                   I.Friman 26
+OL,7,C                   Sundas 32
+OL,8,C                   M.Friman 38
+OL,9,C                   M.Friman 44
+OL,10,C                   M.Friman 49
+OL,11,C                   M.Friman 60
+OL,12,C                   Edstjerna 62
+OL,13,C                   Edstjerna 80
 OL,14,G
+OL,15,G
+OL,16,G
+OL,17,G
+OL,18,G
+OL,19,G
+OL,20,G
+OL,21,G
+OL,22,G
+OL,23,T]G M}lserviceindex 376 * Resultat 330
+PN,39402
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]G             M]LSERVICE        C 2/2
+OL,2,G
+OL,3,BBandy Elitserien damer
+OL,4,GM|lndal   - Sandviken 0 - 8C(0-8)B16:00
+OL,5,C                   Str|m 15
+OL,6,C                   Str|m 22
+OL,7,C                   Str|m 23
+OL,8,C                   Ahlander 25 str
+OL,9,C                   Str|m 31
+OL,10,C                   Ahlander 40
+OL,11,C                   Str|m 41
+OL,12,C                   Str|m 45
+OL,13,G
+OL,14,GVilla Lid - Skir|     X - XC(X-X)B17:30
 OL,15,G
 OL,16,G
 OL,17,G

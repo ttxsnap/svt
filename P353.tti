@@ -4,27 +4,27 @@ SC,0001
 PS,8100
 CT,8,T
 OL,1,T]GINNEBANDY SSL, damer
-OL,2,C19/12FStorvreta  - Lockerud     7-3
-OL,3,G     FKalmarsund - Warberg      9-4
-OL,4,G     FV{xj|      - Pixbo        0-13
-OL,5,G     FThorengrup - Lund         7-3
-OL,6,G     FT{by       - R|nnby       3-2CSTR
-OL,7,C20/12FEndre      - Malm|       13-1
-OL,8,G     FMora       - Karlstad     1-6
-OL,9,C2/1  GV{xj|      - Storvreta
-OL,10,G     GLockerud   - Kalmarsund
-OL,11,G     GThorengrup - Malm|
-OL,12,C3/1  GT{by       - Warberg
-OL,13,G     GR|nnby     - Karlstad
-OL,14,G     GMora       - Pixbo
-OL,15,C6/1  GLund       - Endre
-OL,16,C9/1  GPixbo      - Lund
-OL,17,G     GStorvreta  - Thorengrup
-OL,18,G     GMalm|      - V{xj|
-OL,19,C10/1 GEndre      - R|nnby
-OL,20,G     GKarlstad   - T{by
-OL,21,G     GKalmarsund - Mora
-OL,22,G     GWarberg    - Lockerud
+OL,2,C19/12FT{by       - R|nnby       3-2CSTR
+OL,3,G     FThorengrup - Lund         7-3
+OL,4,C20/12FEndre      - Malm|       13-1
+OL,5,G     FMora       - Karlstad     1-6
+OL,6,C2/1  GV{xj|      - Storvreta
+OL,7,G     GLockerud   - Kalmarsund
+OL,8,G     GThorengrup - Malm|
+OL,9,C3/1  GT{by       - Warberg
+OL,10,G     GR|nnby     - Karlstad
+OL,11,G     GMora       - Pixbo
+OL,12,C6/1  GLund       - Endre
+OL,13,C9/1  GPixbo      - Lund
+OL,14,G     GStorvreta  - Thorengrup
+OL,15,G     GMalm|      - V{xj|
+OL,16,C10/1 GEndre      - R|nnby
+OL,17,G     GKarlstad   - T{by
+OL,18,G     GKalmarsund - Mora
+OL,19,G     GWarberg    - Lockerud
+OL,20,C15/1 GStorvreta  - R|nnby
+OL,21,C16/1 GT{by       - Mora
+OL,22,G     GLockerud   - Lund
 OL,23,T]G          Tabell f|ljer >>>
 PN,35302
 SC,0002

@@ -5,6 +5,33 @@ PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, damer
 OL,2,G
+OL,3,BVC - Les Rousses (damer)          02.01
+OL,4,B20 km klassiskt - Slutst{llning
+OL,5,F  1.CLinn Svahn           SWE   57:55.1
+OL,6,F  2.CFrida Karlsson       SWE   +   2.5
+OL,7,F  3.GVictoria Carl        GER      20.6
+OL,8,F  4.GHeidi Weng           NOR      21.0
+OL,9,F  5.GTeresa Stadlober     AUT      23.3
+OL,10,F  6.GAlina Pekletsova     AIN      26.0
+OL,11,F  7.GKristin Fosn{s       NOR      30.5
+OL,12,F  8.GKaroline Gr tting    NOR      31.5
+OL,13,F  9.CEbba Andersson       SWE      33.8
+OL,14,F 10.GNatalia Terenteva    AIN      55.9
+OL,15,F 52.CJohanna Hagstr|m     SWE    4:10.7
+OL,16,F 13.CMoa Ilar             SWE    1:12.6
+OL,17,F 19.CEmma Ribom           SWE    1:18.1
+OL,18,F 26.CLisa Eriksson        SWE    1:31.4
+OL,19,F 28.CMaja Dahlqvist       SWE    1:35.7
+OL,20,F 32.CM{rta Rosenberg      SWE    2:12.5
+OL,21,F 58.CElin Henriksson      SWE    4:44.5
+OL,22,G
+OL,23,T]G
+PN,74002
+SC,0002
+PS,8100
+CT,8,T
+OL,1,T]GSKIDOR V{rldscupen, damer
+OL,2,G
 OL,3,BVC - Les Rousses (damer)          01.01
 OL,4,BSprintti klassiskt - Slutst{llning
 OL,5,F  1.CMaja Dahlqvist       SWE   4:13.34
@@ -26,26 +53,26 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74002
-SC,0002
+PN,74003
+SC,0003
 PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, damer
 OL,2,G
-OL,3,BTotalt - 9 av 27 Delt{vl (2027-01-01)
-OL,4,F  1.CLinn Svahn             CSWE   C890
-OL,5,F  2.CFrida Karlsson         CSWE   C544
-OL,6,F  3.CMoa Ilar               CSWE   C531
-OL,7,F  4.GGina Del Rio           GAND   G456
-OL,8,F  5.GKristin Fosn{s         GNOR   G445
-OL,9,F  6.CMaja Dahlqvist         CSWE   C437
-OL,10,F  7.GVictoria Carl          GGER   G420
-OL,11,F  8.GCaterina Ganz          GITA   G389
-OL,12,F  9.CEbba Andersson         CSWE   C384
-OL,13,F 10.GAnja Weber             GSUI   G378
-OL,14,F 19.CLisa Eriksson          CSWE   C261
-OL,15,F 24.CJohanna Hagstr|m       CSWE   C234
-OL,16,F 31.CEmma Ribom             CSWE   C197
+OL,3,BTotalt - 10 av 27 Delt{vl (2027-01-02)
+OL,4,F  1.CLinn Svahn             CSWE   C940
+OL,5,F  2.CFrida Karlsson         CSWE   C591
+OL,6,F  3.CMoa Ilar               CSWE   C551
+OL,7,F  4.GKristin Fosn{s         GNOR   G477
+OL,8,F  5.GGina Del Rio           GAND   G469
+OL,9,F  6.GVictoria Carl          GGER   G464
+OL,10,F  7.CMaja Dahlqvist         CSWE   C440
+OL,11,F  8.CEbba Andersson         CSWE   C412
+OL,12,F  9.GCaterina Ganz          GITA   G411
+OL,13,F 10.GAnja Weber             GSUI   G387
+OL,14,F 19.CLisa Eriksson          CSWE   C266
+OL,15,F 26.CJohanna Hagstr|m       CSWE   C234
+OL,16,F 30.CEmma Ribom             CSWE   C209
 OL,17,F 55.CJonna Sundling         CSWE    C95
 OL,18,F 82.CMoa Lundgren           CSWE    C34
 OL,19,F 92.CM{rta Rosenberg        CSWE    C21
@@ -53,26 +80,26 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74003
-SC,0003
+PN,74004
+SC,0004
 PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, damer
 OL,2,G
-OL,3,BDistans - 5 av 17 Delt{vl (2026-12-13)
-OL,4,F  1.CLinn Svahn             CSWE   C499
-OL,5,F  2.CFrida Karlsson         CSWE   C408
-OL,6,F  3.GKristin Fosn{s         GNOR   G401
-OL,7,F  4.CEbba Andersson         CSWE   C384
-OL,8,F  5.CMoa Ilar               CSWE   C383
-OL,9,F  6.GHeidi Weng             GNOR   G319
-OL,10,F  7.GVictoria Carl          GGER   G267
-OL,11,F  8.GHelen Hoffmann         GGER   G262
-OL,12,F  9.GPia Fink               GGER   G257
-OL,13,F 10.GEva Ingebrigtsen       GNOR   G253
-OL,14,F 13.CLisa Eriksson          CSWE   C234
-OL,15,F 31.CMaja Dahlqvist         CSWE   C122
-OL,16,F 33.CEmma Ribom             CSWE   C120
+OL,3,BDistans - 6 av 17 Delt{vl (2027-01-02)
+OL,4,F  1.CLinn Svahn             CSWE   C549
+OL,5,F  2.CFrida Karlsson         CSWE   C455
+OL,6,F  3.GKristin Fosn{s         GNOR   G433
+OL,7,F  4.CEbba Andersson         CSWE   C412
+OL,8,F  5.CMoa Ilar               CSWE   C403
+OL,9,F  6.GHeidi Weng             GNOR   G360
+OL,10,F  7.GVictoria Carl          GGER   G311
+OL,11,F  8.GPia Fink               GGER   G281
+OL,12,F  9.GCaterina Ganz          GITA   G273
+OL,13,F 10.GEva Ingebrigtsen       GNOR   G263
+OL,14,F 15.CLisa Eriksson          CSWE   C239
+OL,15,F 28.CEmma Ribom             CSWE   C132
+OL,16,F 32.CMaja Dahlqvist         CSWE   C125
 OL,17,G
 OL,18,G
 OL,19,G
@@ -80,8 +107,8 @@ OL,20,G
 OL,21,G
 OL,22,G
 OL,23,T]G
-PN,74004
-SC,0004
+PN,74005
+SC,0005
 PS,8100
 CT,8,T
 OL,1,T]GSKIDOR V{rldscupen, damer

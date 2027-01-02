@@ -4,24 +4,24 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BInnebandy SSL
-OL,3,GAIK          - Falun        X - XB15:00
-OL,4,C(X-X,X-X,X-X)
-OL,5,GWarberg      - Mullsj|      X - XB15:00
-OL,6,C(X-X,X-X,X-X)
-OL,7,GKalmarsund   - Visby        X - XB16:00
-OL,8,C(X-X,X-X,X-X)
-OL,9,GNykvarn      - V{xj|        X - XB16:00
-OL,10,C(X-X,X-X,X-X)
+OL,3,GAIK          - Falun        3 - 5B15:00
+OL,4,C(1-3,1-1,1-1)
+OL,5,GWarberg      - Mullsj|      5 - 5B15:00
+OL,6,C(4-0,1-4,0-1,0-0)
+OL,7,GKalmarsund   - Visby        0 - 1B16:00
+OL,8,C(0-1,0-0,X-X)
+OL,9,GNykvarn      - V{xj|        0 - 2B16:00
+OL,10,C(0-0,0-2,X-X)
 OL,11,BInnebandy SSL damer
-OL,12,GV{xj|        - Storvreta IB X - XB15:00
-OL,13,C(X-X,X-X,X-X)
-OL,14,GLockerud     - Kalmarsund   X - XB16:00
-OL,15,C(X-X,X-X,X-X)
-OL,16,GThorengruppe - Malm|        X - XB17:00
-OL,17,C(X-X,X-X,X-X)
+OL,12,FV{xj|       - Storvreta          3-2 es
+OL,13,C(1-0,1-0,0-2,0-0,1-0)
+OL,14,GLockerud     - Kalmarsund   0 - 8B16:00
+OL,15,C(0-7,0-1,X-X)
+OL,16,GThorengruppe - Malm|        0 - 0B17:00
+OL,17,C(0-0,X-X,X-X)
 OL,18,BFotboll LaLiga
-OL,19,GRayo Valleca - At Madrid    X - XB14:00
-OL,20,GLevante      - Valencia     X - XB16:15
+OL,19,FRayo Valleca - At Madrid            1-2
+OL,20,GLevante      - Valencia     0 - 0B16:15
 OL,21,GSociedad     - Osasuna      X - XB18:30
 OL,22,GEspanyol     - Barcelona    X - XB21:00
 OL,23,T]G M}lserviceindex 376 * Resultat 330

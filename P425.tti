@@ -3,7 +3,7 @@ PN,42501
 SC,0001
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  02/01 08:15
+OL,1,D]GDalarna                  02/01 14:15
 OL,2,HB           IFBjurs}s     CFj{terv}len
 OL,3,HB           IFBerg & Sj|  C
 OL,4, Temperatur   F-3          CSt{ngt f s{s
@@ -30,7 +30,7 @@ PN,42502
 SC,0002
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  02/01 08:15
+OL,1,D]GDalarna                  02/01 14:15
 OL,2,HB           IFOrsa        CRomme Alpin
 OL,3,HB           IFGr|nklitt   C
 OL,4, Temperatur   F-5          C-2
@@ -44,20 +44,20 @@ OL,11, Information  F0250-46212  C0243-795800
 OL,12,T,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 OL,13,HB           IFS{fsen      CSkiStar
 OL,14,HB           IF            CS{len
-OL,15, Temperatur   F-1          C-4
-OL,16, V{der/Vind   FMulet/Svag  CHalvklart/S.
-OL,17, Sn| i terr{ngF10/-        C20/2
+OL,15, Temperatur   F-1          C-2
+OL,16, V{der/Vind   FMulet/Svag  CMulet/Svag
+OL,17, Sn| i terr{ngF10/-        C23/2
 OL,18, Sn| nedfarterF70          C88
 OL,19, Nedfarter \/SF7/12        C61/40
-OL,20, Liftar \/S   F5/2         C89/3
-OL,21, Snowb/L{ngdspFS/0 km      CS/2 km
+OL,20, Liftar \/S   F5/2         C90/2
+OL,21, Snowb/L{ngdspFS/0 km      CS/7 km
 OL,22, Information  F0591-775000 C0771-840000
 OL,23,D]GAutomatisk fortsH>>>I    Index 420
 PN,42503
 SC,0003
 PS,8100
 CT,8,T
-OL,1,D]GDalarna                  02/01 08:15
+OL,1,D]GDalarna                  02/01 14:15
 OL,2,HB           IFSt|ten      C
 OL,3,HB           IFi S{len     C
 OL,4, Temperatur   F-5          C

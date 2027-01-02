@@ -4,21 +4,21 @@ SC,0000
 PS,8100
 OL,1,T]G             M]LSERVICE
 OL,2,BFotboll Premier League
-OL,3,GBrighton     - Man United   X - XB13:30
-OL,4,GArsenal      - Ipswich      X - XB16:00
-OL,5,GBrentford    - Crystal P    X - XB16:00
-OL,6,GLiverpool    - Coventry     X - XB16:00
-OL,7,GNottingham   - Fulham       X - XB16:00
-OL,8,GSunderland   - Hull         X - XB16:00
+OL,3,FBrighton     - Man United           4-2
+OL,4,GArsenal      - Ipswich      0 - 0B16:00
+OL,5,GBrentford    - Crystal P    1 - 2B16:00
+OL,6,GLiverpool    - Coventry     0 - 1B16:00
+OL,7,GNottingham   - Fulham       0 - 0B16:00
+OL,8,GSunderland   - Hull         0 - 0B16:00
 OL,9,GBournemouth  - Aston Villa  X - XB18:30
 OL,10,BFotboll Serie A
-OL,11,GCagliari     - Genoa        X - XB12:30
-OL,12,GFiorentina   - Lazio        X - XB15:00
-OL,13,GTorino       - Venezia      X - XB15:00
+OL,11,FCagliari     - Genoa                2-1
+OL,12,FFiorentina   - Lazio                5-2
+OL,13,FTorino       - Venezia              2-1
 OL,14,GRoma         - Frosinone    X - XB18:00
 OL,15,GMonza        - Milan        X - XB20:45
 OL,16,BFotboll Ligue 1
-OL,17,GBrest        - Marseille    X - XB17:00
+OL,17,GBrest        - Marseille    0 - 0B17:00
 OL,18,GLorient      - Auxerre      X - XB21:00
 OL,19,GMonaco       - Nice         X - XB21:00
 OL,20,GToulouse     - Angers       X - XB21:00
